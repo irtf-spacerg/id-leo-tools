@@ -281,7 +281,7 @@
  },
  {
   "name": "Contact Plan Designer (CPD)",
-  "cls": "Implementation",
+  "cls": "Design tool",
   "sub": "Contact plan computation and design tool",
   "dom": [
    "Deep space / DTN",
@@ -306,7 +306,7 @@
   "src": "community",
   "added": "2026-07",
   "verified": "2026-12",
-  "clsRaw": "Implementation"
+  "clsRaw": "Design tool"
  },
  {
   "name": "CosmicBeats",
@@ -1513,7 +1513,7 @@
  },
  {
   "name": "MegaReduce",
-  "cls": "Implementation",
+  "cls": "Design tool",
   "sub": "Constellation sizing under survivability constraints",
   "dom": [
    "LEO"
@@ -1536,7 +1536,7 @@
   "src": "sweep",
   "added": "2026-07",
   "verified": "2026-12",
-  "clsRaw": "Implementation"
+  "clsRaw": "Design tool"
  },
  {
   "name": "MeteorNet",
@@ -2555,7 +2555,7 @@
  },
  {
   "name": "SKYFALL",
-  "cls": "Implementation",
+  "cls": "Design tool",
   "sub": "Bottleneck-ISL and link-flooding attack analysis",
   "dom": [
    "LEO",
@@ -2579,7 +2579,7 @@
   "src": "sweep",
   "added": "2026-07",
   "verified": "2026-12",
-  "clsRaw": "Implementation"
+  "clsRaw": "Design tool"
  },
  {
   "name": "SNS3",
@@ -2639,7 +2639,7 @@
  },
  {
   "name": "SpaceGEN",
-  "cls": "Implementation",
+  "cls": "Design tool",
   "sub": "Synthetic CDN trace generator",
   "dom": [
    "LEO"
@@ -2662,7 +2662,7 @@
   "src": "sweep",
   "added": "2026-07",
   "verified": "2026-12",
-  "clsRaw": "Implementation"
+  "clsRaw": "Design tool"
  },
  {
   "name": "SpaceNet",
@@ -3224,7 +3224,7 @@
  },
  {
   "name": "TinyLEO",
-  "cls": "Implementation",
+  "cls": "Design tool",
   "sub": "Sparse constellation design toolkit",
   "dom": [
    "LEO"
@@ -3247,7 +3247,7 @@
   "src": "sweep",
   "added": "2026-07",
   "verified": "2026-12",
-  "clsRaw": "Implementation"
+  "clsRaw": "Design tool"
  },
  {
   "name": "TUD OGS",
