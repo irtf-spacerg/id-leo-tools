@@ -14,7 +14,7 @@ inputs: Evaluation configs via API
 outputs: Metrics via API
 language: Python
 license: BSD-2-Clause
-activity_detail: Last activity 2026-02; 0 stars
+activity_detail: Last activity 2026-02
 last_activity: 2026-02
 url: https://gitlab.com/noethlich/dtn-comet
 publication: IEEE WiSEE 2024 (arXiv:2501.10006)
@@ -22,4 +22,4 @@ contact: T. Noethlich / F. Walter (D3TN)
 notes: Benchmarks DTN stacks; does not emulate satellite channels itself
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

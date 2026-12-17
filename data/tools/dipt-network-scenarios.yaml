@@ -14,12 +14,12 @@ inputs: JSON
 outputs: Drives the QUIC workbench; pcaps, qlogs and logs
 language: JSON
 license: Apache-2.0 / MIT (in workbench)
-activity_detail: Developed with the DIPT QUIC workbench
-last_activity: 2026-06
+activity_detail: Developed with the DIPT QUIC workbench; last push 2026-08
+last_activity: 2026-08
 url: https://github.com/deepspaceip/deepspace-ip-simulations
 publication: draft-ietf-tiptop-quic-profile
 contact: Marc Blanchet (Viagenie)
 notes: uses DIPT QUIC workbench
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

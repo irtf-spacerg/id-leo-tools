@@ -13,12 +13,12 @@ inputs: Config
 outputs: Bundle traffic
 language: Go
 license: GPL-3.0
-activity_detail: Pushed 2026-02
-last_activity: 2026-02
+activity_detail: Last push 2026-10
+last_activity: 2026-10
 url: https://github.com/dtn7/dtn7-go
 publication: ADHOC-NOW 2019 (DTN7)
 contact: dtn7 org
 notes: companion BPv7 stack for multi-implementation interop
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

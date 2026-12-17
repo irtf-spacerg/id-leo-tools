@@ -15,7 +15,7 @@ language: Java (NMF open source)
 license: NMF open source; access via ESA
 activity_detail: Routine ops since mid-2025
 last_activity: '2026'
-url: https://www.esa.int/Applications/Observing_the_Earth/Phsat-2
+url: https://www.esa.int/Applications/Observing_the_Earth/Phsat-2/Introducing_Phsat-2
 publication: ESA Phi-lab pages
 contact: ESA Phi-lab / Open Cosmos
 notes: realistic external path to software on orbit; CCSDS-MO app layer networking-relevant

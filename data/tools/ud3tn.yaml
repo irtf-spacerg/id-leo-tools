@@ -14,12 +14,12 @@ inputs: AAP2 API; config
 outputs: Bundle traffic
 language: C (+Python tooling)
 license: AGPL-3.0 (commercial available)
-activity_detail: Activity 2026-07
-last_activity: 2026-07
+activity_detail: Last push 2026-11
+last_activity: 2026-11
 url: https://gitlab.com/d3tn/ud3tn
 publication: RFC 9171; arXiv:2407.17166
 contact: D3TN GmbH (Felix Walter)
 notes: main European commercial-grade open BP stack; cross-agency interop demos
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

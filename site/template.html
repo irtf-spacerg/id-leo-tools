@@ -276,7 +276,7 @@
 
 <footer>
   <b>Last activity</b> is the most recent release, push or update found when the entry was last verified. A tool with no recent activity may still be in use.
-  Entries marked <span class="srcdot">SWEEP</span> were added by the July 2026 web/academic gap sweep; the rest come from the Dagstuhl 26062 collection and from community submissions.
+  Entries marked <span class="srcdot">SWEEP</span> were added by the literature and web sweeps of 2026; the rest come from the Dagstuhl 26062 collection and from community submissions.
   <br><br>
   Maintained by the IETF/IRTF Space RG survey effort.
   Data: <a href="data/tools.json">JSON</a> &middot; <a href="data/tools.csv">CSV</a> &middot; <a href="__REPO_URL__">source repository</a>.
@@ -399,7 +399,7 @@ function render() {
 chips("f-cls", uniq("cls"), "cls");
 chips("f-dom", uniq("dom"), "dom");
 chips("f-real", ["yes", "no", "na"], "real", v => v === "yes" ? "real stack" : v === "no" ? "modeled" : "n/a");
-chips("f-src", ["dagstuhl", "sweep", "community"], "src", v => ({ dagstuhl: "Dagstuhl 26062", sweep: "Gap sweep 2026", community: "Community" })[v]);
+chips("f-src", ["dagstuhl", "sweep", "community"], "src", v => ({ dagstuhl: "Dagstuhl 26062", sweep: "Sweeps 2026", community: "Community" })[v]);
 
 document.getElementById("q").addEventListener("input", e => { state.q = e.target.value.trim().toLowerCase(); render(); });
 document.getElementById("clear").addEventListener("click", () => {

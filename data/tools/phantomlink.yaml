@@ -13,12 +13,12 @@ inputs: CSV scenarios (time; RouteID; delay; rate)
 outputs: Live emulated link; measure via apps
 language: Rust
 license: Apache-2.0
-activity_detail: Last push 2026-04
-last_activity: 2026-04
+activity_detail: v0.1.1 2026-04; last push 2026-11
+last_activity: 2026-11
 url: https://github.com/robinohs/phantomlink
 publication: ACM/IRTF ANRW 2025
 contact: Saarland Univ. (Ohs; Schmidt; Hermanns)
 notes: No tc/netem dependency; Debian package + Cargo crate
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

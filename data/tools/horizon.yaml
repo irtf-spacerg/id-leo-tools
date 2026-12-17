@@ -12,12 +12,12 @@ inputs: n/a
 outputs: Code and data pipeline
 language: Python
 license: Not stated
-activity_detail: Published 2026
-last_activity: '2026'
+activity_detail: Published 2026; last push 2026-12
+last_activity: 2026-12
 url: https://github.com/SPEAR-Research-Lab/Horizon-Predicting-Starlink-Performance
 publication: ACM SIGMETRICS 2026
 contact: SPEAR lab, TU Delft (Shreedhar, Mohan)
 notes: Global-scale Starlink performance model with a released pipeline.
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

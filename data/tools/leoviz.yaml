@@ -14,12 +14,12 @@ inputs: Dish gRPC; GPS coords; TLEs; pings
 outputs: CSV; obstruction maps; MP4 visualizations; Grafana
 language: Python
 license: GPL-3.0
-activity_detail: Last push 2026-01; 59 stars
-last_activity: 2026-01
+activity_detail: Last push 2026-08
+last_activity: 2026-08
 url: https://github.com/clarkzjw/LEOViz
 publication: ACM LEO-NET 2024
 contact: Jinwei Zhao (UVic PanLab)
 notes: Companion software of CCC-LEO testbed
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

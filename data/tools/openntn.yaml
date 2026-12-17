@@ -14,12 +14,12 @@ inputs: Sionna/TensorFlow scripts
 outputs: Channel realizations
 language: Python
 license: MIT
-activity_detail: Last push 2026-06
-last_activity: 2026-06
+activity_detail: v2.2.0 2026-12
+last_activity: 2026-12
 url: https://github.com/ant-uni-bremen/OpenNTN
 publication: arXiv 2025-09
 contact: Univ. Bremen ANT
 notes: main open path for AI/ML 6G NTN PHY research
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

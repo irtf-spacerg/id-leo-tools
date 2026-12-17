@@ -14,12 +14,12 @@ inputs: Scenario configs; SimPlugins
 outputs: Simulation results
 language: C# (archived) / Go successor
 license: Apache-2.0
-activity_detail: Original archived 2025-11; development continues in the successor
-last_activity: '2026'
-url: https://github.com/polaris-slo-cloud/stardust
+activity_detail: Original deprecated in favor of stardust-go; last push 2025-11
+last_activity: 2025-11
+url: https://github.com/polaris-slo-cloud/stardust-go
 publication: arXiv:2506.01513 (2025)
 contact: TU Wien (Nastic group)
 notes: currently the most scalable open OEC-oriented simulator
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

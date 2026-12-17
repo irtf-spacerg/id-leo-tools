@@ -1,0 +1,20 @@
+name: Hardy
+class: Implementation
+subtype: Modular BPv7 implementation in Rust
+domains:
+- Deep space / DTN
+dynamics: Contact schedules through a time-variant routing agent
+layers: BPv7, BPSec, BIBE; TCPCLv4 convergence layer
+real_stack: 'yes'
+inputs: gRPC API; contact schedules
+outputs: Bundle traffic; OpenTelemetry traces and metrics
+language: Rust
+license: Apache-2.0
+last_activity: 2026-12
+activity_detail: v0.2.0 2026-07; last push 2026-12
+url: https://github.com/ricktaylor/hardy
+contact: Rick Taylor
+notes: Tested for interoperability with the main open BPv7 stacks (ION, HDTN, DTNME, uD3TN, dtn7-rs, Unibo-BP). picoD3TN uses its BPSec code.
+source: sweep
+added: 2026-12
+verified: 2026-12

@@ -14,7 +14,7 @@ inputs: Censys API/BigQuery discovery
 outputs: Public Google BigQuery tables
 language: Python
 license: Apache-2.0
-activity_detail: Cron collection ongoing; 33 stars
+activity_detail: Last push 2025-03
 last_activity: 2025-03
 url: https://github.com/stanford-esrg/LEO_HitchHiking
 publication: ACM SIGMETRICS 2024
@@ -22,4 +22,4 @@ contact: Stanford ESRG (Izhikevich)
 notes: Terminal-free global measurement; foundation of Roman-HitchHiking
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

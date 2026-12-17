@@ -13,12 +13,12 @@ inputs: OMNeT++ NED/INI configs
 outputs: OMNeT++ scalar/vector results
 language: C++ (OMNeT++)
 license: LGPL-3.0
-activity_detail: Last activity 2026-06; ANR STEREO
-last_activity: 2026-06
+activity_detail: Last push 2026-07; ANR STEREO
+last_activity: 2026-07
 url: https://gitlab.inria.fr/jfraire/florasat
 publication: WoWMoM 2022; IJSCN 2025 (FLoRaSat 2)
 contact: Juan A. Fraire (Inria)
 notes: Under active development; not a stable documented release
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

@@ -13,11 +13,12 @@ inputs: Trace files
 outputs: Live emulated link
 language: C (kernel module)
 license: GPLv2
-last_activity: '2025'
+activity_detail: v0.1 2026-12
+last_activity: 2026-12
 url: https://github.com/cs7org/TheaterQ
-publication: arXiv:2510.27057 (2025)
+publication: IEEE NetSoft 2026 (arXiv:2510.27057)
 contact: FAU Erlangen (cs7)
 notes: modern netem replacement; complements ebpf-trace-emu
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

@@ -13,12 +13,12 @@ inputs: JSON scenarios + epoch files; worker configs
 outputs: Traffic measurements; routing tables; logs
 language: Python
 license: BSD-2-Clause
-activity_detail: Created 2025-11; last push 2026-06
-last_activity: 2026-06
+activity_detail: Created 2025-11; last push 2026-11
+last_activity: 2026-11
 url: https://github.com/mSvcBench/NetSatBench
 publication: arXiv:2604.27854 (2026 preprint)
 contact: Andrea Detti (Tor Vergata)
 notes: Very young; SRv6 handover case study
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

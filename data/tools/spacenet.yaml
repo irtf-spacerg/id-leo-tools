@@ -12,13 +12,13 @@ scale: Designed for thousands of sats; validated vs real Starlink data
 inputs: TLEs; YAML configs; GS coordinates
 outputs: Topology graphs; routing tables; ping/iperf; resource logs
 language: Python
-license: None (UNKNOWN)
-activity_detail: Last push 2025-09; docs incomplete
-last_activity: 2025-09
+license: GPL-3.0
+activity_detail: Last push 2026-10
+last_activity: 2026-10
 url: https://github.com/SpaceNetTestbed-public
 publication: IEEE Access 2026
 contact: Virginia Tech (Barbour; Kedrowitsch)
 notes: Hypatia-inspired; do not confuse with AIAA SpaceNet or SpaceNet EO dataset
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

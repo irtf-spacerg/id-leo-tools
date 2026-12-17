@@ -15,7 +15,7 @@ language: Open-source HW/SW (cmu-argus-1/2)
 license: Open source
 activity_detail: Not yet launched (slipped from fall 2025)
 last_activity: '2026'
-url: https://github.com/cmu-argus-1
+url: https://github.com/cmu-argus
 publication: ASPLOS 2020 lineage; ICRA 2025
 contact: B. Lucia / Z. Manchester (CMU)
 notes: 'Row overstates: single CubeSat not constellation; closed access but open design'

@@ -13,7 +13,7 @@ inputs: TLE + fixed-width config files
 outputs: Logs/CSV traces
 language: C++17
 license: MIT
-activity_detail: Last push 2022-11; 31 stars
+activity_detail: Last push 2022-11
 last_activity: 2022-11
 url: https://github.com/cmuabstract/cote
 publication: ASPLOS 2020 (Orbital Edge Computing)
@@ -21,4 +21,4 @@ contact: CMU Abstract lab (Denby; Lucia)
 notes: Strong compute/energy modeling; weak networking layers
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

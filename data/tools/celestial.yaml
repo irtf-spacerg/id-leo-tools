@@ -14,7 +14,7 @@ inputs: TOML config; custom kernel/rootfs images
 outputs: App-level results; network state monitoring
 language: Python + Go
 license: GPL-3.0
-activity_detail: Last push 2025-01; 67 stars
+activity_detail: Last push 2025-01
 last_activity: 2025-01
 url: https://github.com/OpenFogStack/celestial
 publication: ACM/IFIP Middleware 2022
@@ -22,4 +22,4 @@ contact: TU Berlin (Pfandzelter; Bermbach)
 notes: Bounding-box suspension saves resources; WebRTC case study
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

@@ -13,7 +13,7 @@ inputs: JSON topology/events/traffic; QUIC transport params
 outputs: CLI stats; synthetic pcap with TLS keylog; qlog
 language: Rust
 license: Apache-2.0 / MIT
-activity_detail: Last push 2026-06; 42 stars
+activity_detail: Last push 2026-06
 last_activity: 2026-06
 url: https://github.com/deepspaceip/dipt-quic-workbench
 publication: IETF TIPTOP drafts (quic-profile; ip-architecture)
@@ -21,4 +21,4 @@ contact: Marc Blanchet (Viagenie)
 notes: Hub of DIPT family; time-warped deterministic execution; scenarios in test-data/
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

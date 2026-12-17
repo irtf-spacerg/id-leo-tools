@@ -13,7 +13,7 @@ inputs: Constellation params; ground_stations.xlsx; precomputed paths
 outputs: Route files; standard tools (iperf; pcap)
 language: Python
 license: MIT
-activity_detail: Last push 2023-06; 136 stars
+activity_detail: Last push 2023-06
 last_activity: 2023-06
 url: https://github.com/XuyangCaoUCSD/LeoEM
 publication: IEEE INFOCOM 2023 (SaTCP)
@@ -21,4 +21,4 @@ contact: UC San Diego (Xuyang Cao; Xinyu Zhang)
 notes: Single-path emulator not full constellation; SaTCP companion artifact
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

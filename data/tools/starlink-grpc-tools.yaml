@@ -14,12 +14,12 @@ inputs: Local gRPC polling
 outputs: CSV; SQLite; InfluxDB; Prometheus; MQTT; PNG
 language: Python
 license: Unlicense (public domain)
-activity_detail: v1.2.5 2026-03
-last_activity: 2026-03
+activity_detail: v1.3.1 2026-11
+last_activity: 2026-11
 url: https://github.com/sparky8512/starlink-grpc-tools
 publication: None (community; cited in many papers)
 contact: sparky8512 (community)
 notes: the common telemetry substrate under LENS/WetLinks-class datasets
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

@@ -1,0 +1,24 @@
+name: SatGoNetEm
+class: Emulator
+subtype: Container-based emulation of LEO, MEO and GEO constellations
+domains:
+- LEO
+- NTN-5G
+- GEO / DVB
+dynamics: SGP4 from TLEs or Walker patterns
+layers: Links shaped with tc netem, with link budgets; routing (precomputed or OSPF with FRR); applications in Docker containers
+real_stack: 'yes'
+scale: 1,584 satellites (Starlink shell 1)
+inputs: YAML scenarios; TLE files
+outputs: Live emulated network; telemetry and connectivity matrix
+language: Python, on top of GoNetEm (Go)
+license: GPL-3.0
+last_activity: 2026-12
+activity_detail: Created 2026-05; last push 2026-12
+url: https://github.com/SatComProjects/satgonetem
+publication: IFIP Networking 2026, doi:10.23919/ifipnetworking70592.2026.11579099
+contact: ISAE-SUPAERO, Toulouse
+notes: Supports hardware in the loop. A web interface is in a separate repository.
+source: sweep
+added: 2026-12
+verified: 2026-12

@@ -13,12 +13,12 @@ inputs: OMNeT++ NED/INI
 outputs: OMNeT++ results
 language: C++
 license: GPL-3.0
-activity_detail: Last push 2026-04; 81 stars
-last_activity: 2026-04
+activity_detail: Last push 2026-12
+last_activity: 2026-12
 url: https://github.com/Avian688/leosatellites
 publication: OMNeT++ Summit 2021 (arXiv:2109.12046)
 contact: Valentine/Parisis (Univ. Sussex)
 notes: the maintained OMNeT++ LEO baseline; foundation of FLoRaSat
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

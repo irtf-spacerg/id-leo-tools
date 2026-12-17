@@ -13,12 +13,12 @@ inputs: config.json; ground station lat/long; Python API
 outputs: Routing tables; ping/iperf results; per-node position data
 language: Python
 license: MIT
-activity_detail: Last push 2026-05; 139 stars
-last_activity: 2026-05
+activity_detail: Last push 2026-08
+last_activity: 2026-08
 url: https://github.com/SpaceNetLab/StarryNet
 publication: USENIX NSDI 2023
 contact: SpaceNetLab, Tsinghua (Zeqi Lai)
 notes: OSPF only routing wired in by default; same lab as StarPerf
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

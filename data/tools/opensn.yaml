@@ -13,7 +13,7 @@ inputs: KV-database config (formats unclear)
 outputs: Undocumented
 language: Go
 license: MIT (code); CC BY-SA 4.0 (site)
-activity_detail: Last push 2026-05; 44 stars
+activity_detail: Last push 2026-05
 last_activity: 2026-05
 url: https://opensn-library.github.io/
 publication: IEEE TPDS 36(8) 2025

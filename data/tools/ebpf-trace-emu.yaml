@@ -13,7 +13,7 @@ inputs: Text trace files (irtt JSON converter included)
 outputs: Live emulated link; measure via irtt/iperf3
 language: Python + C
 license: None (UNKNOWN)
-activity_detail: Last push 2026-06; 4 stars
+activity_detail: Last push 2026-06
 last_activity: 2026-06
 url: https://github.com/yeliqseu/ebpf-trace-emu
 publication: IEEE Networking Letters 2024/25
@@ -21,4 +21,4 @@ contact: Ye Li (Southeast Univ.)
 notes: Replays measured Starlink dynamics rather than modeled geometry
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

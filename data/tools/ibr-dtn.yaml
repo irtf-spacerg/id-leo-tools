@@ -13,12 +13,12 @@ inputs: Config
 outputs: Bundle traffic
 language: C++
 license: Apache-2.0
-activity_detail: Last commit 2024-10; flagged outdated by IPNSIG
-last_activity: 2024-10
+activity_detail: Last push 2026-11; flagged outdated by IPNSIG
+last_activity: 2026-11
 url: https://github.com/ibrdtn/ibrdtn
 publication: RFC 5050; CHANTS 2008
 contact: TU Braunschweig
 notes: historically dominant BPv6 stack; mark legacy/BPv6-only
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

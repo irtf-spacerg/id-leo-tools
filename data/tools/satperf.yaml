@@ -14,7 +14,7 @@ inputs: In-browser tests
 outputs: Local browser storage; optional anonymized upload
 language: JavaScript
 license: Apache-2.0
-activity_detail: Last push 2024-07; 0 stars
+activity_detail: Last push 2024-07
 last_activity: 2024-07
 url: https://github.com/socsys/satperf/
 publication: None found
@@ -22,4 +22,4 @@ contact: SOCSYS, Univ. of Surrey
 notes: No public dataset identified
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

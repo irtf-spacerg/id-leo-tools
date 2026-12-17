@@ -1,0 +1,21 @@
+name: bLEO
+class: Emulator
+subtype: eBPF-based emulation of large LEO networks
+domains:
+- LEO
+dynamics: Events generated in advance from satellite motion and Earth rotation
+layers: Link delay set by an eBPF module in the kernel; routing (FRR) and applications in Docker containers
+real_stack: 'yes'
+inputs: Configuration file with the scenario parameters
+outputs: Live emulated network; traffic counters per interface
+language: Shell, C, Python
+license: MIT
+last_activity: 2026-06
+activity_detail: Last push 2026-06
+url: https://github.com/leonetlab-upct/bleo
+publication: Computer Networks 2026, doi:10.1016/j.comnet.2026.112383
+contact: Universidad Politécnica de Cartagena (Muñoz-Gea)
+notes: Uses eBPF in place of tc netem so that link delays can be updated quickly at scale.
+source: sweep
+added: 2026-12
+verified: 2026-12

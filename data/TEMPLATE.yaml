@@ -25,4 +25,4 @@ contact: Name (affiliation) or org
 notes: Anything else a researcher should know (access model, caveats, related tools)
 source: community           # dagstuhl | sweep | community
 added: YYYY-MM
-verified: YYYY-MM           # when someone last checked url/last_activity by hand
+verified: YYYY-MM           # when url and last_activity were last checked

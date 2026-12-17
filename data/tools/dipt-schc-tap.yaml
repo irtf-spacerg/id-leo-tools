@@ -13,12 +13,12 @@ inputs: Ethernet/IP frames via TAP
 outputs: SCHC-compressed frames
 language: Rust
 license: Apache
-activity_detail: Fully functional
-last_activity: 2025-11
+activity_detail: Fully functional; last push 2026-09
+last_activity: 2026-09
 url: https://github.com/deepspaceip/dipt-schc-tap
 publication: draft-ietf-schc-over-networks-prone-to-disruptions
 contact: Marc Blanchet (Viagenie)
 notes: 
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

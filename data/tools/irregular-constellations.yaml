@@ -1,0 +1,23 @@
+name: irregular-constellations
+class: Measurement
+subtype: Reconstruction of the Starlink shells and ISL topologies from public orbital data
+domains:
+- LEO
+- Orbits / astro
+dynamics: CelesTrak orbital elements propagated with SGP4 to a common epoch
+layers: Constellation geometry and ISL topology
+real_stack: na
+scale: All operational Starlink satellites (snapshot of 2026-03-06)
+inputs: CelesTrak elements and the GCAT satellite catalog, both shipped with the code
+outputs: CSV table of irregularities; ISL topologies in NetworkX JSON
+language: Rust
+license: AGPL-3.0
+last_activity: 2026-08
+activity_detail: Last push 2026-08
+url: https://github.com/nsg-ethz/irregular-constellations
+publication: LEO-NET 2026, doi:10.1145/3789240.3827597
+contact: Pietro Ronchetti (ETH Zurich)
+notes: Useful to replace ideal Walker shells with the real constellation in a simulation.
+source: sweep
+added: 2026-12
+verified: 2026-12

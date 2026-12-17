@@ -13,12 +13,12 @@ inputs: JSON scenario folders
 outputs: Interactive 3D; ION/HDTN contact plan export
 language: C# (Unity)
 license: None in repo (UNKNOWN)
-activity_detail: Last activity 2026-07
-last_activity: 2026-07
+activity_detail: Last push 2026-09
+last_activity: 2026-09
 url: https://gitlab.inria.fr/jfraire/ipn-v
 publication: IEEE SMC-IT 2024
 contact: Inria + ESA/ESOC (Fraire; Flentge)
 notes: IPN-g restricted to ESA member-state citizens; demo at ipnv.net on request
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

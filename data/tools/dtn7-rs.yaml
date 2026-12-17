@@ -13,12 +13,12 @@ inputs: Config; REST/WebSocket API
 outputs: Bundle traffic
 language: Rust
 license: MIT/Apache-2.0
-activity_detail: Pushed 2026-05
-last_activity: 2026-05
+activity_detail: Last push 2026-10
+last_activity: 2026-10
 url: https://github.com/dtn7/dtn7-rs
 publication: RFC 9171
 contact: dtn7 org (Marburg)
 notes: most active independent BPv7 implementation; common in emulation testbeds
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

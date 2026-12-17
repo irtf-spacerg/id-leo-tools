@@ -12,12 +12,12 @@ inputs: n/a
 outputs: Dataset in repository
 language: n/a
 license: Not stated
-activity_detail: Published 2025
-last_activity: '2025'
+activity_detail: Published 2025; last push 2025-09
+last_activity: 2025-09
 url: https://github.com/comnetsAD/From_GEO_to_LEO_IMC2025
 publication: ACM IMC 2025
 contact: NYUAD ComNets
 notes: Public in-flight Starlink measurement dataset.
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12
