@@ -14,8 +14,8 @@ Existing registries typically catalogue tools individually but provide limited g
        This document proposes a typology for research infrastructures relevant to the Space Research Group (SPACERG).
 The proposed taxonomy groups resources by the research function they serve, independently of their implementation technology or project origin.
 The typology provides a common vocabulary for describing software and non-software research assets, supports the organization of community registries, and facilitates interoperability, reproducibility, and long-term maintenance of research infrastructures.
-The classification is intended to evolve as new classes of research resources emerge.
-The typology is implemented by a machine-readable registry of research resources maintained by the research group. 
+The typology is implemented by a machine-readable registry of research resources maintained by the research group.
+The registry is updated continuously, while the typology is meant to remain stable. 
     " name="description">
 <meta content="xml2rfc 3.35.0" name="generator">
 <meta content="simulators" name="keyword">
@@ -1103,8 +1103,8 @@ Existing registries typically catalogue tools individually but provide limited g
 <p id="section-abstract-2">This document proposes a typology for research infrastructures relevant to the Space Research Group (SPACERG).
 The proposed taxonomy groups resources by the research function they serve, independently of their implementation technology or project origin.
 The typology provides a common vocabulary for describing software and non-software research assets, supports the organization of community registries, and facilitates interoperability, reproducibility, and long-term maintenance of research infrastructures.
-The classification is intended to evolve as new classes of research resources emerge.
-The typology is implemented by a machine-readable registry of research resources maintained by the research group.<a href="#section-abstract-2" class="pilcrow">¶</a></p>
+The typology is implemented by a machine-readable registry of research resources maintained by the research group.
+The registry is updated continuously, while the typology is meant to remain stable.<a href="#section-abstract-2" class="pilcrow">¶</a></p>
 </section>
 <section class="note rfcEditorRemove" id="section-note.1">
       <h2 id="name-about-this-document">
@@ -1171,10 +1171,13 @@ The typology is implemented by a machine-readable registry of research resources
             <p id="section-toc.1-1.1.1" class="keepWithNext"><a href="#section-1" class="auto internal xref">1</a>.  <a href="#name-introduction" class="internal xref">Introduction</a></p>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.2">
-            <p id="section-toc.1-1.2.1" class="keepWithNext"><a href="#section-2" class="auto internal xref">2</a>.  <a href="#name-the-typology" class="internal xref">The typology</a></p>
+            <p id="section-toc.1-1.2.1"><a href="#section-2" class="auto internal xref">2</a>.  <a href="#name-the-typology" class="internal xref">The typology</a></p>
 <ul class="compact toc ulBare ulEmpty">
 <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.2.2.1">
-                <p id="section-toc.1-1.2.2.1.1" class="keepWithNext"><a href="#section-2.1" class="auto internal xref">2.1</a>.  <a href="#name-what-resisted-classificatio" class="internal xref">What resisted classification</a></p>
+                <p id="section-toc.1-1.2.2.1.1" class="keepWithNext"><a href="#section-2.1" class="auto internal xref">2.1</a>.  <a href="#name-choosing-a-class" class="internal xref">Choosing a class</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.2.2.2">
+                <p id="section-toc.1-1.2.2.2.1" class="keepWithNext"><a href="#section-2.2" class="auto internal xref">2.2</a>.  <a href="#name-what-resisted-classificatio" class="internal xref">What resisted classification</a></p>
 </li>
             </ul>
 </li>
@@ -1226,7 +1229,8 @@ While many of these resources have become widely adopted within individual resea
 Users require a consistent method of understanding <em>what role</em> a resource plays within the research ecosystem, how it complements other resources, and where it fits within an experimental workflow.
 A common typology also improves discoverability, assists researchers in selecting appropriate infrastructures, and enables more consistent metadata across independently maintained registries.<a href="#section-1-2" class="pilcrow">¶</a></p>
 <p id="section-1-3">The purpose of this document is to establish a common vocabulary that lets researchers classify and discover research infrastructures relevant to space networking consistently.
-It does not prescribe a fixed ontology.
+The registry will keep changing as tools appear and disappear, but its records are only comparable over time if the classes stay the same.
+The classes are therefore defined here, and adding or changing one requires an update to this document.
 The taxonomy is intended to support the SPACERG registry, facilitate interoperability with other research infrastructure catalogues, and provide a foundation for future standardization efforts within the IRTF and IETF research communities.<a href="#section-1-3" class="pilcrow">¶</a></p>
 </section>
 </div>
@@ -1239,7 +1243,7 @@ The taxonomy is intended to support the SPACERG registry, facilitate interoperab
 The categories emerged from the primary research purpose each resource serves.
 Software architecture and implementation language proved to be poor discriminators: two resources built on the same framework and written in the same language may occupy entirely different positions in an experimental workflow.
 This functional approach accommodates both software and non-software research assets and remains applicable as new technologies are introduced.<a href="#section-2-1" class="pilcrow">¶</a></p>
-<p id="section-2-2">The initial categories identified include, under the names used by the registry:<a href="#section-2-2" class="pilcrow">¶</a></p>
+<p id="section-2-2">The categories are the following, under the names used by the registry:<a href="#section-2-2" class="pilcrow">¶</a></p>
 <ul class="normal">
 <li class="normal" id="section-2-3.1">
           <p id="section-2-3.1.1"><strong>Simulator</strong>, modelling network behaviour using abstract representations (flow-level, packet-level, or discrete-event) to support scalable experimentation without executing real protocol stacks.<a href="#section-2-3.1.1" class="pilcrow">¶</a></p>
@@ -1248,16 +1252,16 @@ This functional approach accommodates both software and non-software research as
           <p id="section-2-3.2.1"><strong>Emulator</strong>, reproducing the timing and topology of target systems while executing real protocol implementations and operating-system network stacks.<a href="#section-2-3.2.1" class="pilcrow">¶</a></p>
 </li>
         <li class="normal" id="section-2-3.3">
-          <p id="section-2-3.3.1"><strong>Testbed</strong>, offering physical, virtual, or hybrid environments with real links, such as terminal deployments and ground stations, for integrated experimental evaluation.<a href="#section-2-3.3.1" class="pilcrow">¶</a></p>
+          <p id="section-2-3.3.1"><strong>Testbed</strong>, offering physical or hybrid environments with real links, such as terminal deployments and ground stations, for integrated experimental evaluation.<a href="#section-2-3.3.1" class="pilcrow">¶</a></p>
 </li>
         <li class="normal" id="section-2-3.4">
           <p id="section-2-3.4.1"><strong>In-orbit platform</strong>, representing operational or experimental space assets (research satellites, constellations, and hosted payloads) that provide real-world experimentation opportunities.<a href="#section-2-3.4.1" class="pilcrow">¶</a></p>
 </li>
         <li class="normal" id="section-2-3.5">
-          <p id="section-2-3.5.1"><strong>Dataset / data</strong>, including curated measurement datasets and live data services such as orbital-element feeds.<a href="#section-2-3.5.1" class="pilcrow">¶</a></p>
+          <p id="section-2-3.5.1"><strong>Dataset / data</strong>, including curated measurement datasets, reference scenarios, and live data services such as orbital-element feeds.<a href="#section-2-3.5.1" class="pilcrow">¶</a></p>
 </li>
         <li class="normal" id="section-2-3.6">
-          <p id="section-2-3.6.1"><strong>Measurement</strong>, providing tools and methodologies that produce new measurements, including browser-integrated extensions, terminal-telemetry collectors, Internet-scanning methodologies, and benchmarking frameworks.<a href="#section-2-3.6.1" class="pilcrow">¶</a></p>
+          <p id="section-2-3.6.1"><strong>Measurement</strong>, providing tools and methodologies that produce new measurements or analyze public ones, including browser-integrated extensions, terminal-telemetry collectors, Internet-scanning methodologies, and benchmarking frameworks.<a href="#section-2-3.6.1" class="pilcrow">¶</a></p>
 </li>
         <li class="normal" id="section-2-3.7">
           <p id="section-2-3.7.1"><strong>Implementation</strong>, providing runnable protocol stacks, proxies, and flight software deployed in experiments, such as Bundle Protocol implementations, non-terrestrial-network radio access stacks, and performance-enhancing proxies.<a href="#section-2-3.7.1" class="pilcrow">¶</a></p>
@@ -1266,35 +1270,88 @@ This functional approach accommodates both software and non-software research as
           <p id="section-2-3.8.1"><strong>Library</strong>, providing reusable building blocks embedded by other resources, such as orbit propagators, contact-plan generators, and routing libraries.<a href="#section-2-3.8.1" class="pilcrow">¶</a></p>
 </li>
         <li class="normal" id="section-2-3.9">
-          <p id="section-2-3.9.1"><strong>Visualizer</strong>, supporting analysis, interpretation, and presentation of orbital and network state.<a href="#section-2-3.9.1" class="pilcrow">¶</a></p>
+          <p id="section-2-3.9.1"><strong>Design tool</strong>, used to design or analyze networks and experiments without reproducing a network, such as contact plan design, constellation sizing, resilience analysis, and workload generation.<a href="#section-2-3.9.1" class="pilcrow">¶</a></p>
 </li>
         <li class="normal" id="section-2-3.10">
-          <p id="section-2-3.10.1"><strong>Research platform</strong>, offering orchestration and service environments for experimentation, such as satellite edge-computing and serverless frameworks.<a href="#section-2-3.10.1" class="pilcrow">¶</a></p>
+          <p id="section-2-3.10.1"><strong>Visualizer</strong>, supporting analysis, interpretation, and presentation of orbital and network state.<a href="#section-2-3.10.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-2-3.11">
+          <p id="section-2-3.11.1"><strong>Research platform</strong>, offering orchestration and service environments for experimentation, such as satellite edge-computing and serverless frameworks.<a href="#section-2-3.11.1" class="pilcrow">¶</a></p>
 </li>
       </ul>
 <p id="section-2-4">The registry vocabulary additionally reserves a small set of auxiliary labels (Meta-resource, Commercial / service, Unresolved, Other) for resources that fall outside these research categories or that await classification.<a href="#section-2-4" class="pilcrow">¶</a></p>
-<p id="section-2-5">Although these categories provide broad coverage of the current SPACERG registry, they are not intended to be exhaustive.
-New categories may emerge as the community develops additional research infrastructures, including digital twins, AI-assisted experimentation platforms, workflow management systems, and cloud-based experimentation environments.<a href="#section-2-5" class="pilcrow">¶</a></p>
-<div id="what-resisted-classification">
+<p id="section-2-5">These categories cover the current SPACERG registry, but they are not exhaustive.
+Digital twins, AI-assisted experimentation platforms, workflow management systems, and cloud-based experimentation environments may need a class of their own if enough of them appear.
+Until then, they are recorded under the closest existing class.<a href="#section-2-5" class="pilcrow">¶</a></p>
+<div id="choosing-a-class">
 <section id="section-2.1">
-        <h3 id="name-what-resisted-classificatio">
-<a href="#section-2.1" class="section-number selfRef">2.1. </a><a href="#name-what-resisted-classificatio" class="section-name selfRef">What resisted classification</a>
+        <h3 id="name-choosing-a-class">
+<a href="#section-2.1" class="section-number selfRef">2.1. </a><a href="#name-choosing-a-class" class="section-name selfRef">Choosing a class</a>
         </h3>
-<p id="section-2.1-1">Applying the typology to the collected resources exposed four boundaries that a single class label cannot carry on its own.
-They are recorded here because they shape the registry schema, and because they are the places where two curators are most likely to disagree.<a href="#section-2.1-1" class="pilcrow">¶</a></p>
-<p id="section-2.1-2">The first is the boundary between simulation and emulation.
+<p id="section-2.1-1">Each record carries a single class, chosen by the main use of the resource.
+The following questions are asked in order, and the first one answered with yes gives the class.<a href="#section-2.1-1" class="pilcrow">¶</a></p>
+<ol start="1" type="1" class="normal type-1" id="section-2.1-2">
+<li id="section-2.1-2.1">
+            <p id="section-2.1-2.1.1">Is the asset in orbit? It is an In-orbit platform.<a href="#section-2.1-2.1.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-2.1-2.2">
+            <p id="section-2.1-2.2.1">Does it give access to real links? It is a Testbed.<a href="#section-2.1-2.2.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-2.1-2.3">
+            <p id="section-2.1-2.3.1">Is the resource itself data, such as a dataset, a live feed, or a set of scenarios? It is a Dataset.<a href="#section-2.1-2.3.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-2.1-2.4">
+            <p id="section-2.1-2.4.1">Is it mainly used to measure or analyze real networks or other resources? It is a Measurement resource.<a href="#section-2.1-2.4.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-2.1-2.5">
+            <p id="section-2.1-2.5.1">Does it mainly host or orchestrate applications for experiments? It is a Research platform.<a href="#section-2.1-2.5.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-2.1-2.6">
+            <p id="section-2.1-2.6.1">Does it reproduce a network? It is an Emulator if real protocol stacks run over it in real time, and a Simulator otherwise.<a href="#section-2.1-2.6.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-2.1-2.7">
+            <p id="section-2.1-2.7.1">Is it a protocol stack, a proxy, or flight software? It is an Implementation if it runs on its own, and a Library if other software embeds it.<a href="#section-2.1-2.7.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-2.1-2.8">
+            <p id="section-2.1-2.8.1">Is it used on its own to design or analyze networks or experiments, for example contact plans or constellations? It is a Design tool.<a href="#section-2.1-2.8.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-2.1-2.9">
+            <p id="section-2.1-2.9.1">Is it another building block for other tools, such as an orbit propagator? It is a Library.<a href="#section-2.1-2.9.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-2.1-2.10">
+            <p id="section-2.1-2.10.1">Does it mainly display orbital or network state? It is a Visualizer.<a href="#section-2.1-2.10.1" class="pilcrow">¶</a></p>
+</li>
+        </ol>
+<p id="section-2.1-3">Emulated links do not count as real links, so a setup built on them is not a Testbed, even when its authors call it one.<a href="#section-2.1-3" class="pilcrow">¶</a></p>
+<p id="section-2.1-4">The questions were written after reviewing the first eight resources submitted by the community through the registry page and by pull request.
+Four of the eight were recorded under a different class from the one submitted.
+The differences were between testbed and emulator, simulator and emulator, testbed and measurement, and dataset and measurement.<a href="#section-2.1-4" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="what-resisted-classification">
+<section id="section-2.2">
+        <h3 id="name-what-resisted-classificatio">
+<a href="#section-2.2" class="section-number selfRef">2.2. </a><a href="#name-what-resisted-classificatio" class="section-name selfRef">What resisted classification</a>
+        </h3>
+<p id="section-2.2-1">Applying the typology to the collected resources exposed four boundaries that a single class label cannot carry on its own, and one gap that led to a new class.
+They are recorded here because they shape the registry schema, and because they are the places where two curators are most likely to disagree.<a href="#section-2.2-1" class="pilcrow">¶</a></p>
+<p id="section-2.2-2">The first is the boundary between simulation and emulation.
 Whether a resource executes real protocol stacks is the property researchers most often want to know, and it does not align cleanly with either class.
 Some emulators run unmodified containers over shaped links, some simulators embed a real transport implementation, and some resources do either depending on how they are configured.
-The registry therefore carries execution fidelity on its own axis, and the class label alone does not imply it.<a href="#section-2.1-2" class="pilcrow">¶</a></p>
-<p id="section-2.1-3">The second is that a project and a resource are different units.
-A testbed and the measurement traces it publishes have different licences, contacts, maintenance states and lifecycles, so they are described by separate records under different classes even when one produces the other.
-Several projects in the registry appear this way, spanning three or four classes between them.<a href="#section-2.1-3" class="pilcrow">¶</a></p>
-<p id="section-2.1-4">The third is that the distinction between a library and an implementation depends on how a resource is used.
-The same codebase can be a standalone protocol stack in one deployment and an embedded component in another, and the class records the role in which it is most commonly encountered.<a href="#section-2.1-4" class="pilcrow">¶</a></p>
-<p id="section-2.1-5">The fourth is that in-orbit platforms and testbeds share an access model.
-Both are typically reached through an experimenter programme rather than a download, and the class records where the asset is while the access model is described separately.<a href="#section-2.1-5" class="pilcrow">¶</a></p>
-<p id="section-2.1-6">None of the collected resources have so far required the Unresolved or Other labels.
-That the categories held is a weak result: the collection comes from a community with shared assumptions about what counts as a research resource, and a sweep across adjacent fields would likely surface cases that do not fit.<a href="#section-2.1-6" class="pilcrow">¶</a></p>
+The registry therefore carries execution fidelity on its own axis, and the class label alone does not imply it.<a href="#section-2.2-2" class="pilcrow">¶</a></p>
+<p id="section-2.2-3">The second is that a project and a resource are different units.
+A testbed and the measurement traces it publishes have different licences, contacts and lifecycles, so they are described by separate records under different classes even when one produces the other.
+Several projects in the registry appear this way, spanning three or four classes between them.<a href="#section-2.2-3" class="pilcrow">¶</a></p>
+<p id="section-2.2-4">The third is that the distinction between a library and an implementation depends on how a resource is used.
+The same codebase can be a standalone protocol stack in one deployment and an embedded component in another, and the class records the role in which it is most commonly encountered.<a href="#section-2.2-4" class="pilcrow">¶</a></p>
+<p id="section-2.2-5">The fourth is that in-orbit platforms and testbeds share an access model.
+Both are typically reached through an experimenter programme rather than a download, and the class records where the asset is while the access model is described separately.<a href="#section-2.2-5" class="pilcrow">¶</a></p>
+<p id="section-2.2-6">The gap concerned design and analysis tools.
+A few resources design contact plans or constellations, generate synthetic traffic, or study attacks on links, without reproducing a network or running a protocol stack.
+They were first recorded as implementations, whose definition they do not match, and the Design tool class was added for them.
+It is the newest and the broadest of the classes, and comments from the research group on its name and scope are particularly welcome.<a href="#section-2.2-6" class="pilcrow">¶</a></p>
+<p id="section-2.2-7">None of the collected resources have so far required the Unresolved or Other labels.
+This is a weak result: the collection comes from a community with shared assumptions about what counts as a research resource, and a sweep across adjacent fields would likely surface cases that do not fit.<a href="#section-2.2-7" class="pilcrow">¶</a></p>
 </section>
 </div>
 </section>
@@ -1305,12 +1362,17 @@ That the categories held is a weak result: the collection comes from a community
 <a href="#section-3" class="section-number selfRef">3. </a><a href="#name-the-spacerg-registry" class="section-name selfRef">The SPACERG Registry</a>
       </h2>
 <p id="section-3-1">The typology in this document is implemented by a community registry maintained by SPACERG in the repository that also hosts this document, and published as a searchable page with JSON and CSV exports <span>[<a href="#REGISTRY" class="cite xref">REGISTRY</a>]</span>.
-Each resource is described by one machine-readable record carrying its class under this typology, functional metadata (how orbital dynamics are defined, which layers are covered, whether real protocol stacks are exercised, the largest scale demonstrated in a publication, and input and output formats), and provenance metadata (license, a named contact, how the entry was collected, and when it was last verified).<a href="#section-3-1" class="pilcrow">¶</a></p>
+Each resource is described by one machine-readable record carrying its class under this typology, functional metadata (how orbital dynamics are defined, which layers are covered, whether real protocol stacks are exercised, the largest scale demonstrated in a publication, and input and output formats), and provenance metadata (license, a named contact, how the entry was collected, when the resource was last active, and when the entry was last verified).<a href="#section-3-1" class="pilcrow">¶</a></p>
 <p id="section-3-2">Additions and corrections are made by pull request, one file per resource, and are validated automatically against the registry schema.
+Contributors who prefer not to use git can fill in a form on the registry page, which prepares the record and opens an issue with it.
+The class of each submission is reviewed against the questions in <a href="#choosing-a-class" class="auto internal xref">Section 2.1</a> before the record is added.
 To be included, a resource should be specific to space or satellite networking, usable by others through a public artifact or a documented access program, and verifiable through a working URL and, where claims matter, a publication.<a href="#section-3-2" class="pilcrow">¶</a></p>
-<p id="section-3-3">Registry entries are point-in-time observations: tools are abandoned, URLs move, and maintenance states go stale.
-Each record therefore carries a last-verified date and entries are re-verified periodically.
-Entries that fail verification are marked as historic rather than deleted, because unmaintained resources remain relevant as baselines against which published results were obtained.<a href="#section-3-3" class="pilcrow">¶</a></p>
+<p id="section-3-3">Registry entries are point-in-time observations: tools change and URLs move.
+Each record therefore carries the date of the last known activity of the resource and the date when the entry was last verified.
+The plan is to re-verify the registry every six months, with an automated check of links and activity dates and a search for new resources.<a href="#section-3-3" class="pilcrow">¶</a></p>
+<p id="section-3-4">The registry does not label resources as maintained or unmaintained.
+A tool with no recent activity may still be in wide use, so the dates are given and the judgment is left to the reader.
+Resources that are no longer developed are kept, because they remain relevant as baselines against which published results were obtained.<a href="#section-3-4" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="relationship-to-other-spacerg-work">
@@ -1408,7 +1470,8 @@ Inclusion in the registry carries no security assessment of what a link points t
       </h2>
 <p id="appendix-A-1">The initial collection of research resources was assembled by the participants of Dagstuhl Seminar 26062, "Connected Space: Challenges and Opportunities in Satellite Computing and Networking", held from 1 to 4 February 2026.
 The seminar page lists its organizers and participants <span>[<a href="#DAGSTUHL" class="cite xref">DAGSTUHL</a>]</span>, and the authors thank all of them.
-The collection was extended by a systematic literature and web sweep in July 2026, and the typology described in this document was derived from it.<a href="#appendix-A-1" class="pilcrow">¶</a></p>
+The collection was extended by a systematic literature and web sweep in July 2026, and the typology described in this document was derived from it.
+The authors also thank everyone who has submitted or corrected entries since then.<a href="#appendix-A-1" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="authors-addresses">
