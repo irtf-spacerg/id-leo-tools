@@ -24,7 +24,8 @@ PUBLIC = ROOT / "public"
 
 CLASSES = {
     "Simulator", "Emulator", "Testbed", "In-orbit platform", "Dataset / data",
-    "Measurement", "Implementation", "Library", "Visualizer", "Research platform",
+    "Measurement", "Implementation", "Library", "Design tool", "Visualizer",
+    "Research platform",
     "Meta-resource", "Commercial / service", "Unresolved", "Other",
 }
 DOMAINS = {

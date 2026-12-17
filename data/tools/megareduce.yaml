@@ -1,5 +1,5 @@
 name: MegaReduce
-class: Implementation
+class: Design tool
 subtype: Constellation sizing under survivability constraints
 domains:
 - LEO

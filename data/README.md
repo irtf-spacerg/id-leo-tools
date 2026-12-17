@@ -34,8 +34,8 @@ listed in the survey draft instead.
 ## Allowed values
 
 - `class`: Simulator, Emulator, Testbed, In-orbit platform, Dataset / data,
-  Measurement, Implementation, Library, Visualizer, Research platform,
-  Meta-resource, Commercial / service, Unresolved, Other
+  Measurement, Implementation, Library, Design tool, Visualizer,
+  Research platform, Meta-resource, Commercial / service, Unresolved, Other
 - `domains`: LEO, Deep space / DTN, IoT, NTN-5G, GEO / DVB, Optical,
   Orbital compute, Ground segment, Orbits / astro, Security, Transport, Other
 - `real_stack`: yes, no, partial, na

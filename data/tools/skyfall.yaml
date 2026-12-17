@@ -1,5 +1,5 @@
 name: SKYFALL
-class: Implementation
+class: Design tool
 subtype: Bottleneck-ISL and link-flooding attack analysis
 domains:
 - LEO

@@ -1,5 +1,5 @@
 name: Contact Plan Designer (CPD)
-class: Implementation
+class: Design tool
 subtype: Contact plan computation and design tool
 domains:
 - Deep space / DTN

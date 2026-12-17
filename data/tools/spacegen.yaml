@@ -1,5 +1,5 @@
 name: SpaceGEN
-class: Implementation
+class: Design tool
 subtype: Synthetic CDN trace generator
 domains:
 - LEO

@@ -1,5 +1,5 @@
 name: TinyLEO
-class: Implementation
+class: Design tool
 subtype: Sparse constellation design toolkit
 domains:
 - LEO
