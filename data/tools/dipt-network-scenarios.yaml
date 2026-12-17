@@ -14,8 +14,7 @@ inputs: JSON
 outputs: Drives the QUIC workbench; pcaps, qlogs and logs
 language: JSON
 license: Apache-2.0 / MIT (in workbench)
-maintenance: active
-maintenance_detail: Yes (with workbench)
+activity_detail: Developed with the DIPT QUIC workbench
 last_activity: 2026-06
 url: https://github.com/deepspaceip/deepspace-ip-simulations
 publication: draft-ietf-tiptop-quic-profile

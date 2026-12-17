@@ -14,8 +14,6 @@ inputs: Open client (RPi-class)
 outputs: Web dashboards; bulk data by arrangement
 language: Open-source client
 license: Open source
-maintenance: active
-maintenance_detail: 'Yes'
 last_activity: '2026'
 url: https://starlinkstatus.space
 publication: IEEE 2024 (10622394)

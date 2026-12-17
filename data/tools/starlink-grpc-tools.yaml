@@ -14,8 +14,7 @@ inputs: Local gRPC polling
 outputs: CSV; SQLite; InfluxDB; Prometheus; MQTT; PNG
 language: Python
 license: Unlicense (public domain)
-maintenance: active
-maintenance_detail: Yes (v1.2.5 2026-03)
+activity_detail: v1.2.5 2026-03
 last_activity: 2026-03
 url: https://github.com/sparky8512/starlink-grpc-tools
 publication: None (community; cited in many papers)

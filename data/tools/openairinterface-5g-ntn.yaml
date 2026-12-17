@@ -15,8 +15,7 @@ inputs: Config files (NTN GEO/LEO presets in-tree)
 outputs: Real 5G traffic; logs
 language: C
 license: OAI Public License v1.1
-maintenance: active
-maintenance_detail: Yes (weekly tags through 2025; Fraunhofer IIS contributions)
+activity_detail: Weekly tags through 2025; Fraunhofer IIS contributions
 last_activity: '2025'
 url: https://gitlab.eurecom.fr/oai/openairinterface5g
 publication: IEEE FNWF 2022; IEEE Access 2024

@@ -14,8 +14,7 @@ inputs: AAP2 API; config
 outputs: Bundle traffic
 language: C (+Python tooling)
 license: AGPL-3.0 (commercial available)
-maintenance: active
-maintenance_detail: Yes (activity 2026-07)
+activity_detail: Activity 2026-07
 last_activity: 2026-07
 url: https://gitlab.com/d3tn/ud3tn
 publication: RFC 9171; arXiv:2407.17166

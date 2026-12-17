@@ -13,8 +13,6 @@ inputs: Trace files
 outputs: Live emulated link
 language: C (kernel module)
 license: GPLv2
-maintenance: active
-maintenance_detail: Yes (2025)
 last_activity: '2025'
 url: https://github.com/cs7org/TheaterQ
 publication: arXiv:2510.27057 (2025)

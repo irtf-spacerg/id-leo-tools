@@ -14,8 +14,7 @@ inputs: Scenario configs; SimPlugins
 outputs: Simulation results
 language: C# (archived) / Go successor
 license: Apache-2.0
-maintenance: active
-maintenance_detail: Yes (successor active; original archived 2025-11)
+activity_detail: Original archived 2025-11; development continues in the successor
 last_activity: '2026'
 url: https://github.com/polaris-slo-cloud/stardust
 publication: arXiv:2506.01513 (2025)

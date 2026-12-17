@@ -12,8 +12,7 @@ inputs: StarPerf HDF5 outputs; configs
 outputs: Simulation results
 language: Mixed
 license: MIT
-maintenance: active
-maintenance_detail: Pushed 2026-01
+activity_detail: Pushed 2026-01
 last_activity: 2026-01
 url: https://github.com/SpaceNetLab/Satitch
 publication: IEEE INFOCOM 2026

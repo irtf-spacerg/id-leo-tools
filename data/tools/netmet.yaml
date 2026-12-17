@@ -14,8 +14,7 @@ inputs: In-browser tests (M-Lab; Akamai DASH)
 outputs: Per-network results in extension UI
 language: JavaScript
 license: None (UNKNOWN)
-maintenance: low
-maintenance_detail: Borderline (v2.0 2024-07; last push 2025-02)
+activity_detail: v2.0 2024-07; last push 2025-02
 last_activity: 2025-02
 url: https://github.com/boserohan/netmet
 publication: None found

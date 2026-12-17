@@ -14,8 +14,7 @@ inputs: N/A
 outputs: Archives via mediaTUM (formats TBC; site unreachable during check)
 language: N/A
 license: UNKNOWN (verify on mediaTUM)
-maintenance: inactive
-maintenance_detail: Static snapshot
+activity_detail: Static snapshot
 last_activity: 2025-09 (campaign end)
 url: https://mediatum.ub.tum.de/1840504
 publication: ACM WWW 2026 (arXiv:2510.13710)

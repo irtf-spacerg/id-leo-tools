@@ -14,8 +14,7 @@ inputs: Dish gRPC; GPS coords; TLEs; pings
 outputs: CSV; obstruction maps; MP4 visualizations; Grafana
 language: Python
 license: GPL-3.0
-maintenance: active
-maintenance_detail: Yes (last push 2026-01; 59 stars)
+activity_detail: Last push 2026-01; 59 stars
 last_activity: 2026-01
 url: https://github.com/clarkzjw/LEOViz
 publication: ACM LEO-NET 2024

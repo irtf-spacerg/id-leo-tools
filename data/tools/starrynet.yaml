@@ -13,8 +13,7 @@ inputs: config.json; ground station lat/long; Python API
 outputs: Routing tables; ping/iperf results; per-node position data
 language: Python
 license: MIT
-maintenance: active
-maintenance_detail: Yes (last push 2026-05; 139 stars)
+activity_detail: Last push 2026-05; 139 stars
 last_activity: 2026-05
 url: https://github.com/SpaceNetLab/StarryNet
 publication: USENIX NSDI 2023

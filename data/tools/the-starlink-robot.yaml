@@ -14,8 +14,7 @@ inputs: N/A
 outputs: ROS bags; CSV; HDF5
 language: Python/ROS
 license: Open (see repo)
-maintenance: active
-maintenance_detail: Yes (docs maintained 2026)
+activity_detail: Docs maintained 2026
 last_activity: '2026'
 url: https://github.com/StarlinkRobot
 publication: EAIS 2026 (arXiv:2506.19781)

@@ -16,8 +16,7 @@ inputs: User-configurable YAML for nodes, terminals, constellations, protocols a
 outputs: Live globe and topology views in the browser; REST and WebSocket APIs; link history; terminals into every node; results from the real stacks
 language: Python, TypeScript
 license: AGPL-3.0-only (catalog and example sessions also CC0-1.0)
-maintenance: active
-maintenance_detail: Release 0.8.1 (2026-11), published as container images and a Helm chart
+activity_detail: Release 0.8.1 (2026-11), published as container images and a Helm chart
 last_activity: 2026-11
 url: https://github.com/dotchance/nodalarc
 contact: Chance Whaley (.chance / dotchance)

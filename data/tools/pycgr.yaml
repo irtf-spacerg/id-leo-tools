@@ -13,8 +13,7 @@ inputs: Contact plans
 outputs: Route computations
 language: Python
 license: Unspecified
-maintenance: inactive
-maintenance_detail: No (last update 2023-04)
+activity_detail: Last update 2023-04
 last_activity: 2023-04
 url: https://bitbucket.org/juanfraire/pycgr
 publication: JNCA 2021 CGR tutorial

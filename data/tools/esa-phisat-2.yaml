@@ -13,8 +13,7 @@ inputs: Apps via ESA / NMF
 outputs: Experiment results
 language: Java (NMF open source)
 license: NMF open source; access via ESA
-maintenance: active
-maintenance_detail: Yes (routine ops since mid-2025)
+activity_detail: Routine ops since mid-2025
 last_activity: '2026'
 url: https://www.esa.int/Applications/Observing_the_Earth/Phsat-2
 publication: ESA Phi-lab pages

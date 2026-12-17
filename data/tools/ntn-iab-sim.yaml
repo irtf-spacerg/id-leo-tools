@@ -13,8 +13,7 @@ inputs: Simulator configs
 outputs: Simulation results
 language: C++
 license: GPLv3
-maintenance: low
-maintenance_detail: Low (last push 2024-09)
+activity_detail: Last push 2024-09
 last_activity: 2024-09
 url: https://github.com/telematics-lab/NTN_IAB_Sim
 publication: SATIABLE project papers

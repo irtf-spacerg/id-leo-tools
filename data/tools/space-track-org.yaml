@@ -14,8 +14,6 @@ inputs: REST API (account required)
 outputs: OMM XML/KVN/JSON/CSV; legacy TLE
 language: N/A
 license: Free account; redistribution restricted
-maintenance: active
-maintenance_detail: 'Yes'
 last_activity: '2026'
 url: https://www.space-track.org
 publication: N/A (operational service)

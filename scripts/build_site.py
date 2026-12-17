@@ -32,10 +32,12 @@ DOMAINS = {
     "Orbital compute", "Ground segment", "Orbits / astro", "Security",
     "Transport", "Other",
 }
-MAINTENANCE = {"active", "low", "inactive", "planned", "unknown"}
 REAL_STACK = {"yes", "no", "partial", "na"}
 SOURCES = {"dagstuhl", "sweep", "community"}
 REQUIRED = ["name", "class", "subtype", "domains", "url"]
+# Fields dropped from the schema. Submissions written against the old template
+# still validate, with a warning, but the values are not published.
+RETIRED = {"maintenance", "maintenance_detail"}
 
 # yaml key -> key expected by the site's JavaScript
 JS_KEYS = {
@@ -43,7 +45,7 @@ JS_KEYS = {
     "domains": "dom", "domain_detail": "domRaw", "dynamics": "dyn",
     "layers": "layers", "real_stack": "real", "real_stack_detail": "realRaw",
     "scale": "scale", "inputs": "inp", "outputs": "out", "language": "lang",
-    "license": "lic", "maintenance": "maint", "maintenance_detail": "maintRaw",
+    "license": "lic", "activity_detail": "actRaw",
     "last_activity": "last", "url": "url", "publication": "pub",
     "contact": "contact", "notes": "notes", "source": "src",
     "added": "added", "verified": "verified",
@@ -111,8 +113,7 @@ def load_tools():
             for d in doms:
                 if d not in DOMAINS:
                     errors.append(f"{f.name}: unknown domain '{d}'")
-        for field, allowed in [("maintenance", MAINTENANCE),
-                               ("real_stack", REAL_STACK), ("source", SOURCES)]:
+        for field, allowed in [("real_stack", REAL_STACK), ("source", SOURCES)]:
             v = rec.get(field)
             if v is not None and str(v) not in allowed:
                 errors.append(f"{f.name}: '{field}' must be one of {sorted(allowed)}, got '{v}'")
@@ -120,7 +121,11 @@ def load_tools():
         if n in names:
             errors.append(f"{f.name}: duplicate tool name '{n}' (also in {names[n]})")
         names[n] = f.name
-        unknown = set(rec) - set(JS_KEYS) - {"added"}
+        retired = RETIRED & set(rec)
+        if retired:
+            print(f"warning: {f.name}: ignoring retired fields {sorted(retired)}; "
+                  "use last_activity and activity_detail", file=sys.stderr)
+        unknown = set(rec) - set(JS_KEYS) - RETIRED
         if unknown:
             errors.append(f"{f.name}: unknown fields {sorted(unknown)}")
         tools.append(rec)
@@ -137,7 +142,6 @@ def to_js(rec):
     out.setdefault("clsRaw", out.get("cls", ""))
     out.setdefault("domRaw", "; ".join(out.get("dom", [])))
     out.setdefault("real", "na")
-    out.setdefault("maint", "unknown")
     out.setdefault("last", "")
     out.setdefault("src", "community")
     for k in ("contact", "pub", "notes", "sub", "lang", "lic"):

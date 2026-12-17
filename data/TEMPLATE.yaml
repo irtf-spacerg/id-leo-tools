@@ -17,13 +17,12 @@ inputs: Input formats
 outputs: Output formats
 language: Implementation language(s)
 license: SPDX id or short description
-maintenance: unknown        # active | low | inactive | planned | unknown
-maintenance_detail: Optional evidence (release, last push)
-last_activity: YYYY-MM
+last_activity: YYYY-MM      # last release, push or data update
+activity_detail: Optional evidence for that date (release, last push, end of a campaign)
 url: https://example.org/repo
 publication: Venue + year, DOI or arXiv id
 contact: Name (affiliation) or org
 notes: Anything else a researcher should know (access model, caveats, related tools)
 source: community           # dagstuhl | sweep | community
 added: YYYY-MM
-verified: YYYY-MM           # when someone last checked url/maintenance by hand
+verified: YYYY-MM           # when someone last checked url/last_activity by hand

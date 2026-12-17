@@ -14,8 +14,7 @@ inputs: 9600-baud packet radio (FT-817 + TNC4 + Raspberry Pi)
 outputs: Bundle delivery and store-and-forward validation results
 language: Not yet published
 license: Not yet published
-maintenance: active
-maintenance_detail: Phase 1 operational 2026; recruiting collaborators
+activity_detail: Phase 1 operational 2026; recruiting collaborators
 last_activity: '2026'
 url: https://radiant.amsat-uk.org
 publication: AMSAT News Service bulletins (2026)

@@ -14,8 +14,7 @@ inputs: N/A
 outputs: CSV + feature docs + notebooks
 language: Python notebooks
 license: CC BY-SA 4.0
-maintenance: inactive
-maintenance_detail: Frozen (campaign concluded)
+activity_detail: Campaign concluded
 last_activity: 2025-08
 url: https://github.com/sys-uos/WetLinks
 publication: TMA 2024

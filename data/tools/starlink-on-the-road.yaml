@@ -14,8 +14,7 @@ inputs: N/A
 outputs: CSV
 language: N/A
 license: CC BY-SA 4.0
-maintenance: inactive
-maintenance_detail: Frozen
+activity_detail: Static dataset
 last_activity: 2024-05
 url: https://github.com/sys-uos/Starlink-on-the-Road
 publication: TMA 2024

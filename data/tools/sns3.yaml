@@ -14,8 +14,7 @@ inputs: ns-3 scenario configs
 outputs: ns-3 traces/statistics
 language: C++
 license: GPL-3.0
-maintenance: active
-maintenance_detail: Yes (last push 2025-11; 215 stars; CNES fork)
+activity_detail: Last push 2025-11; 215 stars; CNES fork
 last_activity: 2025-11
 url: https://github.com/sns3/sns3-satellite
 publication: SIMUTools 2014

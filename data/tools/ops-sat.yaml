@@ -13,8 +13,7 @@ inputs: Experimenter software via ESA programme
 outputs: Experiment results
 language: Various
 license: Open experimenter programme
-maintenance: inactive
-maintenance_detail: Mission ended (reentry 2024-05); successor VOLT ~2026
+activity_detail: Mission ended (reentry 2024-05); successor VOLT ~2026
 last_activity: 2024-05
 url: https://opssat.esa.int/
 publication: ESA mission pages; eoPortal

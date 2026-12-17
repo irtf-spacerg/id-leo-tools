@@ -13,8 +13,7 @@ inputs: TLE + fixed-width config files
 outputs: Logs/CSV traces
 language: C++17
 license: MIT
-maintenance: inactive
-maintenance_detail: No (dormant since 2022-11; 31 stars)
+activity_detail: Last push 2022-11; 31 stars
 last_activity: 2022-11
 url: https://github.com/cmuabstract/cote
 publication: ASPLOS 2020 (Orbital Edge Computing)

@@ -13,8 +13,7 @@ inputs: Contact plans (dtn-tvg-util compatible)
 outputs: Simulation results
 language: Python
 license: MIT
-maintenance: inactive
-maintenance_detail: No (last push 2022-12)
+activity_detail: Last push 2022-12
 last_activity: 2022-12
 url: https://github.com/ducktec/pydtnsim
 publication: TU Dresden CGR research

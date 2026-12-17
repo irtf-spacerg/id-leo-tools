@@ -10,9 +10,9 @@ Start from [`TEMPLATE.yaml`](TEMPLATE.yaml), or use the "Suggest a tool" form
 on the registry page, which composes the YAML for you. CI validates the
 schema on every PR.
 
-Corrections are as welcome as additions. Maintenance states in particular
-are best-effort snapshots (see `verified:` in each file); if you know better,
-send a PR that fixes the state and bumps `verified:`.
+Corrections are as welcome as additions. Activity dates in particular are
+best-effort snapshots (see `verified:` in each file); if you know better,
+send a PR that fixes `last_activity:` and bumps `verified:`.
 
 ## Inclusion criteria
 
@@ -23,11 +23,11 @@ An entry should be:
    include some satellite data;
 2. usable by others: a public artifact (code, data, service) or a documented
    access program (testbed sign-up, experimenter call);
-3. verifiable: a working URL and, where claims matter (scale, maintenance),
+3. verifiable: a working URL and, where claims matter (scale, activity),
    a publication or repository that backs them.
 
-Historic but influential tools (e.g. unmaintained simulators that papers
-still compare against) belong in the registry with `maintenance: inactive`.
+Historic but influential tools (e.g. older simulators that papers still
+compare against) belong in the registry, with the date of their last activity.
 Tools announced in papers without a public artifact do not; they can be
 listed in the survey draft instead.
 
@@ -38,10 +38,18 @@ listed in the survey draft instead.
   Meta-resource, Commercial / service, Unresolved, Other
 - `domains`: LEO, Deep space / DTN, IoT, NTN-5G, GEO / DVB, Optical,
   Orbital compute, Ground segment, Orbits / astro, Security, Transport, Other
-- `maintenance`: active, low, inactive, planned, unknown
 - `real_stack`: yes, no, partial, na
 - `source`: dagstuhl (Dagstuhl 26062 collection), sweep (July 2026
   literature/web sweep), community (submitted afterwards)
+
+## Activity
+
+The registry records when a tool was last active and leaves the judgment to
+the reader, since a tool with no recent commits may still be in wide use.
+`last_activity` is the date of the last release, push or data update, and
+`activity_detail` gives the evidence for it. The earlier `maintenance` and
+`maintenance_detail` fields are retired: the validator accepts them with a
+warning and does not publish them.
 
 ## Provenance
 

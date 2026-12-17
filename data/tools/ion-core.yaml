@@ -13,8 +13,7 @@ inputs: Contact plans; config
 outputs: Bundle traffic
 language: C
 license: Caltech open source
-maintenance: active
-maintenance_detail: Yes (pushed 2026-04)
+activity_detail: Pushed 2026-04
 last_activity: 2026-04
 url: https://github.com/nasa-jpl/ion-core
 publication: RFC 9171

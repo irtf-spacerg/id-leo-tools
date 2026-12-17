@@ -13,8 +13,7 @@ inputs: JSON configs + TLE files
 outputs: Logs + analytics pipeline (CSV)
 language: Python
 license: MIT
-maintenance: inactive
-maintenance_detail: No (last push 2024-09; 58 stars)
+activity_detail: Last push 2024-09; 58 stars
 last_activity: 2024-09
 url: https://github.com/microsoft/CosmicBeats-Simulator
 publication: ACM MobiCom 2024 (CosMAC)

@@ -13,8 +13,7 @@ inputs: JSON topology/events/traffic; QUIC transport params
 outputs: CLI stats; synthetic pcap with TLS keylog; qlog
 language: Rust
 license: Apache-2.0 / MIT
-maintenance: active
-maintenance_detail: Yes (last push 2026-06; 42 stars)
+activity_detail: Last push 2026-06; 42 stars
 last_activity: 2026-06
 url: https://github.com/deepspaceip/dipt-quic-workbench
 publication: IETF TIPTOP drafts (quic-profile; ip-architecture)

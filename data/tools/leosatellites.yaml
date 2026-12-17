@@ -13,8 +13,7 @@ inputs: OMNeT++ NED/INI
 outputs: OMNeT++ results
 language: C++
 license: GPL-3.0
-maintenance: active
-maintenance_detail: Yes (last push 2026-04; 81 stars)
+activity_detail: Last push 2026-04; 81 stars
 last_activity: 2026-04
 url: https://github.com/Avian688/leosatellites
 publication: OMNeT++ Summit 2021 (arXiv:2109.12046)

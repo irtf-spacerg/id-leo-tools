@@ -12,8 +12,7 @@ inputs: n/a
 outputs: Code and data pipeline
 language: Python
 license: Not stated
-maintenance: active
-maintenance_detail: Published 2026
+activity_detail: Published 2026
 last_activity: '2026'
 url: https://github.com/SPEAR-Research-Lab/Horizon-Predicting-Starlink-Performance
 publication: ACM SIGMETRICS 2026

@@ -14,8 +14,7 @@ inputs: Censys-style target lists
 outputs: Scamper warts to Python dataframes
 language: Python
 license: None (UNKNOWN)
-maintenance: active
-maintenance_detail: Yes (last push 2026-05)
+activity_detail: Last push 2026-05
 last_activity: 2026-05
 url: https://github.com/UCLA-SCaN/roman_hitchhiking
 publication: ACM LEO-NET 2025

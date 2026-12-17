@@ -13,8 +13,7 @@ inputs: TLE archives
 outputs: Analysis results and dataset
 language: Python
 license: MIT
-maintenance: low
-maintenance_detail: Last push 2024-12; successor CosmicDancePro (arXiv 2026)
+activity_detail: Last push 2024-12; successor CosmicDancePro (arXiv 2026)
 last_activity: 2024-12
 url: https://github.com/suvambasak/CosmicDance
 publication: ACM IMC 2024

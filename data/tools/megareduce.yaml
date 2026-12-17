@@ -12,8 +12,7 @@ inputs: Constraints and configs
 outputs: Optimized designs
 language: Mixed
 license: Not stated
-maintenance: low
-maintenance_detail: Last push 2025-05
+activity_detail: Last push 2025-05
 last_activity: 2025-05
 url: https://github.com/SpaceNetLab/MegaReduce
 publication: IEEE INFOCOM 2024

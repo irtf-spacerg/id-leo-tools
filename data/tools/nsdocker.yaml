@@ -14,8 +14,7 @@ inputs: ns-3 scenario configs
 outputs: ns-3 traces + container measurements
 language: UNKNOWN
 license: UNKNOWN
-maintenance: inactive
-maintenance_detail: No public repo found
+activity_detail: No public repo found
 last_activity: N/A
 url: https://dl.acm.org/doi/10.1145/3735358.3737767
 publication: APNet 2025

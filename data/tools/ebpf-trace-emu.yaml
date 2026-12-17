@@ -13,8 +13,7 @@ inputs: Text trace files (irtt JSON converter included)
 outputs: Live emulated link; measure via irtt/iperf3
 language: Python + C
 license: None (UNKNOWN)
-maintenance: active
-maintenance_detail: Yes (last push 2026-06; 4 stars)
+activity_detail: Last push 2026-06; 4 stars
 last_activity: 2026-06
 url: https://github.com/yeliqseu/ebpf-trace-emu
 publication: IEEE Networking Letters 2024/25

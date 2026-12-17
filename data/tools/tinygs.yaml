@@ -14,8 +14,6 @@ inputs: ~$20 ESP32 boards; browser flashing
 outputs: Web dashboards; packets per satellite
 language: C++ (firmware)
 license: Open source
-maintenance: active
-maintenance_detail: 'Yes'
 last_activity: '2026'
 url: https://tinygs.com
 publication: None formal

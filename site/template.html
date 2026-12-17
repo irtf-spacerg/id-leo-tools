@@ -6,9 +6,7 @@
     --bg: #F6F7F9; --panel: #FFFFFF; --panel2: #EFF2F6;
     --ink: #1C2432; --muted: #5A6478; --line: #E3E7EE;
     --accent: #0E7490; --accent-soft: #E0F0F5; --accent-ink: #0B5C73;
-    --ok: #178A50; --ok-bg: #E4F4EC; --warn: #9A6B12; --warn-bg: #FAF0D7;
-    --bad: #B23A2E; --bad-bg: #F9E6E3; --plan: #5F51B8; --plan-bg: #ECE8FA;
-    --unk: #6B7280; --unk-bg: #ECEEF2;
+    --ok: #178A50; --bad: #B23A2E;
     --shadow: 0 1px 2px rgba(20,28,45,.06), 0 4px 14px rgba(20,28,45,.05);
   }
   @media (prefers-color-scheme: dark) {
@@ -16,9 +14,7 @@
       --bg: #0F131B; --panel: #161C27; --panel2: #1C2432;
       --ink: #E6EBF4; --muted: #8B96AB; --line: #242D3D;
       --accent: #22B8CF; --accent-soft: #123642; --accent-ink: #7FD9E8;
-      --ok: #31C97E; --ok-bg: #12301F; --warn: #E2B93B; --warn-bg: #332A10;
-      --bad: #E5715F; --bad-bg: #391A15; --plan: #9D8CFF; --plan-bg: #241F41;
-      --unk: #8B96AB; --unk-bg: #1F2634;
+      --ok: #31C97E; --bad: #E5715F;
       --shadow: 0 1px 2px rgba(0,0,0,.35), 0 4px 14px rgba(0,0,0,.25);
     }
   }
@@ -26,18 +22,14 @@
     --bg: #F6F7F9; --panel: #FFFFFF; --panel2: #EFF2F6;
     --ink: #1C2432; --muted: #5A6478; --line: #E3E7EE;
     --accent: #0E7490; --accent-soft: #E0F0F5; --accent-ink: #0B5C73;
-    --ok: #178A50; --ok-bg: #E4F4EC; --warn: #9A6B12; --warn-bg: #FAF0D7;
-    --bad: #B23A2E; --bad-bg: #F9E6E3; --plan: #5F51B8; --plan-bg: #ECE8FA;
-    --unk: #6B7280; --unk-bg: #ECEEF2;
+    --ok: #178A50; --bad: #B23A2E;
     --shadow: 0 1px 2px rgba(20,28,45,.06), 0 4px 14px rgba(20,28,45,.05);
   }
   :root[data-theme="dark"] {
     --bg: #0F131B; --panel: #161C27; --panel2: #1C2432;
     --ink: #E6EBF4; --muted: #8B96AB; --line: #242D3D;
     --accent: #22B8CF; --accent-soft: #123642; --accent-ink: #7FD9E8;
-    --ok: #31C97E; --ok-bg: #12301F; --warn: #E2B93B; --warn-bg: #332A10;
-    --bad: #E5715F; --bad-bg: #391A15; --plan: #9D8CFF; --plan-bg: #241F41;
-    --unk: #8B96AB; --unk-bg: #1F2634;
+    --ok: #31C97E; --bad: #E5715F;
     --shadow: 0 1px 2px rgba(0,0,0,.35), 0 4px 14px rgba(0,0,0,.25);
   }
   * { box-sizing: border-box; }
@@ -129,17 +121,8 @@
     display: inline-block; font-size: 11.5px; padding: 2px 9px; border-radius: 5px;
     background: var(--accent-soft); color: var(--accent-ink); white-space: nowrap;
   }
-  .dtag { color: var(--muted); font-size: 12px; white-space: nowrap; }
-  .pill {
-    display: inline-flex; align-items: center; gap: 6px; font-size: 12px;
-    padding: 2px 10px; border-radius: 999px; white-space: nowrap;
-  }
-  .pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
-  .m-active { color: var(--ok); background: var(--ok-bg); }
-  .m-low { color: var(--warn); background: var(--warn-bg); }
-  .m-inactive { color: var(--bad); background: var(--bad-bg); }
-  .m-planned { color: var(--plan); background: var(--plan-bg); }
-  .m-unknown { color: var(--unk); background: var(--unk-bg); }
+  .dtag { color: var(--muted); font-size: 12px; }
+  .dtag span { white-space: nowrap; }
   .real-yes { color: var(--ok); font-weight: 600; }
   .real-no { color: var(--muted); }
   .last { color: var(--muted); font-size: 12px; }
@@ -239,7 +222,6 @@
   <div class="fgroups">
     <div class="fgroup" id="f-cls"><span class="flabel">Class</span></div>
     <div class="fgroup" id="f-dom"><span class="flabel">Domain</span></div>
-    <div class="fgroup" id="f-maint"><span class="flabel">Maintenance</span></div>
     <div class="fgroup" id="f-real"><span class="flabel">Real stack</span></div>
     <div class="fgroup" id="f-src"><span class="flabel">Source</span></div>
   </div>
@@ -253,10 +235,7 @@
       <div class="fcell"><label for="s-name">Tool name <span class="req">*</span></label><input id="s-name" type="text"></div>
       <div class="fcell"><label for="s-url">URL (repo or website) <span class="req">*</span></label><input id="s-url" type="url" placeholder="https://&hellip;"></div>
       <div class="fcell"><label for="s-class">Class</label><select id="s-class"></select></div>
-      <div class="fcell"><label for="s-maint">Maintenance</label><select id="s-maint">
-        <option value="active">active</option><option value="low">low activity</option>
-        <option value="inactive">inactive / frozen</option><option value="planned">planned</option>
-        <option value="unknown" selected>unknown</option></select></div>
+      <div class="fcell"><label for="s-last">Last activity</label><input id="s-last" type="text" placeholder="YYYY-MM of the last release, push or update"></div>
       <div class="fcell wide"><label>Domains</label><div class="domchips" id="s-dom"></div></div>
       <div class="fcell wide"><label for="s-sub">One-line description <span class="req">*</span></label><input id="s-sub" type="text" placeholder="e.g. Container-based constellation emulation"></div>
       <div class="fcell"><label for="s-lic">License</label><input id="s-lic" type="text" placeholder="MIT, GPL-3.0, proprietary&hellip;"></div>
@@ -285,8 +264,8 @@
           <th>Domains</th>
           <th>Fidelity / subtype</th>
           <th class="sortable" data-k="real">Real stack <span class="arr"></span></th>
-          <th class="sortable" data-k="maint">Maintenance <span class="arr"></span></th>
           <th class="sortable" data-k="last">Last activity <span class="arr"></span></th>
+          <th class="sortable" data-k="verified">Last verified <span class="arr"></span></th>
           <th>License</th>
         </tr>
       </thead>
@@ -296,10 +275,8 @@
 </main>
 
 <footer>
-  Maintenance states: <span class="pill m-active">active</span> <span class="pill m-low">low activity</span>
-  <span class="pill m-inactive">inactive / frozen</span> <span class="pill m-planned">planned</span>
-  <span class="pill m-unknown">unknown</span>.
-  Entries marked <span class="srcdot">SWEEP</span> were added by the July 2026 web/academic gap sweep; the rest come from the Dagstuhl 26062 collection.
+  <b>Last activity</b> is the most recent release, push or update found when the entry was last verified. A tool with no recent activity may still be in use.
+  Entries marked <span class="srcdot">SWEEP</span> were added by the July 2026 web/academic gap sweep; the rest come from the Dagstuhl 26062 collection and from community submissions.
   <br><br>
   Maintained by the IETF/IRTF Space RG survey effort.
   Data: <a href="data/tools.json">JSON</a> &middot; <a href="data/tools.csv">CSV</a> &middot; <a href="__REPO_URL__">source repository</a>.
@@ -315,9 +292,7 @@ const CLASSES = ["Simulator", "Emulator", "Testbed", "In-orbit platform", "Datas
 const DOMAINS = ["LEO", "Deep space / DTN", "IoT", "NTN-5G", "GEO / DVB", "Optical",
   "Orbital compute", "Ground segment", "Orbits / astro", "Security", "Transport", "Other"];
 
-const state = { q: "", cls: new Set(), dom: new Set(), maint: new Set(), real: new Set(), src: new Set(), sortK: "name", sortDir: 1, open: new Set() };
-const MAINT_ORDER = { active: 0, low: 1, planned: 2, unknown: 3, inactive: 4 };
-const MAINT_LABEL = { active: "active", low: "low activity", planned: "planned", inactive: "inactive", unknown: "unknown" };
+const state = { q: "", cls: new Set(), dom: new Set(), real: new Set(), src: new Set(), sortK: "name", sortDir: 1, open: new Set() };
 const uniq = k => [...new Set(DATA.flatMap(r => Array.isArray(r[k]) ? r[k] : [r[k]]))].sort();
 const esc = s => (s || "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -339,7 +314,6 @@ const realGroup = r => r.real === "yes" ? "yes" : r.real === "na" ? "na" : "no";
 function match(r) {
   if (state.cls.size && !state.cls.has(r.cls)) return false;
   if (state.dom.size && !r.dom.some(d => state.dom.has(d))) return false;
-  if (state.maint.size && !state.maint.has(r.maint)) return false;
   if (state.real.size && !state.real.has(realGroup(r))) return false;
   if (state.src.size && !state.src.has(r.src)) return false;
   if (state.q) {
@@ -355,8 +329,7 @@ function sortRows(rows) {
   const isDate = s => /^\d{4}/.test(s || "");
   return rows.sort((a, b) => {
     let x, y;
-    if (k === "maint") { x = MAINT_ORDER[a.maint]; y = MAINT_ORDER[b.maint]; }
-    else if (k === "real") { x = a.real === "yes" ? 0 : 1; y = b.real === "yes" ? 0 : 1; }
+    if (k === "real") { x = a.real === "yes" ? 0 : 1; y = b.real === "yes" ? 0 : 1; }
     else if (k === "last") {
       // entries without a parseable date always sort below dated ones
       if (isDate(a.last) !== isDate(b.last)) return isDate(a.last) ? -1 : 1;
@@ -373,9 +346,9 @@ function detailHTML(r) {
     ${r.url ? `<div class="dcell wide"><div class="dl">URL</div><div class="dv"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)}</a></div></div>` : ""}
     ${f("Dynamics model", r.dyn)}${f("Layers covered", r.layers)}${f("Scale demonstrated", r.scale)}
     ${f("Inputs", r.inp)}${f("Outputs", r.out)}${f("Language", r.lang)}
-    ${f("Publication", r.pub)}${f("Contact / org", r.contact)}${f("Maintenance detail", r.maintRaw)}
+    ${f("Publication", r.pub)}${f("Contact / org", r.contact)}${f("Activity", r.actRaw)}
     ${r.clsRaw !== r.cls ? f("Original class label", r.clsRaw) : ""}
-    ${r.domRaw !== r.dom.join("; ") ? f("Domain (raw)", r.domRaw) : ""}${f("Last verified", r.verified)}
+    ${r.domRaw !== r.dom.join("; ") ? f("Domain (raw)", r.domRaw) : ""}
     ${r.notes ? `<div class="dcell wide"><div class="dl">Notes / gaps</div><div class="dv">${esc(r.notes)}</div></div>` : ""}
   </div>`;
 }
@@ -391,11 +364,11 @@ function render() {
     return `<tr class="item" tabindex="0" data-id="${esc(id)}" aria-expanded="${open}">
       <td><div class="tname">${esc(r.name)} ${r.src === "sweep" ? '<span class="srcdot">SWEEP</span>' : ""}</div><div class="torg">${esc(r.contact)}</div></td>
       <td><span class="cchip">${esc(r.cls)}</span></td>
-      <td><span class="dtag">${r.dom.map(esc).join(" &middot; ")}</span></td>
+      <td><span class="dtag">${r.dom.map(d => `<span>${esc(d)}</span>`).join(" &middot; ")}</span></td>
       <td><span class="sm">${esc(r.sub)}</span></td>
       <td><span class="${r.real === "yes" ? "real-yes" : "real-no"}">${r.real === "yes" ? "yes" : r.real === "na" ? "&mdash;" : r.real === "partial" ? "partial" : "no"}</span></td>
-      <td><span class="pill m-${r.maint}">${MAINT_LABEL[r.maint]}</span></td>
       <td><span class="last mono">${esc(r.last)}</span></td>
+      <td><span class="last mono">${esc(r.verified)}</span></td>
       <td><span class="sm" title="${esc(r.lic)}">${esc((r.lic || "").length > 26 ? r.lic.slice(0, 24) + "…" : r.lic)}</span></td>
     </tr>${open ? `<tr class="detail"><td colspan="8">${detailHTML(r)}</td></tr>` : ""}`;
   }).join("");
@@ -414,12 +387,10 @@ function render() {
 }
 
 (function () {
-  const active = DATA.filter(r => r.maint === "active").length;
   const classes = new Set(DATA.map(r => r.cls)).size;
   const doms = new Set(DATA.flatMap(r => r.dom)).size;
   document.getElementById("hstats").innerHTML =
     `<span class="hstat"><b>${DATA.length}</b> entries</span>` +
-    `<span class="hstat"><b>${active}</b> actively maintained</span>` +
     `<span class="hstat"><b>${classes}</b> resource classes</span>` +
     `<span class="hstat"><b>${doms}</b> domains</span>` +
     `<span class="hstat">updated <b class="mono">__BUILD_DATE__</b></span>`;
@@ -427,14 +398,13 @@ function render() {
 
 chips("f-cls", uniq("cls"), "cls");
 chips("f-dom", uniq("dom"), "dom");
-chips("f-maint", ["active", "low", "planned", "inactive", "unknown"], "maint", v => MAINT_LABEL[v]);
 chips("f-real", ["yes", "no", "na"], "real", v => v === "yes" ? "real stack" : v === "no" ? "modeled" : "n/a");
-chips("f-src", ["dagstuhl", "sweep"], "src", v => v === "dagstuhl" ? "Dagstuhl 26062" : "Gap sweep 2026");
+chips("f-src", ["dagstuhl", "sweep", "community"], "src", v => ({ dagstuhl: "Dagstuhl 26062", sweep: "Gap sweep 2026", community: "Community" })[v]);
 
 document.getElementById("q").addEventListener("input", e => { state.q = e.target.value.trim().toLowerCase(); render(); });
 document.getElementById("clear").addEventListener("click", () => {
   state.q = ""; document.getElementById("q").value = "";
-  ["cls", "dom", "maint", "real", "src"].forEach(k => state[k].clear());
+  ["cls", "dom", "real", "src"].forEach(k => state[k].clear());
   document.querySelectorAll(".fgroups .chip.on").forEach(c => c.classList.remove("on"));
   render();
 });
@@ -507,7 +477,7 @@ function toYaml() {
     "url: " + yq(val("s-url")),
   ];
   if (val("s-lic")) lines.push("license: " + yq(val("s-lic")));
-  lines.push("maintenance: " + document.getElementById("s-maint").value);
+  if (val("s-last")) lines.push("last_activity: " + yq(val("s-last")));
   if (val("s-pub")) lines.push("publication: " + yq(val("s-pub")));
   if (val("s-contact")) lines.push("contact: " + yq(val("s-contact")));
   if (val("s-notes")) lines.push("notes: " + yq(val("s-notes").replace(/\s+/g, " ")));

@@ -15,8 +15,7 @@ inputs: AAP2 API
 outputs: Bundle traffic
 language: Rust
 license: Apache 2.0 OR MIT
-maintenance: active
-maintenance_detail: Yes (activity 2026-12)
+activity_detail: Activity 2026-12
 last_activity: 2026-12
 url: https://gitlab.com/d3tn/picod3tn
 publication: https://stintworkshops.org/posters/stint2026-poster-chateau.pdf

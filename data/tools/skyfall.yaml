@@ -13,8 +13,7 @@ inputs: Topology and attack configs
 outputs: Analysis results
 language: Mixed
 license: MIT
-maintenance: low
-maintenance_detail: Last push 2024-10
+activity_detail: Last push 2024-10
 last_activity: 2024-10
 url: https://github.com/SpaceNetLab/SKYFALL
 publication: NDSS 2025

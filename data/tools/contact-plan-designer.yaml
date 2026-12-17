@@ -14,8 +14,7 @@ inputs: YAML scenario files; TLE; SPICE kernels
 outputs: ION and HDTN contact plans; IETF TVR; IPN-V scenario format; STK-style access CSV; JSON
 language: Python + JavaScript
 license: MIT
-maintenance: active
-maintenance_detail: Created 2026-06, active development, live site at contact-plan-designer.space
+activity_detail: Created 2026-06, active development, live site at contact-plan-designer.space
 last_activity: 2026-07
 url: https://gitlab.inria.fr/jfraire/contact-plan-designer
 publication: IEEE SMC-IT 2017 (original concept); 2026 rewrite

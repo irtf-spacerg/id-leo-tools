@@ -12,8 +12,7 @@ inputs: Generation parameters
 outputs: Synthetic CDN traces
 language: Mixed
 license: Not stated
-maintenance: active
-maintenance_detail: Published 2025
+activity_detail: Published 2025
 last_activity: '2025'
 url: https://github.com/ConnectedSystemsLab/SpaceGEN
 publication: ACM SIGCOMM 2025

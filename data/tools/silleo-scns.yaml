@@ -13,13 +13,12 @@ inputs: GUI parameters
 outputs: VTK interactive viz; numpy state (no trace formats)
 language: Python
 license: GPL-3.0
-maintenance: inactive
-maintenance_detail: No (abandoned 2020-11; 111 stars)
+activity_detail: Last activity 2020-11; 111 stars
 last_activity: 2020-11
 url: https://github.com/Ben-Kempton/SILLEO-SCNS
 publication: MSc thesis + companion paper (2020)
 contact: B. Kempton (Christopher Newport Univ.)
-notes: Educational/lightweight; unmaintained
+notes: Educational/lightweight
 source: dagstuhl
 added: 2026-07
 verified: 2026-07

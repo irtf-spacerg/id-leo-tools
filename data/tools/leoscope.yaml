@@ -13,8 +13,7 @@ inputs: Experiment specs (cron + Docker images) via portal/CLI
 outputs: Logs to Azure Blob; public dashboard; LEO link profiles
 language: Python
 license: MIT
-maintenance: active
-maintenance_detail: Yes (last push 2026-06)
+activity_detail: Last push 2026-06
 last_activity: 2026-06
 url: https://leoscope.surrey.ac.uk/
 publication: ACM SIGCOMM CCR 2025

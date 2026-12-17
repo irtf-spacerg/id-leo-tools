@@ -14,8 +14,7 @@ inputs: Python config scripts
 outputs: Logs (latency; hops; saturation); pyrender 3D viz
 language: 'Python (pip: dsns)'
 license: GPL-3.0
-maintenance: active
-maintenance_detail: Yes (created 2025-09; last push 2026-06)
+activity_detail: Created 2025-09; last push 2026-06
 last_activity: 2026-06
 url: https://github.com/ssloxford/DSNS/
 publication: IEEE 3S 2025 (arXiv:2508.04317)

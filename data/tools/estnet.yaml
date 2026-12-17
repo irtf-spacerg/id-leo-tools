@@ -13,8 +13,7 @@ inputs: OMNeT++ configs
 outputs: OMNeT++ results
 language: C++
 license: Open source
-maintenance: inactive
-maintenance_detail: No (dormant since ~2021)
+activity_detail: Last activity around 2021
 last_activity: '2021'
 url: https://github.com/estnet-framework/estnet
 publication: CEAS Space Journal 2020

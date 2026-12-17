@@ -13,8 +13,7 @@ inputs: N/A
 outputs: Results via publications (no public API)
 language: N/A
 license: N/A
-maintenance: active
-maintenance_detail: Yes (ongoing research output)
+activity_detail: Ongoing research output
 last_activity: '2026'
 url: https://www.tudelft.nl/lr/laser-satellite-communications
 publication: Group publications (no flagship testbed paper)

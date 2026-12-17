@@ -13,8 +13,7 @@ inputs: N/A
 outputs: N/A
 language: Open-source HW/SW
 license: Open source
-maintenance: low
-maintenance_detail: Flown; current status unknown (likely decayed)
+activity_detail: Flown; current status unknown (likely decayed)
 last_activity: '2022'
 url: https://abstract.ece.cmu.edu/ta-1/
 publication: SmallSat 2022

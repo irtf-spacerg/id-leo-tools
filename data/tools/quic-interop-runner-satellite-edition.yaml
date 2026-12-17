@@ -15,8 +15,7 @@ inputs: Test case definitions
 outputs: Interop/performance matrices (public results site)
 language: Python
 license: MIT-derived
-maintenance: inactive
-maintenance_detail: No (thesis-era 2022; results site online)
+activity_detail: Thesis work from 2022; results site online
 last_activity: '2022'
 url: https://gitlab.cs.fau.de/sedrubal/masterarbeit/quic-interop-runner
 publication: PAM 2022 (arXiv:2202.08228)

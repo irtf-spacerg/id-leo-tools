@@ -13,8 +13,7 @@ inputs: NETCONF XML sessions
 outputs: NETCONF sessions
 language: Rust
 license: Apache-2.0 / MIT
-maintenance: active
-maintenance_detail: Dormant PoC (last push 2024-11)
+activity_detail: Proof of concept; last push 2024-11
 last_activity: 2024-11
 url: https://github.com/deepspaceip/dipt-netconf-over-quic-proxy
 publication: draft-ietf-netconf-over-quic

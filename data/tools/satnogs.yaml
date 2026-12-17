@@ -14,8 +14,6 @@ inputs: REST APIs; web scheduling
 outputs: Observations; waterfalls; telemetry exports
 language: Python (stack)
 license: Data CC BY-SA; open-source software
-maintenance: active
-maintenance_detail: 'Yes'
 last_activity: '2026'
 url: https://satnogs.org
 publication: SmallSat Conference paper

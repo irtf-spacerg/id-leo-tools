@@ -13,8 +13,7 @@ inputs: Configs
 outputs: Implementation and demo
 language: Mixed
 license: Not stated
-maintenance: low
-maintenance_detail: Last push 2025-01
+activity_detail: Last push 2025-01
 last_activity: 2025-01
 url: https://github.com/dzhao99/SatPipe
 publication: IEEE INFOCOM 2025

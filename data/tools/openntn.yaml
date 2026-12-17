@@ -14,8 +14,7 @@ inputs: Sionna/TensorFlow scripts
 outputs: Channel realizations
 language: Python
 license: MIT
-maintenance: active
-maintenance_detail: Yes (last push 2026-06)
+activity_detail: Last push 2026-06
 last_activity: 2026-06
 url: https://github.com/ant-uni-bremen/OpenNTN
 publication: arXiv 2025-09

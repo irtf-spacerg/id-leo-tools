@@ -13,8 +13,7 @@ inputs: Config; REST/WebSocket API
 outputs: Bundle traffic
 language: Rust
 license: MIT/Apache-2.0
-maintenance: active
-maintenance_detail: Yes (pushed 2026-05)
+activity_detail: Pushed 2026-05
 last_activity: 2026-05
 url: https://github.com/dtn7/dtn7-rs
 publication: RFC 9171

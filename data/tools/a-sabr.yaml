@@ -13,8 +13,7 @@ inputs: Contact plans
 outputs: Route computations
 language: Rust
 license: MIT
-maintenance: active
-maintenance_detail: Yes (pushed 2026-07-07)
+activity_detail: Pushed 2026-07-07
 last_activity: 2026-07
 url: https://github.com/DTN-MTP/A-SABR
 publication: HAL hal-05301072 (2025); CCSDS SABR

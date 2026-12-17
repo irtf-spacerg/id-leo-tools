@@ -12,8 +12,7 @@ inputs: n/a
 outputs: CSV (visibility, contacts) + JSON (nodes, traffic, policy) + AsciiDoc/PDF documentation; tool-neutral
 language: Data only
 license: CC BY 4.0 (CCSDS 2026)
-maintenance: active
-maintenance_detail: Created 2026-04, pushed 2026-07
+activity_detail: Created 2026-04, pushed 2026-07
 last_activity: 2026-07
 url: https://github.com/esa/ccsds-dtn-reference-scenarios
 publication: Companion to a CCSDS Yellow Book (SIS-DTN, 2026)

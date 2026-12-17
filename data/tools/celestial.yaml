@@ -14,8 +14,7 @@ inputs: TOML config; custom kernel/rootfs images
 outputs: App-level results; network state monitoring
 language: Python + Go
 license: GPL-3.0
-maintenance: low
-maintenance_detail: Low (last push 2025-01; 67 stars)
+activity_detail: Last push 2025-01; 67 stars
 last_activity: 2025-01
 url: https://github.com/OpenFogStack/celestial
 publication: ACM/IFIP Middleware 2022

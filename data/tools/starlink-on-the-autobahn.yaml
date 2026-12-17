@@ -14,8 +14,7 @@ inputs: N/A
 outputs: CSV + notebooks + emulation scripts
 language: Python notebooks
 license: CC BY-SA 4.0
-maintenance: inactive
-maintenance_detail: Frozen
+activity_detail: Static dataset
 last_activity: 2025-02
 url: https://github.com/sys-uos/Starlink-on-the-Autobahn
 publication: IEEE OJ-COMS 2025

@@ -13,8 +13,7 @@ inputs: Scenario configs (not public)
 outputs: Performance metrics (not public)
 language: Python
 license: Proprietary, non-commercial, code by registration
-maintenance: unknown
-maintenance_detail: Unknown (closed distribution)
+activity_detail: Closed distribution
 last_activity: Unknown
 url: https://netsys.surrey.ac.uk/softwares/xeoverse/
 publication: IFIP Networking 2024 (arXiv:2406.11366)

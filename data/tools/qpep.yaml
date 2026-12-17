@@ -14,8 +14,7 @@ inputs: Docker testbed configs
 outputs: Benchmark results vs PEPsal/VPN
 language: Go + Python
 license: Clear BSD + Commons Clause
-maintenance: low
-maintenance_detail: Fork active (Project-Faster through 2025-03; original dormant 2022)
+activity_detail: Project-Faster fork pushed through 2025-03; original last active 2022
 last_activity: 2025-03
 url: https://github.com/ssloxford/qpep
 publication: NDSS 2021

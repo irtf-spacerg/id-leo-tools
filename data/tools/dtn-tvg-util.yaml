@@ -13,8 +13,7 @@ inputs: TLEs; scenario params
 outputs: Contact plans / TVGs
 language: Python
 license: MIT
-maintenance: low
-maintenance_detail: Quiet-maintained (activity 2026-06)
+activity_detail: Activity 2026-06
 last_activity: 2026-06
 url: https://gitlab.com/d3tn/dtn-tvg-util
 publication: D3TN/TU Dresden papers

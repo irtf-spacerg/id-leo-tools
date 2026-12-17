@@ -15,8 +15,7 @@ inputs: YAML scenarios; IP mappings
 outputs: Scheduling/handoff latency logs
 language: Python
 license: GPL-3.0
-maintenance: low
-maintenance_detail: Low (last push 2026-04; 7 stars)
+activity_detail: Last push 2026-04; 7 stars
 last_activity: 2026-04
 url: https://github.com/GTkernel/krios
 publication: ACM SoCC 2024

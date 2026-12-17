@@ -13,8 +13,7 @@ inputs: JSON scenarios + epoch files; worker configs
 outputs: Traffic measurements; routing tables; logs
 language: Python
 license: BSD-2-Clause
-maintenance: active
-maintenance_detail: Yes (created 2025-11; last push 2026-06)
+activity_detail: Created 2025-11; last push 2026-06
 last_activity: 2026-06
 url: https://github.com/mSvcBench/NetSatBench
 publication: arXiv:2604.27854 (2026 preprint)

@@ -13,8 +13,7 @@ inputs: As per workbench
 outputs: As per workbench
 language: Rust (within workbench)
 license: Apache-2.0 / MIT
-maintenance: low
-maintenance_detail: With workbench
+activity_detail: Developed with the DIPT QUIC workbench
 last_activity: 2026-06
 url: https://github.com/deepspaceip/dipt-quic-workbench
 publication: draft-ietf-tiptop-ip-architecture

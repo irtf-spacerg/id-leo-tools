@@ -13,8 +13,7 @@ inputs: Mobility configs/traces
 outputs: Message-level reports
 language: Java
 license: GPL-3.0
-maintenance: inactive
-maintenance_detail: No (dormant; last push 2024-12)
+activity_detail: Last push 2024-12
 last_activity: 2024-12
 url: https://github.com/akeranen/the-one
 publication: SIMUTools 2009

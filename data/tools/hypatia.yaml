@@ -13,8 +13,7 @@ inputs: Parametric constellation configs; ground station lists
 outputs: Routing state files; RTT/throughput traces; CesiumJS 3D viz
 language: Python + C++
 license: 'Mixed: satgenpy MIT; ns3-sat-sim GPLv2; satviz MIT'
-maintenance: inactive
-maintenance_detail: No (last push 2024-05; 505 stars; de facto baseline)
+activity_detail: Last push 2024-05; 505 stars; de facto baseline
 last_activity: 2024-05
 url: https://github.com/snkas/hypatia
 publication: ACM IMC 2020

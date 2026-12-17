@@ -15,8 +15,7 @@ inputs: ns-3 scenario configs
 outputs: ns-3 traces
 language: C++
 license: GPL-2.0
-maintenance: active
-maintenance_detail: Yes (releases for ns-3.44/3.46 in 2025)
+activity_detail: Releases for ns-3.44/3.46 in 2025
 last_activity: 2025-10
 url: https://gitlab.com/cttc-lena/nr
 publication: WNS3 2023 (arXiv:2305.05544)

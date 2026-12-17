@@ -13,8 +13,7 @@ inputs: Python constellation params; GS datasets; traffic matrices
 outputs: Throughput/stretch metrics; CSV; interactive 2D/3D HTML viz
 language: Python
 license: MIT
-maintenance: active
-maintenance_detail: Yes (last push 2025-07; young)
+activity_detail: Last push 2025-07
 last_activity: 2025-07
 url: https://suvambasak.github.io/LEOCraft/
 publication: USENIX ATC 2025

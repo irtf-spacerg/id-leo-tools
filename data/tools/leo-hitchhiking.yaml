@@ -14,8 +14,7 @@ inputs: Censys API/BigQuery discovery
 outputs: Public Google BigQuery tables
 language: Python
 license: Apache-2.0
-maintenance: active
-maintenance_detail: Yes (cron collection ongoing; 33 stars)
+activity_detail: Cron collection ongoing; 33 stars
 last_activity: 2025-03
 url: https://github.com/stanford-esrg/LEO_HitchHiking
 publication: ACM SIGMETRICS 2024

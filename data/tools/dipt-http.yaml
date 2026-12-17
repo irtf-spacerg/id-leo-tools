@@ -13,8 +13,7 @@ inputs: Undocumented
 outputs: Undocumented
 language: Rust
 license: Apache-2.0
-maintenance: active
-maintenance_detail: Yes (young; last push 2025-10)
+activity_detail: Last push 2025-10
 last_activity: 2025-10
 url: https://github.com/deepspaceip/dipt-http
 publication: Supports TIPTOP drafts

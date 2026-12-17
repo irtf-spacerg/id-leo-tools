@@ -13,8 +13,7 @@ inputs: cFS configuration
 outputs: Bundle traffic
 language: C
 license: Apache-2.0
-maintenance: active
-maintenance_detail: Yes (both pushed 2026-03)
+activity_detail: Both pushed 2026-03
 last_activity: 2026-03
 url: https://github.com/nasa/bp
 publication: RFC 9171

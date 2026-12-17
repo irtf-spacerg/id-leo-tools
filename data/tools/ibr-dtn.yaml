@@ -13,8 +13,7 @@ inputs: Config
 outputs: Bundle traffic
 language: C++
 license: Apache-2.0
-maintenance: inactive
-maintenance_detail: No (last commit 2024-10; flagged outdated by IPNSIG)
+activity_detail: Last commit 2024-10; flagged outdated by IPNSIG
 last_activity: 2024-10
 url: https://github.com/ibrdtn/ibrdtn
 publication: RFC 5050; CHANTS 2008

@@ -13,8 +13,7 @@ inputs: TLEs; ground coordinates; scenario scripts
 outputs: Telemetry in MongoDB; sFlow-RT; plots
 language: Python
 license: None in repo (UNKNOWN)
-maintenance: active
-maintenance_detail: Yes (last activity 2026-06)
+activity_detail: Last activity 2026-06
 last_activity: 2026-06
 url: https://gitlab.com/camilo.rojas/meteornet
 publication: IEEE ICC Wksp 2024; ASMS/SPSC 2025

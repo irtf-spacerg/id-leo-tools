@@ -13,8 +13,7 @@ inputs: TLE; constellation params
 outputs: ns-3 traces
 language: C++
 license: GPL-2.0
-maintenance: inactive
-maintenance_detail: No (last push 2023-11)
+activity_detail: Last push 2023-11
 last_activity: 2023-11
 url: https://github.com/dadada/ns-3-leo
 publication: IEEE Access 2022

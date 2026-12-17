@@ -13,8 +13,7 @@ inputs: TVG files
 outputs: Simulation results
 language: Python
 license: MIT
-maintenance: low
-maintenance_detail: Quiet-maintained (activity 2026-06)
+activity_detail: Activity 2026-06
 last_activity: 2026-06
 url: https://gitlab.com/d3tn/aiodtnsim
 publication: Walter PhD / D3TN papers

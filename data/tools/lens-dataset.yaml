@@ -14,8 +14,7 @@ inputs: N/A
 outputs: JSON (IRTT); ping logs; processed CSV
 language: Python tooling
 license: Code GPL-3.0; data CC BY-SA 4.0
-maintenance: active
-maintenance_detail: Yes (monthly Zenodo + weekly portal snapshots)
+activity_detail: Monthly Zenodo + weekly portal snapshots
 last_activity: 2026-06
 url: https://github.com/clarkzjw/LENS
 publication: ACM MMSys 2024

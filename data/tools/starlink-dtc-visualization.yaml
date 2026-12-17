@@ -13,8 +13,7 @@ inputs: Ephemeris CSV feed (auto-fetched)
 outputs: Interactive WebGL (no export)
 language: JavaScript
 license: UNKNOWN
-maintenance: active
-maintenance_detail: Yes (live site)
+activity_detail: Live site
 last_activity: 2026-01
 url: https://constellation.jinwei.me/
 publication: None

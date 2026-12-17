@@ -13,8 +13,7 @@ inputs: CSV scenarios (time; RouteID; delay; rate)
 outputs: Live emulated link; measure via apps
 language: Rust
 license: Apache-2.0
-maintenance: active
-maintenance_detail: Yes (last push 2026-04)
+activity_detail: Last push 2026-04
 last_activity: 2026-04
 url: https://github.com/robinohs/phantomlink
 publication: ACM/IRTF ANRW 2025

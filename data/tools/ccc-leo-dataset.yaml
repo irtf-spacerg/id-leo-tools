@@ -14,8 +14,7 @@ inputs: N/A
 outputs: JSON; ping logs; CSV; Turnstile-gated HTTP download
 language: N/A
 license: CC BY-SA 4.0
-maintenance: active
-maintenance_detail: Yes (weekly portal + monthly Zenodo)
+activity_detail: Weekly portal + monthly Zenodo
 last_activity: '2026'
 url: https://lens-starlink.jinwei.me/
 publication: ACM MMSys 2024 (LENS)

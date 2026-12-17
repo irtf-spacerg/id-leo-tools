@@ -13,13 +13,12 @@ inputs: Position traces; scenario configs
 outputs: Simulation results
 language: Java
 license: EPL-2.0
-maintenance: inactive
-maintenance_detail: No (dormant since ~2021; 62 stars)
+activity_detail: Last activity around 2021; 62 stars
 last_activity: '2021'
 url: https://github.com/wjy491156866/SatEdgeSim
 publication: ICCSN 2020
 contact: Jiawei Wei et al.
-notes: first widely cited OEC simulator; abandoned but baseline
+notes: first widely cited OEC simulator; used as a baseline
 source: sweep
 added: 2026-07
 verified: 2026-07

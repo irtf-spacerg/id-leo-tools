@@ -15,8 +15,7 @@ inputs: Celestial configs
 outputs: Experiment results
 language: Go/Python
 license: Open source (parts GPLv3)
-maintenance: low
-maintenance_detail: Marginal (artifact 2024-25)
+activity_detail: Artifact 2024-25
 last_activity: '2025'
 url: https://github.com/3s-rg/komet
 publication: ACM SoCC 2024

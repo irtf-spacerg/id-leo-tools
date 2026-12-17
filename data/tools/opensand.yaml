@@ -13,8 +13,7 @@ inputs: Emulation config; attenuation scenarios
 outputs: Real IP traffic; logs (companion OpenBACH)
 language: C++
 license: GPLv3/LGPLv3
-maintenance: active
-maintenance_detail: Yes (v8.2.0; last push 2025-12)
+activity_detail: v8.2.0; last push 2025-12
 last_activity: 2025-12
 url: https://github.com/CNES/opensand
 publication: Ka Conference 2017 (ex-Platine)

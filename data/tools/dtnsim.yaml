@@ -13,8 +13,7 @@ inputs: Contact plans + INI configs
 outputs: OMNeT++ scalar/vector statistics
 language: C++ (OMNeT++)
 license: MIT
-maintenance: active
-maintenance_detail: Yes (last activity 2026-06; beta)
+activity_detail: Last activity 2026-06; beta
 last_activity: 2026-06
 url: https://gitlab.inria.fr/jfraire/dtnsim
 publication: IEEE SMC-IT 2017

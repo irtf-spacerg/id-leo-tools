@@ -14,8 +14,7 @@ inputs: Experiment applications via Tiansuan Experiment Platform
 outputs: Experiment results/telemetry; open datasets
 language: Mixed (Python; C; Rust)
 license: Varies per repo
-maintenance: active
-maintenance_detail: Yes (GitHub activity through 2026-01)
+activity_detail: GitHub activity through 2026-01
 last_activity: 2026-01
 url: http://www.tiansuan.org.cn/
 publication: IEEE EDGE 2021 (arXiv:2112.14957)
