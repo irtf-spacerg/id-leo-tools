@@ -1,0 +1,24 @@
+name: OpenSAND Measurement Testbed
+class: Measurement
+class_detail: Testbed
+subtype: Automated QUIC and TCP performance measurements over OpenSAND
+domains:
+- LEO
+- GEO / DVB
+- Transport
+- Ground segment
+dynamics: Fixed delay profiles for GEO, MEO and LEO
+layers: Transport and application (QUIC, TCP, HTTP/1.1, HTTP/3), with and without PEPs, over an emulated satellite link
+real_stack: 'yes'
+inputs: Scenario files or command-line parameters (orbit, delay, loss, attenuation, congestion control)
+outputs: Goodput, congestion window, connection setup, time to first byte and web performance results
+language: Shell
+license: Apache-2.0
+last_activity: 2022-09
+url: https://github.com/kosekmi/quic-opensand-emulation
+publication: IFIP Networking 2022, doi:10.23919/IFIPNetworking55013.2022.9829773
+contact: Mike Kosek (TUM)
+notes: Requires OpenSAND (5.2.0 recommended by the authors), qperf and PEPsal. Evaluation scripts are in kosekmi/quic-opensand-evaluation.
+source: community
+added: 2026-12
+verified: 2026-12

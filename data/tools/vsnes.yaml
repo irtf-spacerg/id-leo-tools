@@ -1,0 +1,27 @@
+name: VSNES
+class: Emulator
+class_detail: Simulator
+subtype: Container and VM based satellite network emulation with orbit propagation
+domains:
+- LEO
+- Deep space / DTN
+- NTN-5G
+- GEO / DVB
+- Orbital compute
+- Orbits / astro
+- Ground segment
+- Security
+dynamics: TLE with SGP4 or two-body propagation; links follow line of sight
+layers: Link delay between nodes; routing (olsrd, babel); applications inside VMs and containers
+real_stack: 'yes'
+inputs: TOML scenario configuration; TLE files
+outputs: Cesium 3D visualization (CZML); REST API; MCP server
+language: Python
+license: AGPL-3.0
+last_activity: 2026-10
+url: https://github.com/Fundacio-i2CAT/vsnes
+contact: i2CAT Foundation
+notes: Virtual Satellite Network Emulator System. Nodes can be VMs or containers created by the tool, or external ones it connects to.
+source: community
+added: 2026-12
+verified: 2026-12

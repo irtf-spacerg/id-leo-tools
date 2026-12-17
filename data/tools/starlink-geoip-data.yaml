@@ -1,0 +1,23 @@
+name: starlink-geoip-data
+class: Dataset / data
+class_detail: Measurement
+subtype: Starlink GeoIP dataset with GeoFeed and PoP assignment snapshots and DNS PTR records
+domains:
+- LEO
+- Ground segment
+dynamics: n/a
+layers: Addressing and PoP mapping (GeoIP feed, DNS PTR, BGP announcements)
+real_stack: na
+inputs: n/a
+outputs: CSV and JSON snapshots
+language: Data only; collection code in clarkzjw/starlink-geoip
+license: CC-BY-SA-4.0
+activity_detail: Updated automatically by GitHub Actions
+last_activity: 2026-12
+url: https://github.com/clarkzjw/starlink-geoip-data
+publication: IAB ip-geo workshop 2026
+contact: Jinwei Zhao (UVic PanLab)
+notes: GeoFeed snapshot archive since 2024-01; DNS PTR records since 2024-08; PoP assignment (pops.csv) archive since 2025-10. Also archives Starlink-connected RIPE Atlas probes and PeeringDB records.
+source: community
+added: 2026-12
+verified: 2026-12

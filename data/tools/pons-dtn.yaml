@@ -1,0 +1,20 @@
+name: PONS-dtn
+class: Simulator
+subtype: Python opportunistic network simulator for DTN, built on SimPy
+domains:
+- Deep space / DTN
+- LEO
+dynamics: Contact plans (ION, core contact plan); random waypoint, ONE and ns-2 movement; static graphs
+layers: DTN routing (epidemic, spray and wait, first contact, direct delivery, PRoPHET, static); simulated applications
+real_stack: 'no'
+inputs: Contact plans; GraphML topologies; movement traces; CCSDS DTN reference scenarios
+outputs: Network and routing statistics; event logs; animations
+language: Python
+license: MIT
+last_activity: 2026-11
+url: https://github.com/gh0st42/PONS
+contact: Lars Baumgärtner
+notes: Modular simulator in the style of The ONE. Its scenariorunner tool runs the CCSDS DTN Reference Scenarios without extra code.
+source: community
+added: 2026-12
+verified: 2026-12

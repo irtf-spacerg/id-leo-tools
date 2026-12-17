@@ -1,0 +1,22 @@
+name: NSE2
+class: Emulator
+class_detail: Testbed
+subtype: Containerized network simulation and emulation environment with fluctuating connectivity
+domains:
+- Deep space / DTN
+- LEO
+- Ground segment
+dynamics: Contact plans played back over the running topology
+layers: Emulated links (tc netem); real network stacks and applications in Docker containers
+real_stack: 'yes'
+inputs: Docker Compose topology; contact plan; timed actions; CCSDS DTN reference scenarios
+outputs: Web visualizer or headless runs
+language: Python
+license: ESA-PL Permissive (Type 3) v2.4
+last_activity: 2026-11
+url: https://github.com/esa/nse2
+contact: ESA
+notes: Ships LEO, lunar and Mars example scenarios. Presented with the CCSDS DTN Reference Scenarios at the SPACE RG interim meeting in November 2026.
+source: community
+added: 2026-12
+verified: 2026-12
