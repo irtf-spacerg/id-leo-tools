@@ -1,0 +1,44 @@
+name: Registry check
+
+# Checks links and activity dates every six months and opens an issue with the
+# results. It does not edit the entries. It can also be started by hand from
+# the Actions tab; a second run in the same month updates the open issue.
+
+on:
+  schedule:
+    - cron: '23 5 1 6,12 *'   # 1 June and 1 December
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: registry-check
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Check links and activity dates
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/check_registry.py > report.md
+      - name: Open or update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          title="Registry check, $(date -u '+%B %Y')"
+          number=$(gh issue list --state open --limit 200 --json number,title \
+            | jq -r --arg t "$title" 'map(select(.title == $t)) | .[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file report.md
+          else
+            gh issue create --title "$title" --body-file report.md
+          fi

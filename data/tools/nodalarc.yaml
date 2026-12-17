@@ -16,11 +16,11 @@ inputs: User-configurable YAML for nodes, terminals, constellations, protocols a
 outputs: Live globe and topology views in the browser; REST and WebSocket APIs; link history; terminals into every node; results from the real stacks
 language: Python, TypeScript
 license: AGPL-3.0-only (catalog and example sessions also CC0-1.0)
-activity_detail: Release 0.8.1 (2026-11), published as container images and a Helm chart
-last_activity: 2026-11
+activity_detail: Release 0.8.1 (2026-11), published as container images and a Helm chart; last push 2026-12
+last_activity: 2026-12
 url: https://github.com/dotchance/nodalarc
 contact: Chance Whaley (.chance / dotchance)
 notes: NodalArc is an emulator for space networks. It runs real routers and real protocol software inside a moving model of Earth, Luna and Mars orbits, and you drive all of it from a web browser or from YAML. Everything is configurable - make up your own orbits and satellites, put any terminals on any bus, and place them in any orbit. Orbital mechanics decide when links come up and go down, their delay and their rate. Nodes run FRR or any other container, and their interfaces experience the real delays and link mechanics.
 source: community
 added: 2026-11
-verified: 2026-11
+verified: 2026-12

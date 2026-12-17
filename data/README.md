@@ -51,6 +51,12 @@ the reader, since a tool with no recent commits may still be in wide use.
 `maintenance_detail` fields are retired: the validator accepts them with a
 warning and does not publish them.
 
+Every six months the "Registry check" workflow tests all links, compares the
+recorded dates with the repositories, and opens an issue with what needs
+attention. It does not change any entry: the updates, and the search for new
+tools, are done by hand. It can also be started from the Actions tab, or run
+locally with `python scripts/check_registry.py`.
+
 ## Provenance
 
 The initial data set was collected by the participants of Dagstuhl Seminar
