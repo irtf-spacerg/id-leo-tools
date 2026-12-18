@@ -1,0 +1,11 @@
+name: 'NetAirSat'
+class: 'Simulator'
+subtype: 'NetAirSat simulates real LEO satellite constellations in OMNeT++/INET, linking ground stations, aircraft and user satellites over inter-satellite links with interchangeable routing.'
+domains:
+- LEO
+url: 'https://github.com/TUM-cm/netairsat'
+license: 'LGPL-3.0'
+last_activity: '2026-12'
+contact: 'TUM (Bosk; CM)'
+notes: 'Built for routing and latency studies on real LEO constellation shells; links are delay + datarate only, no radio model; central and per-packet routing, no distributed protocols; one shell per simulation.'
+source: community
