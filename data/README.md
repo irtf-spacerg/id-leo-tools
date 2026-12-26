@@ -42,6 +42,51 @@ listed in the survey draft instead.
 - `source`: dagstuhl (Dagstuhl 26062 collection), sweep (literature
   and web sweeps), community (submitted afterwards)
 
+## What to write
+
+The text between the markers is generated from [`guidance.yaml`](guidance.yaml),
+which also feeds the "Suggest a tool" form and `TEMPLATE.yaml`. Edit that file
+and run `python scripts/build_site.py --write-guidance`.
+
+<!-- from guidance.yaml -->
+- `technical_description`: One to three sentences on what the resource does
+  and how it works.
+  - Simulator, Emulator, Library, Design tool, Visualizer: Say how orbital
+    dynamics or contacts are defined, for example by orbital elements and a
+    named propagator or by a contact plan, and which protocol layers or
+    network functions are covered.
+  - Implementation: Give the protocols, versions and extensions supported and,
+    where relevant, how contacts are configured.
+  - Dataset / data: Say what is measured or described, how, from where and
+    over what period, and give the data formats.
+  - Measurement: Say what is measured, how, and from where.
+  - Testbed, In-orbit platform, Research platform: Describe the links and
+    hardware, and what experimenters can run.
+  - Meta-resource, Commercial / service, Unresolved, Other: Say what the
+    resource provides, and which networks or protocols it covers.
+- `scale`: The largest scale demonstrated, with its unit and preferably the
+  publication that reports it.
+  - Simulator, Emulator, Library, Design tool, Visualizer: Examples: "1,584
+    satellites (Starlink shell 1)"; "16 satellites and 1,500 ground nodes".
+  - Implementation: Examples: "2 Gbit/s between two nodes"; "interoperability
+    test with 5 nodes".
+  - Dataset / data: For a dataset, this is its extent. Examples: "145
+    countries, November 2023 to September 2025"; "2 sites over 6 months, 20
+    GB".
+  - Measurement: Examples: "300 stations in 29 countries"; "one user
+    terminal".
+  - Testbed, In-orbit platform, Research platform: Examples: "30 terminals on
+    6 continents"; "1 CubeSat, over 100 experiment teams".
+  - Meta-resource, Commercial / service, Unresolved, Other: Examples: "120
+    resources listed"; "service in 50 countries".
+- `inputs`: The data or configuration the resource takes. Leave out for a
+  dataset.
+- `outputs`: The data or results the resource produces.
+<!-- end of guidance.yaml -->
+
+`technical_description` will replace `dynamics` and `layers`. Until the existing
+entries are rewritten, it is accepted but not shown on the page.
+
 ## Activity
 
 The registry records when a tool was last active and leaves the judgment to

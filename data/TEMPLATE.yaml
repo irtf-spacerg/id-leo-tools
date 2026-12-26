@@ -9,12 +9,44 @@ subtype: One-line description of what it is
 domains:                    # one or more, from the list in data/README.md
 - LEO
 domain_detail: Optional free-text refinement
-dynamics: How orbits/topology/contacts are defined (TLE+SGP4, Walker generator, contact plans, traces, n/a)
-layers: Which layers it covers (PHY, topology, routing, transport, application)
+# --- from guidance.yaml ---
+# One to three sentences on what the resource does and how it works.
+# - Simulator, Emulator, Library, Design tool, Visualizer: Say how orbital
+#   dynamics or contacts are defined, for example by orbital elements and a
+#   named propagator or by a contact plan, and which protocol layers or
+#   network functions are covered.
+# - Implementation: Give the protocols, versions and extensions supported and,
+#   where relevant, how contacts are configured.
+# - Dataset / data: Say what is measured or described, how, from where and
+#   over what period, and give the data formats.
+# - Measurement: Say what is measured, how, and from where.
+# - Testbed, In-orbit platform, Research platform: Describe the links and
+#   hardware, and what experimenters can run.
+# - Meta-resource, Commercial / service, Unresolved, Other: Say what the
+#   resource provides, and which networks or protocols it covers.
+technical_description: What the resource does and how it works
+# The largest scale demonstrated, with its unit and preferably the publication
+#   that reports it.
+# - Simulator, Emulator, Library, Design tool, Visualizer: Examples: "1,584
+#   satellites (Starlink shell 1)"; "16 satellites and 1,500 ground nodes".
+# - Implementation: Examples: "2 Gbit/s between two nodes"; "interoperability
+#   test with 5 nodes".
+# - Dataset / data: For a dataset, this is its extent. Examples: "145
+#   countries, November 2023 to September 2025"; "2 sites over 6 months, 20
+#   GB".
+# - Measurement: Examples: "300 stations in 29 countries"; "one user
+#   terminal".
+# - Testbed, In-orbit platform, Research platform: Examples: "30 terminals on
+#   6 continents"; "1 CubeSat, over 100 experiment teams".
+# - Meta-resource, Commercial / service, Unresolved, Other: Examples: "120
+#   resources listed"; "service in 50 countries".
+scale: Largest scale demonstrated
+# The data or configuration the resource takes. Leave out for a dataset.
+inputs: Data or configuration taken
+# The data or results the resource produces.
+outputs: Data or results produced
+# --- end of guidance.yaml ---
 real_stack: 'no'            # yes | no | partial | na
-scale: Largest scale demonstrated in a publication
-inputs: Input formats
-outputs: Output formats
 language: Implementation language(s)
 license: SPDX id or short description
 last_activity: YYYY-MM      # last release, push or data update

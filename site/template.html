@@ -169,6 +169,7 @@
   }
   .fcell input.err, .fcell textarea.err { border-color: var(--bad); }
   .fcell textarea { resize: vertical; min-height: 54px; }
+  .fcell .guide { margin: 0 0 3px; color: var(--ink); font-size: 12.5px; max-width: 100ch; }
   .domchips { display: flex; flex-wrap: wrap; gap: 6px; }
   .actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 16px; }
   .btn {
@@ -178,6 +179,10 @@
   .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
   .btn:hover { border-color: var(--accent); }
   #smsg { font-size: 12.5px; color: var(--ok); }
+  .steps { margin-top: 16px; font-size: 13px; max-width: 90ch; }
+  .steps p { margin: 0; }
+  .steps ol { margin: 4px 0 8px; padding-left: 22px; }
+  .steps li { margin: 2px 0; }
   .hint { color: var(--muted); font-size: 12px; margin-top: 10px; }
 
   /* --- shared SPACE RG brand strip (mirrored in both registries) --- */
@@ -241,7 +246,7 @@
 <section id="panel" hidden>
   <div class="card">
     <h2>Suggest a tool</h2>
-    <p class="sub">Fill in what you know; only the starred fields are required. The form composes a YAML record: open a pull request adding it as a file under <span class="mono">data/tools/</span>, or open a prefilled issue and a maintainer will turn it into a PR. See <a href="__REPO_URL__/blob/main/data/README.md">data/README.md</a> for the field reference.</p>
+    <p class="sub">Fill in what you know; only the starred fields are required. The form writes the entry as a YAML file and opens GitHub, where you can propose it as a pull request. If you prefer, open an issue and a maintainer will add the entry. See <a href="__REPO_URL__/blob/main/data/README.md">data/README.md</a> for the field reference and the guidance on what to write for each class.</p>
     <div class="fgrid">
       <div class="fcell"><label for="s-name">Tool name <span class="req">*</span></label><input id="s-name" type="text"></div>
       <div class="fcell"><label for="s-url">URL (repo or website) <span class="req">*</span></label><input id="s-url" type="url" placeholder="https://&hellip;"></div>
@@ -249,18 +254,32 @@
       <div class="fcell"><label for="s-last">Last activity</label><input id="s-last" type="text" placeholder="YYYY-MM of the last release, push or update"></div>
       <div class="fcell wide"><label>Domains</label><div class="domchips" id="s-dom"></div></div>
       <div class="fcell wide"><label for="s-sub">One-line description <span class="req">*</span></label><input id="s-sub" type="text" placeholder="e.g. Container-based constellation emulation"></div>
+      <div class="fcell wide"><label for="s-tech">Technical description</label><p class="guide" id="g-tech"></p><textarea id="s-tech" rows="4" maxlength="2000" aria-describedby="g-tech"></textarea></div>
+      <div class="fcell wide"><label for="s-scale">Scale demonstrated</label><p class="guide" id="g-scale"></p><input id="s-scale" type="text" aria-describedby="g-scale"></div>
+      <div class="fcell"><label for="s-in">Inputs</label><p class="guide" id="g-in"></p><input id="s-in" type="text" aria-describedby="g-in"></div>
+      <div class="fcell"><label for="s-out">Outputs</label><p class="guide" id="g-out"></p><input id="s-out" type="text" aria-describedby="g-out"></div>
       <div class="fcell"><label for="s-lic">License</label><input id="s-lic" type="text" placeholder="MIT, GPL-3.0, proprietary&hellip;"></div>
       <div class="fcell"><label for="s-pub">Reference publication</label><input id="s-pub" type="text" placeholder="Venue + year or DOI/arXiv"></div>
       <div class="fcell wide"><label for="s-contact">Tool contact / organization</label><input id="s-contact" type="text"></div>
-      <div class="fcell wide"><label for="s-notes">Notes (scale, formats, access model&hellip;)</label><textarea id="s-notes"></textarea></div>
+      <div class="fcell wide"><label for="s-notes">Notes (access model, caveats, related tools&hellip;)</label><textarea id="s-notes"></textarea></div>
+    </div>
+    <div class="steps">
+      <p><b>What happens next.</b> The first button copies your entry and opens GitHub, where you need an account. GitHub then guides you:</p>
+      <ol>
+        <li>If asked, choose &ldquo;Fork this repository&rdquo;. This makes your own copy, in which you can propose the file.</li>
+        <li>Check that your entry appears in the file. <b>If the file is empty, paste</b> (Ctrl+V or &#8984;V): your entry is already copied.</li>
+        <li>Choose &ldquo;Commit changes&rdquo;, then &ldquo;Propose changes&rdquo;.</li>
+        <li>Choose &ldquo;Create pull request&rdquo;. The entry is submitted only after this step.</li>
+      </ol>
+      <p>Open an issue instead if you are unsure about the entry, or would like a maintainer to add it for you.</p>
     </div>
     <div class="actions">
-      <button class="btn primary" id="s-copy">Copy as YAML</button>
-      <button class="btn" id="s-issue">Open a prefilled issue</button>
+      <button class="btn primary" id="s-pr">Copy as YAML and create a pull request</button>
+      <button class="btn" id="s-issue">Open an issue instead</button>
+      <button class="btn" id="s-copy">Only copy as YAML</button>
       <button class="btn" id="s-cancel">Cancel</button>
       <span id="smsg" role="status"></span>
     </div>
-    <p class="hint">&ldquo;Copy as YAML&rdquo; puts the record on your clipboard: commit it as <span class="mono">data/tools/&lt;slug&gt;.yaml</span> in a pull request. &ldquo;Open a prefilled issue&rdquo; needs a GitHub account.</p>
   </div>
 </section>
 
@@ -318,6 +337,7 @@
 
 <script>
 const DATA = /*__DATA__*/[];
+const GUIDANCE = /*__GUIDANCE__*/{};
 const REPO_URL = "__REPO_URL__";
 const CLASSES = ["Simulator", "Emulator", "Testbed", "In-orbit platform", "Dataset / data",
   "Measurement", "Implementation", "Library", "Design tool", "Visualizer", "Research platform",
@@ -485,7 +505,12 @@ const suggestBtn = document.getElementById("suggest");
 suggestBtn.addEventListener("click", () => {
   panel.hidden = !panel.hidden;
   suggestBtn.setAttribute("aria-expanded", String(!panel.hidden));
-  if (!panel.hidden) { panel.scrollIntoView({ behavior: "smooth", block: "start" }); document.getElementById("s-name").focus(); }
+  if (!panel.hidden) {
+    // Keep the heading clear of the filter bar, which stays at the top.
+    panel.style.scrollMarginTop = document.querySelector(".controls").offsetHeight + "px";
+    panel.scrollIntoView({ behavior: "smooth", block: "start" });
+    document.getElementById("s-name").focus({ preventScroll: true });
+  }
 });
 document.getElementById("s-cancel").addEventListener("click", () => {
   panel.hidden = true; suggestBtn.setAttribute("aria-expanded", "false");
@@ -493,6 +518,17 @@ document.getElementById("s-cancel").addEventListener("click", () => {
 
 const clsSel = document.getElementById("s-class");
 CLASSES.forEach(c => { const o = document.createElement("option"); o.value = o.textContent = c; clsSel.appendChild(o); });
+// The guidance comes from data/guidance.yaml; some of it depends on the class.
+function guide(k) {
+  const t = GUIDANCE[k];
+  if (typeof t === "string") return t;
+  const g = t.by_class.find(g => g.classes.includes(clsSel.value));
+  return t.general + (g ? " " + g.text : "");
+}
+const GUIDED = [["technical_description", "tech"], ["scale", "scale"], ["inputs", "in"], ["outputs", "out"]];
+const showGuide = () => GUIDED.forEach(([k, id]) => { document.getElementById("g-" + id).textContent = guide(k); });
+clsSel.addEventListener("change", showGuide);
+showGuide();
 const sdom = new Set();
 DOMAINS.forEach(d => {
   const b = document.createElement("button");
@@ -540,6 +576,11 @@ function toYaml() {
     "domains:", ...(sdom.size ? [...sdom] : ["Other"]).map(d => "- " + d),
     "url: " + yq(val("s-url")),
   ];
+  // A field left empty becomes a comment that says what to write in it.
+  GUIDED.forEach(([k, id]) => {
+    const v = val("s-" + id).replace(/\s+/g, " ");
+    lines.push(v ? k + ": " + yq(v) : "# " + k + ": " + guide(k));
+  });
   if (val("s-lic")) lines.push("license: " + yq(val("s-lic")));
   if (val("s-last")) lines.push("last_activity: " + yq(val("s-last")));
   if (val("s-pub")) lines.push("publication: " + yq(val("s-pub")));
@@ -548,23 +589,44 @@ function toYaml() {
   lines.push("source: community");
   return lines.join("\n") + "\n";
 }
-document.getElementById("s-issue").addEventListener("click", () => {
-  if (!checkRequired()) return;
-  const title = "New tool: " + val("s-name");
-  const body = "Proposed registry entry (to be added as `data/tools/" + slugify(val("s-name")) +
-    ".yaml`):\n\n```yaml\n" + toYaml() + "```\n";
-  window.open(REPO_URL + "/issues/new?title=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(body), "_blank", "noopener");
-  document.getElementById("smsg").textContent = "Issue form opened in a new tab.";
-});
-document.getElementById("s-copy").addEventListener("click", async () => {
-  if (!checkRequired()) return;
-  const text = toYaml();
-  try { await navigator.clipboard.writeText(text); }
-  catch (e) {
+const smsg = m => { document.getElementById("smsg").textContent = m; };
+const MAX_URL = 7500;  // GitHub rejects very long addresses
+const fileName = () => slugify(val("s-name")) + ".yaml";
+function copyText(text) {
+  const old = () => {
     const ta = document.createElement("textarea");
     ta.value = text; document.body.appendChild(ta); ta.select();
     document.execCommand("copy"); ta.remove();
-  }
-  document.getElementById("smsg").textContent = "YAML copied - commit it as data/tools/" + slugify(val("s-name")) + ".yaml in a pull request.";
+  };
+  return navigator.clipboard ? navigator.clipboard.writeText(text).catch(old) : Promise.resolve(old());
+}
+document.getElementById("s-pr").addEventListener("click", () => {
+  if (!checkRequired()) return;
+  const text = toYaml();
+  // Not awaited: browsers may block a tab that is opened after a wait.
+  copyText(text);
+  const base = REPO_URL + "/new/main/data/tools?filename=" + encodeURIComponent(fileName());
+  const full = base + "&value=" + encodeURIComponent(text);
+  const fits = full.length <= MAX_URL;
+  window.open(fits ? full : base, "_blank", "noopener");
+  smsg(fits ? "GitHub opened in a new tab. If the file is empty there, paste: your entry is copied."
+            : "GitHub opened in a new tab. The entry is too long to fill in, so paste it there: it is on your clipboard.");
+});
+document.getElementById("s-issue").addEventListener("click", () => {
+  if (!checkRequired()) return;
+  const text = toYaml();
+  const intro = "Proposed registry entry (to be added as `data/tools/" + fileName() + "`):\n\n";
+  const link = body => REPO_URL + "/issues/new?title=" + encodeURIComponent("New tool: " + val("s-name")) + "&body=" + encodeURIComponent(body);
+  const full = link(intro + "```yaml\n" + text + "```\n");
+  const fits = full.length <= MAX_URL;
+  if (!fits) copyText(text);
+  window.open(fits ? full : link(intro), "_blank", "noopener");
+  smsg(fits ? "Issue form opened in a new tab."
+            : "Issue form opened in a new tab. The entry is too long to fill in, so paste it there: it is on your clipboard.");
+});
+document.getElementById("s-copy").addEventListener("click", async () => {
+  if (!checkRequired()) return;
+  await copyText(toYaml());
+  smsg("YAML copied. Commit it as data/tools/" + fileName() + " in a pull request.");
 });
 </script>

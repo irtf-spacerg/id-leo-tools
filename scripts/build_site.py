@@ -5,13 +5,16 @@ Usage:
     python scripts/build_site.py            # validate + build public/
     python scripts/build_site.py --check    # validate only (CI on merge requests)
     python scripts/build_site.py --artifact FILE  # also emit a body-only preview page
+    python scripts/build_site.py --write-guidance  # copy data/guidance.yaml into the docs
 """
 import argparse
 import csv
 import datetime
 import json
+import re
 import shutil
 import sys
+import textwrap
 from pathlib import Path
 
 import yaml
@@ -21,6 +24,9 @@ TOOLS_DIR = ROOT / "data" / "tools"
 TEMPLATE = ROOT / "site" / "template.html"
 STATIC = ROOT / "site" / "static"
 PUBLIC = ROOT / "public"
+GUIDANCE = ROOT / "data" / "guidance.yaml"
+ENTRY_TEMPLATE = ROOT / "data" / "TEMPLATE.yaml"
+DATA_README = ROOT / "data" / "README.md"
 
 CLASSES = {
     "Simulator", "Emulator", "Testbed", "In-orbit platform", "Dataset / data",
@@ -39,6 +45,9 @@ REQUIRED = ["name", "class", "subtype", "domains", "url"]
 # Fields dropped from the schema. Submissions written against the old template
 # still validate, with a warning, but the values are not published.
 RETIRED = {"maintenance", "maintenance_detail"}
+# Fields that new submissions may already carry, but that the page does not show
+# yet. They validate with a warning and are not published.
+UPCOMING = {"technical_description"}
 
 # yaml key -> key expected by the site's JavaScript
 JS_KEYS = {
@@ -126,11 +135,67 @@ def load_tools():
         if retired:
             print(f"warning: {f.name}: ignoring retired fields {sorted(retired)}; "
                   "use last_activity and activity_detail", file=sys.stderr)
-        unknown = set(rec) - set(JS_KEYS) - RETIRED
+        if UPCOMING & set(rec):
+            print(f"warning: {f.name}: {sorted(UPCOMING & set(rec))} is accepted "
+                  "but not published yet", file=sys.stderr)
+        unknown = set(rec) - set(JS_KEYS) - RETIRED - UPCOMING
         if unknown:
             errors.append(f"{f.name}: unknown fields {sorted(unknown)}")
         tools.append(rec)
     return tools, errors
+
+
+def load_guidance():
+    """Read data/guidance.yaml and check that it covers every class once."""
+    g = yaml.safe_load(GUIDANCE.read_text())
+    for k, v in g.items():
+        if isinstance(v, str):
+            continue
+        listed = [c for group in v["by_class"] for c in group["classes"]]
+        if sorted(listed) != sorted(CLASSES):
+            raise SystemExit(f"data/guidance.yaml: {k}: every class must be listed exactly "
+                             f"once; check {sorted(set(listed) ^ CLASSES) or 'the repeated classes'}")
+    return g
+
+
+def guidance_docs(g):
+    """Return {path: text} for the files that repeat the guidance."""
+    samples = {"technical_description": "What the resource does and how it works",
+               "scale": "Largest scale demonstrated",
+               "inputs": "Data or configuration taken",
+               "outputs": "Data or results produced"}
+    fields = {k: (g[k], []) if isinstance(g[k], str) else
+              (g[k]["general"], [(", ".join(x["classes"]), x["text"]) for x in g[k]["by_class"]])
+              for k in samples}
+
+    def comment(text, indent=""):
+        return textwrap.wrap(text, 78, initial_indent="# " + indent,
+                             subsequent_indent="#   " + indent,
+                             break_long_words=False, break_on_hyphens=False)
+
+    lines, md = [], []
+    for k, (general, groups) in fields.items():
+        lines += comment(general)
+        md.append(f"- `{k}`: {general}")
+        for classes, text in groups:
+            lines += comment(f"- {classes}: {text}")
+            md.append(f"  - {classes}: {text}")
+        lines.append(f"{k}: {samples[k]}")
+
+    md = [w for line in md for w in textwrap.wrap(
+        line, 78, subsequent_indent=" " * (len(line) - len(line.lstrip()) + 2),
+        break_long_words=False, break_on_hyphens=False)]
+
+    out = {}
+    for path, start, end, body in (
+            (ENTRY_TEMPLATE, "# --- from guidance.yaml ---", "# --- end of guidance.yaml ---", lines),
+            (DATA_README, "<!-- from guidance.yaml -->", "<!-- end of guidance.yaml -->", md)):
+        text = path.read_text()
+        pattern = re.compile(re.escape(start) + r"\n.*?" + re.escape(end), re.S)
+        if len(pattern.findall(text)) != 1:
+            raise SystemExit(f"{path.name}: the guidance markers were not found")
+        out[path] = pattern.sub(lambda m: "\n".join([start, *body, end]), text)
+    return out
 
 
 def to_js(rec):
@@ -186,7 +251,7 @@ def head_html(cfg, n_tools):
 """
 
 
-def build(tools, cfg, artifact_out=None):
+def build(tools, cfg, guidance, artifact_out=None):
     rows = [to_js(r) for r in sorted(tools, key=lambda r: r["name"].lower())]
     data_js = _json_for_script(rows)
     body = fill_placeholders(TEMPLATE.read_text(), cfg, len(rows))
@@ -197,6 +262,11 @@ def build(tools, cfg, artifact_out=None):
         raise SystemExit("site/template.html: the data placeholder line was not "
                          f"found; it must match exactly {PLACEHOLDER!r}")
     body = body.replace(PLACEHOLDER, f"const DATA = {data_js};")
+    PLACEHOLDER = "const GUIDANCE = /*__GUIDANCE__*/{};"
+    if PLACEHOLDER not in body:
+        raise SystemExit("site/template.html: the guidance placeholder line was not "
+                         f"found; it must match exactly {PLACEHOLDER!r}")
+    body = body.replace(PLACEHOLDER, f"const GUIDANCE = {_json_for_script(guidance)};")
 
     PUBLIC.mkdir(exist_ok=True)
     (PUBLIC / "data").mkdir(exist_ok=True)
@@ -226,10 +296,23 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="validate only")
     ap.add_argument("--artifact", help="also write a body-only preview page to this path")
+    ap.add_argument("--write-guidance", action="store_true",
+                    help="update TEMPLATE.yaml and README.md from data/guidance.yaml")
     args = ap.parse_args()
+
+    guidance = load_guidance()
+    docs = guidance_docs(guidance)
+    if args.write_guidance:
+        for path, text in docs.items():
+            path.write_text(text)
+        print("guidance written to " + ", ".join(p.name for p in docs))
+        return
 
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text())
     tools, errors = load_tools()
+    errors += [f"{p.name}: differs from data/guidance.yaml; run "
+               "python scripts/build_site.py --write-guidance"
+               for p, text in docs.items() if p.read_text() != text]
     if errors:
         print(f"{len(errors)} validation error(s):", file=sys.stderr)
         for e in errors:
@@ -237,7 +320,7 @@ def main():
         sys.exit(1)
     print(f"{len(tools)} tool records validated")
     if not args.check:
-        build(tools, cfg, artifact_out=args.artifact)
+        build(tools, cfg, guidance, artifact_out=args.artifact)
 
 
 if __name__ == "__main__":

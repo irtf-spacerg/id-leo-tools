@@ -1,0 +1,68 @@
+# What to write in the descriptive fields of an entry.
+#
+# This file is the only place to edit the guidance. The "Suggest a tool" form
+# reads it when the site is built. After a change, run
+#     python scripts/build_site.py --write-guidance
+# to update TEMPLATE.yaml and README.md; the validation fails if they differ.
+
+# In each by_class list, every class belongs to exactly one group.
+
+technical_description:
+  general: >-
+    One to three sentences on what the resource does and how it works.
+  by_class:
+  - classes: [Simulator, Emulator, Library, Design tool, Visualizer]
+    text: >-
+      Say how orbital dynamics or contacts are defined, for example by orbital
+      elements and a named propagator or by a contact plan, and which protocol
+      layers or network functions are covered.
+  - classes: [Implementation]
+    text: >-
+      Give the protocols, versions and extensions supported and, where
+      relevant, how contacts are configured.
+  - classes: [Dataset / data]
+    text: >-
+      Say what is measured or described, how, from where and over what period,
+      and give the data formats.
+  - classes: [Measurement]
+    text: >-
+      Say what is measured, how, and from where.
+  - classes: [Testbed, In-orbit platform, Research platform]
+    text: >-
+      Describe the links and hardware, and what experimenters can run.
+  - classes: [Meta-resource, Commercial / service, Unresolved, Other]
+    text: >-
+      Say what the resource provides, and which networks or protocols it covers.
+
+scale:
+  general: >-
+    The largest scale demonstrated, with its unit and preferably the
+    publication that reports it.
+  by_class:
+  - classes: [Simulator, Emulator, Library, Design tool, Visualizer]
+    text: >-
+      Examples: "1,584 satellites (Starlink shell 1)"; "16 satellites and 1,500
+      ground nodes".
+  - classes: [Implementation]
+    text: >-
+      Examples: "2 Gbit/s between two nodes"; "interoperability test with 5
+      nodes".
+  - classes: [Dataset / data]
+    text: >-
+      For a dataset, this is its extent. Examples: "145 countries, November 2023
+      to September 2025"; "2 sites over 6 months, 20 GB".
+  - classes: [Measurement]
+    text: >-
+      Examples: "300 stations in 29 countries"; "one user terminal".
+  - classes: [Testbed, In-orbit platform, Research platform]
+    text: >-
+      Examples: "30 terminals on 6 continents"; "1 CubeSat, over 100 experiment
+      teams".
+  - classes: [Meta-resource, Commercial / service, Unresolved, Other]
+    text: >-
+      Examples: "120 resources listed"; "service in 50 countries".
+
+inputs: >-
+  The data or configuration the resource takes. Leave out for a dataset.
+outputs: >-
+  The data or results the resource produces.
