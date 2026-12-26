@@ -15,7 +15,7 @@ license: Not stated
 activity_detail: Published 2026; last push 2026-12
 last_activity: 2026-12
 url: https://github.com/SPEAR-Research-Lab/Horizon-Predicting-Starlink-Performance
-publication: ACM SIGMETRICS 2026
+publication: ACM SIGMETRICS 2026, doi:10.1145/3805639
 contact: SPEAR lab, TU Delft (Shreedhar, Mohan)
 notes: Global-scale Starlink performance model with a released pipeline.
 source: sweep

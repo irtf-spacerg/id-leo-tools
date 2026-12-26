@@ -15,7 +15,7 @@ license: Not stated
 activity_detail: Last push 2025-05
 last_activity: 2025-05
 url: https://github.com/SpaceNetLab/MegaReduce
-publication: IEEE INFOCOM 2024
+publication: IEEE INFOCOM 2024, doi:10.1109/infocom52122.2024.10621083
 contact: SpaceNetLab, Tsinghua University
 notes: Cost-driven constellation sizing; complements Hypatia-class simulators.
 source: sweep

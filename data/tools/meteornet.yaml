@@ -16,7 +16,7 @@ license: None in repo (UNKNOWN)
 activity_detail: Last activity 2026-06
 last_activity: 2026-06
 url: https://gitlab.com/camilo.rojas/meteornet
-publication: IEEE ICC Wksp 2024; ASMS/SPSC 2025
+publication: IEEE ICC Wksp 2024, doi:10.1109/iccworkshops59551.2024.10615305; ASMS/SPSC 2025
 contact: Camilo Rojas (Univ. Genoa)
 notes: Includes RL task-orchestration scripts; heavy dependency stack
 source: dagstuhl

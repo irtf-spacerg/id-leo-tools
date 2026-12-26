@@ -15,7 +15,7 @@ license: Apache-2.0
 activity_detail: Last push 2025-08
 last_activity: 2025-08
 url: https://github.com/TinyLEO-toolkit/TinyLEO
-publication: ACM SIGCOMM 2025
+publication: ACM SIGCOMM 2025, doi:10.1145/3718958.3750525
 contact: TinyLEO toolkit team
 notes: Released as a community toolkit for demand-driven LEO network design.
 source: sweep

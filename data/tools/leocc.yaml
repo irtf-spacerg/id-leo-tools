@@ -16,7 +16,7 @@ license: MIT
 activity_detail: Pushed 2026-01
 last_activity: 2026-01
 url: https://github.com/SpaceNetLab/LeoCC
-publication: ACM SIGCOMM 2025
+publication: ACM SIGCOMM 2025, doi:10.1145/3718958.3750491
 contact: SpaceNetLab, Tsinghua University
 notes: Congestion control algorithm built for LEO handover dynamics with a public implementation.
 source: sweep

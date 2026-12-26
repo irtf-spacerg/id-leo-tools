@@ -17,7 +17,7 @@ license: AGPL-3.0 (commercial available)
 activity_detail: Last push 2026-11
 last_activity: 2026-11
 url: https://gitlab.com/d3tn/ud3tn
-publication: RFC 9171; arXiv:2407.17166
+publication: RFC 9171; IEEE SMC-IT 2024, doi:10.1109/smc-it61443.2024.00025 (arXiv:2407.17166)
 contact: D3TN GmbH (Felix Walter)
 notes: main European commercial-grade open BP stack; cross-agency interop demos
 source: sweep

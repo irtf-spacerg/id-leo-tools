@@ -16,7 +16,7 @@ license: MIT
 activity_detail: Last push 2023-06
 last_activity: 2023-06
 url: https://github.com/XuyangCaoUCSD/LeoEM
-publication: IEEE INFOCOM 2023 (SaTCP)
+publication: IEEE INFOCOM 2023, doi:10.1109/infocom53939.2023.10228914 (SaTCP)
 contact: UC San Diego (Xuyang Cao; Xinyu Zhang)
 notes: Single-path emulator not full constellation; SaTCP companion artifact
 source: dagstuhl

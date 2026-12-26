@@ -16,7 +16,7 @@ license: GPL-2.0
 activity_detail: Last push 2023-11; repository archived
 last_activity: 2023-11
 url: https://github.com/dadada/ns-3-leo
-publication: IEEE Access 2022
+publication: IEEE Access 2022, doi:10.1109/access.2022.3146770
 contact: Tim Schubert (TU Braunschweig)
 notes: one of two standard ns-3 LEO baselines alongside Hypatia
 source: sweep

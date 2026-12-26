@@ -16,7 +16,7 @@ license: Open source
 activity_detail: v1.1 2026-08
 last_activity: 2026-08
 url: https://github.com/estnet-framework/estnet
-publication: CEAS Space Journal 2020
+publication: CEAS Space Journal 2020, doi:10.1007/s12567-020-00316-6
 contact: Univ. Wuerzburg
 notes: only OMNeT++ framework with spacecraft subsystem models; beside OS3/FLoRaSat
 source: sweep

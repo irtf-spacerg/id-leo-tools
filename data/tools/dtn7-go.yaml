@@ -16,7 +16,7 @@ license: GPL-3.0
 activity_detail: Last push 2026-10
 last_activity: 2026-10
 url: https://github.com/dtn7/dtn7-go
-publication: ADHOC-NOW 2019 (DTN7)
+publication: ADHOC-NOW 2019, doi:10.1007/978-3-030-31831-4_14 (DTN7)
 contact: dtn7 org
 notes: companion BPv7 stack for multi-implementation interop
 source: sweep

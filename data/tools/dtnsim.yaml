@@ -16,7 +16,7 @@ license: MIT
 activity_detail: Last activity 2026-06; beta
 last_activity: 2026-06
 url: https://gitlab.inria.fr/jfraire/dtnsim
-publication: IEEE SMC-IT 2017
+publication: IEEE SMC-IT 2017, doi:10.1109/smc-it.2017.27
 contact: Madoery; Fraire (LCD-UNC/Inria)
 notes: 'Distinguishing feature: runs real ION CGR code in simulation'
 source: dagstuhl

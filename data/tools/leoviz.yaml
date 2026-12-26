@@ -17,7 +17,7 @@ license: GPL-3.0
 activity_detail: Last push 2026-08
 last_activity: 2026-08
 url: https://github.com/clarkzjw/LEOViz
-publication: ACM LEO-NET 2024
+publication: ACM LEO-NET 2024, doi:10.1145/3697253.3697266
 contact: Jinwei Zhao (UVic PanLab)
 notes: Companion software of CCC-LEO testbed
 source: dagstuhl

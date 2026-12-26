@@ -15,7 +15,7 @@ license: CC-BY-SA-4.0
 activity_detail: Updated automatically by GitHub Actions
 last_activity: 2026-12
 url: https://github.com/clarkzjw/starlink-geoip-data
-publication: IAB ip-geo workshop 2026
+publication: IAB ip-geo workshop 2025, https://www.ietf.org/slides/slides-ipgeows-paper-geofeed-in-the-wild-a-case-study-on-starlinkispnet-00.pdf
 contact: Jinwei Zhao (UVic PanLab)
 notes: GeoFeed snapshot archive since 2024-01; DNS PTR records since 2024-08; PoP assignment (pops.csv) archive since 2025-10. Also archives Starlink-connected RIPE Atlas probes and PeeringDB records.
 source: community

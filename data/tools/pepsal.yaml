@@ -17,7 +17,7 @@ license: GPL
 activity_detail: CNES/Viveris maintained; last push 2025-07
 last_activity: 2025-07
 url: https://github.com/CNES/pepsal
-publication: IEEE 2006 (Caini et al.)
+publication: IEEE VTC 2006, doi:10.1109/vetecs.2006.1683339 (Caini et al.)
 contact: CNES / Viveris / Univ. Bologna
 notes: only free maintained reference of the classic satcom TCP PEP
 source: sweep

@@ -17,7 +17,7 @@ license: Clear BSD + Commons Clause
 activity_detail: Project-Faster fork pushed through 2025-03; original last active 2022
 last_activity: 2025-03
 url: https://github.com/ssloxford/qpep
-publication: NDSS 2021
+publication: NDSS 2021, doi:10.14722/ndss.2021.24074
 contact: Oxford SSL (Pavur) / armasuisse
 notes: canonical open answer to PEP-vs-encryption; cited in PANRG/MASQUE discussions
 source: sweep

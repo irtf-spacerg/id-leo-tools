@@ -18,7 +18,7 @@ license: OAI Public License v1.1
 activity_detail: Last push 2026-12; Fraunhofer IIS contributions
 last_activity: 2026-12
 url: https://gitlab.eurecom.fr/oai/openairinterface5g
-publication: IEEE FNWF 2022; IEEE Access 2024
+publication: IEEE FNWF 2022, doi:10.1109/fnwf55208.2022.00094; IEEE Access 2024, doi:10.1109/access.2024.3483958
 contact: OSA/EURECOM; ESA 5G-GOA/5G-LEO
 notes: only full open stack validated over real GEO satellites
 source: sweep

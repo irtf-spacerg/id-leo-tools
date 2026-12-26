@@ -16,7 +16,7 @@ license: Apache-2.0
 activity_detail: v0.1.1 2026-04; last push 2026-11
 last_activity: 2026-11
 url: https://github.com/robinohs/phantomlink
-publication: ACM/IRTF ANRW 2025
+publication: ACM/IRTF ANRW 2025, doi:10.1145/3744200.3744758
 contact: Saarland Univ. (Ohs; Schmidt; Hermanns)
 notes: No tc/netem dependency; Debian package + Cargo crate
 source: dagstuhl

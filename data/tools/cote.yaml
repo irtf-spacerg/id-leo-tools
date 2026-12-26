@@ -16,7 +16,7 @@ license: MIT
 activity_detail: Last push 2022-11
 last_activity: 2022-11
 url: https://github.com/cmuabstract/cote
-publication: ASPLOS 2020 (Orbital Edge Computing)
+publication: ASPLOS 2020, doi:10.1145/3373376.3378473 (Orbital Edge Computing)
 contact: CMU Abstract lab (Denby; Lucia)
 notes: Strong compute/energy modeling; weak networking layers
 source: dagstuhl

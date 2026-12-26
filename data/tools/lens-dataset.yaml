@@ -17,7 +17,7 @@ license: Code GPL-3.0; data CC BY-SA 4.0
 activity_detail: Monthly Zenodo + weekly portal snapshots
 last_activity: 2026-06
 url: https://github.com/clarkzjw/LENS
-publication: ACM MMSys 2024
+publication: ACM MMSys 2024, doi:10.1145/3625468.3652170
 contact: Jinwei Zhao / Jianping Pan (UVic PanLab)
 notes: Canonical dataset of CCC-LEO testbed; 6000+ Zenodo downloads
 source: dagstuhl

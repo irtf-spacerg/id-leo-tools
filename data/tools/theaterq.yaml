@@ -16,7 +16,7 @@ license: GPLv2
 activity_detail: v0.1 2026-12
 last_activity: 2026-12
 url: https://github.com/cs7org/TheaterQ
-publication: IEEE NetSoft 2026 (arXiv:2510.27057)
+publication: IEEE NetSoft 2026, doi:10.1109/netsoft70012.2026.11603418 (arXiv:2510.27057)
 contact: FAU Erlangen (cs7)
 notes: modern netem replacement; complements ebpf-trace-emu
 source: sweep

@@ -16,7 +16,7 @@ license: MIT
 activity_detail: Last push 2024-09
 last_activity: 2024-09
 url: https://github.com/microsoft/CosmicBeats-Simulator
-publication: ACM MobiCom 2024 (CosMAC)
+publication: ACM MobiCom 2024, doi:10.1145/3636534.3690657 (CosMAC)
 contact: Microsoft Research
 notes: Application-agnostic; example parameters illustrative not validated
 source: dagstuhl

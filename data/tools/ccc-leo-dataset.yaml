@@ -17,7 +17,7 @@ license: CC BY-SA 4.0
 activity_detail: Weekly portal + monthly Zenodo
 last_activity: '2026'
 url: https://lens-starlink.jinwei.me/
-publication: ACM MMSys 2024 (LENS)
+publication: ACM MMSys 2024, doi:10.1145/3625468.3652170 (LENS)
 contact: Jianping Pan (UVic)
 notes: CCC-LEO is the infrastructure; LENS is its published dataset
 source: dagstuhl

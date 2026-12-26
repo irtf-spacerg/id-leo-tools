@@ -16,7 +16,7 @@ license: MIT
 activity_detail: Last push 2026-08
 last_activity: 2026-08
 url: https://github.com/SpaceNetLab/StarryNet
-publication: USENIX NSDI 2023
+publication: USENIX NSDI 2023, https://www.usenix.org/conference/nsdi23/presentation/lai-zeqi
 contact: SpaceNetLab, Tsinghua (Zeqi Lai)
 notes: OSPF only routing wired in by default; same lab as StarPerf
 source: dagstuhl

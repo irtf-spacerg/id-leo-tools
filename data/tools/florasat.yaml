@@ -16,7 +16,7 @@ license: LGPL-3.0
 activity_detail: Last push 2026-07; ANR STEREO
 last_activity: 2026-07
 url: https://gitlab.inria.fr/jfraire/florasat
-publication: WoWMoM 2022; IJSCN 2025 (FLoRaSat 2)
+publication: WoWMoM 2022, doi:10.1109/wowmom54355.2022.00072; IJSCN 2025 (FLoRaSat 2)
 contact: Juan A. Fraire (Inria)
 notes: Under active development; not a stable documented release
 source: dagstuhl

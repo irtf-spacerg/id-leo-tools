@@ -17,7 +17,7 @@ license: None (UNKNOWN)
 activity_detail: Last push 2026-05
 last_activity: 2026-05
 url: https://github.com/UCLA-SCaN/roman_hitchhiking
-publication: ACM LEO-NET 2025
+publication: ACM LEO-NET 2025, doi:10.1145/3748749.3749088
 contact: UCLA SCaN (lizhikev@ucla.edu)
 notes: Extends LEO-HitchHiking to near-real-time outage detection
 source: dagstuhl

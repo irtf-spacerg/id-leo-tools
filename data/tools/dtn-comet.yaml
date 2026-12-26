@@ -17,7 +17,7 @@ license: BSD-2-Clause
 activity_detail: Last activity 2026-02
 last_activity: 2026-02
 url: https://gitlab.com/noethlich/dtn-comet
-publication: IEEE WiSEE 2024 (arXiv:2501.10006)
+publication: IEEE WiSEE 2024, doi:10.1109/wisee61249.2024.10850220 (arXiv:2501.10006)
 contact: T. Noethlich / F. Walter (D3TN)
 notes: Benchmarks DTN stacks; does not emulate satellite channels itself
 source: dagstuhl

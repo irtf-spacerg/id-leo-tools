@@ -18,7 +18,7 @@ license: GPL-2.0
 activity_detail: Releases for ns-3.44/3.46 in 2025; last push 2026-12
 last_activity: 2026-12
 url: https://gitlab.com/cttc-lena/nr
-publication: WNS3 2023 (arXiv:2305.05544)
+publication: WNS3 2023, doi:10.1145/3592149.3592158 (arXiv:2305.05544)
 contact: CTTC + Univ. Padova
 notes: de facto open simulator for 3GPP NTN Rel-17+ studies
 source: sweep

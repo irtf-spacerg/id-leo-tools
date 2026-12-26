@@ -17,7 +17,7 @@ license: Open (see repo)
 activity_detail: Docs maintained 2026
 last_activity: '2026'
 url: https://github.com/StarlinkRobot
-publication: EAIS 2026 (arXiv:2506.19781)
+publication: EAIS 2026, doi:10.1145/3774906.3800503 (arXiv:2506.19781)
 contact: StarlinkRobot project
 notes: uniquely couples environment sensing with link measurements for causal mobility analysis
 source: sweep

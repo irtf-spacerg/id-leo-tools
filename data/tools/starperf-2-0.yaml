@@ -16,7 +16,7 @@ license: BSD-2-Clause
 activity_detail: Last push 2025-12
 last_activity: 2025-12
 url: https://github.com/SpaceNetLab/StarPerf_Simulator
-publication: IWQoS 2020 lineage; NDSS 2025 repro
+publication: IEEE ICNP 2020, doi:10.1109/icnp49622.2020.9259357; NDSS 2025 repro
 contact: SpaceNetLab, Tsinghua
 notes: v2.0 pure Python (dropped STK/MATLAB); use release/v2.0 branch
 source: dagstuhl

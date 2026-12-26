@@ -18,7 +18,7 @@ license: Open source (parts GPLv3)
 activity_detail: Last push 2024-10
 last_activity: 2024-10
 url: https://github.com/3s-rg/komet
-publication: ACM SoCC 2024
+publication: ACM SoCC 2024, doi:10.1145/3698038.3698517
 contact: TU Berlin 3S (Pfandzelter)
 notes: reference artifact for serverless LEO orchestration; companion to Celestial
 source: sweep

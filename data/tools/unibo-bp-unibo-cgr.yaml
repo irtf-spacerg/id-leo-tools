@@ -16,7 +16,7 @@ license: GPL-3.0
 activity_detail: Last push 2026-12
 last_activity: 2026-12
 url: https://gitlab.com/unibo-dtn/unibo-bp
-publication: RFC 9171; Caini et al. 2023
+publication: RFC 9171; IEEE WiSEE 2023, doi:10.1109/wisee58383.2023.10289353
 contact: Carlo Caini (Univ. Bologna)
 notes: only portable CGR/SABR reference designed for multiple BP stacks
 source: sweep

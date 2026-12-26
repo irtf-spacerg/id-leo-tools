@@ -16,7 +16,7 @@ license: MIT
 activity_detail: Last push 2026-12
 last_activity: 2026-12
 url: https://github.com/DTN-MTP/A-SABR
-publication: HAL hal-05301072 (2025); CCSDS SABR
+publication: HAL hal-05301072 (2025); IEEE WiSEE 2025, doi:10.1109/wisee57913.2025.11229852; CCSDS SABR
 contact: O. De Jonckere (LIRMM)
 notes: emerging modern SABR/CGR reference decoupled from any BP stack
 source: sweep

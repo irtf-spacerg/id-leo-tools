@@ -17,7 +17,7 @@ license: GPL-3.0
 activity_detail: Last push 2025-01
 last_activity: 2025-01
 url: https://github.com/OpenFogStack/celestial
-publication: ACM/IFIP Middleware 2022
+publication: ACM/IFIP Middleware 2022, doi:10.1145/3528535.3531517
 contact: TU Berlin (Pfandzelter; Bermbach)
 notes: Bounding-box suspension saves resources; WebRTC case study
 source: dagstuhl

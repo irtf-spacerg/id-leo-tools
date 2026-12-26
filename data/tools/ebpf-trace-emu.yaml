@@ -16,7 +16,7 @@ license: None (UNKNOWN)
 activity_detail: Last push 2026-06
 last_activity: 2026-06
 url: https://github.com/yeliqseu/ebpf-trace-emu
-publication: IEEE Networking Letters 2024/25
+publication: IEEE Networking Letters 2024/25, doi:10.1109/lnet.2024.3472034
 contact: Ye Li (Southeast Univ.)
 notes: Replays measured Starlink dynamics rather than modeled geometry
 source: dagstuhl

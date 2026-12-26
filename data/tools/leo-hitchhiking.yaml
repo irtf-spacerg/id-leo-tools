@@ -17,7 +17,7 @@ license: Apache-2.0
 activity_detail: Last push 2025-03
 last_activity: 2025-03
 url: https://github.com/stanford-esrg/LEO_HitchHiking
-publication: ACM SIGMETRICS 2024
+publication: ACM SIGMETRICS 2024, doi:10.1145/3639039
 contact: Stanford ESRG (Izhikevich)
 notes: Terminal-free global measurement; foundation of Roman-HitchHiking
 source: dagstuhl

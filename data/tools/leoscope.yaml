@@ -16,7 +16,7 @@ license: MIT
 activity_detail: Last push 2026-06
 last_activity: 2026-06
 url: https://leoscope.surrey.ac.uk/
-publication: ACM SIGCOMM CCR 2025
+publication: ACM SIGCOMM CCR 2025, doi:10.1145/3750832.3750835
 contact: Univ. of Surrey + Microsoft Research
 notes: '"PlanetLab for Starlink"; access on request with per-node tokens'
 source: dagstuhl
