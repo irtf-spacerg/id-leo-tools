@@ -184,6 +184,16 @@
   .brand { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; position: relative; }
   .brand img { width: 34px; height: 34px; border-radius: 7px; flex: none; }
   .brand .eyebrow { margin: 0; }
+  a.deflink { color: inherit; text-decoration: underline dotted; text-underline-offset: 3px; }
+  a.deflink:hover { color: var(--accent-ink); }
+  .defs { padding: 0 28px 26px; max-width: 1240px; }
+  .defs h2 { font-size: 16px; font-weight: 600; margin: 0 0 10px; }
+  .defs dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 6px 22px; margin: 0; }
+  .defs dl > div { scroll-margin-top: 220px; padding: 7px 10px; border-radius: 7px; border: 1px solid transparent; }
+  .defs dl > div:target { background: var(--accent-soft); border-color: var(--accent); }
+  .defs dt { font-weight: 600; font-size: 12.5px; }
+  .defs dd { margin: 1px 0 0; font-size: 12.5px; color: var(--muted); }
+  .checknote { margin: 10px 0 0; font-size: 12.5px; color: var(--muted); max-width: 78ch; position: relative; }
   .sibling { margin-top: 10px; font-size: 12.5px; color: var(--muted); position: relative; }
   .sibling a { white-space: nowrap; }
   @media (prefers-reduced-motion: no-preference) {
@@ -209,6 +219,7 @@
   <h1>Space Networking <span class="haccent">Tools Registry</span></h1>
   <p class="sub">A living registry of tools, simulators, emulators, testbeds, in-orbit platforms, datasets, and protocol implementations for space networking research. Click a row for the full record: dynamics model, layers, formats, license, contact. Data source: one YAML file per tool in the <a href="__REPO_URL__">GitHub repository</a>.</p>
   <div class="hstats" id="hstats"></div>
+  <p class="checknote">Entries are checked every six months, so recent changes to a tool may not appear here yet. Click a tool to see when its entry was last verified.</p>
   <div class="sibling">Companion registry: <a href="https://irtf-spacerg.github.io/id-leo-constellations/registry/">announced, filed and deployed satellite constellations &rarr;</a></div>
 </header>
 
@@ -264,8 +275,6 @@
           <th>Domains</th>
           <th>Fidelity / subtype</th>
           <th class="sortable" data-k="real">Real stack <span class="arr"></span></th>
-          <th class="sortable" data-k="last">Last activity <span class="arr"></span></th>
-          <th class="sortable" data-k="verified">Last verified <span class="arr"></span></th>
           <th>License</th>
         </tr>
       </thead>
@@ -274,9 +283,33 @@
   </div>
 </main>
 
+<section class="defs" id="fields">
+  <h2>What the fields mean</h2>
+  <dl>
+    <div id="def-class"><dt>Class</dt><dd>The main research use of the tool, chosen with the questions in the <a href="https://irtf-spacerg.github.io/id-leo-tools/draft-sastry-spacerg-space-research-infra-typology.html">typology draft</a>. The original label is shown if it was different.</dd></div>
+    <div id="def-domains"><dt>Domains</dt><dd>The areas of space networking the tool applies to, from a fixed list. The raw domain is a more specific description.</dd></div>
+    <div id="def-subtype"><dt>Fidelity / subtype</dt><dd>A one-line description of what the tool is.</dd></div>
+    <div id="def-real-stack"><dt>Real stack</dt><dd>Whether real protocol implementations run in the tool, as opposed to models of them. A dash means that the question does not apply, for example to a dataset.</dd></div>
+    <div id="def-dynamics"><dt>Dynamics model</dt><dd>How orbits, topology or contacts are defined, for example from TLEs with SGP4, or from a contact plan.</dd></div>
+    <div id="def-layers"><dt>Layers covered</dt><dd>The parts of the network the tool covers, for example physical layer, topology, routing, transport or application.</dd></div>
+    <div id="def-scale"><dt>Scale demonstrated</dt><dd>The largest scale reported for the tool, preferably in a publication.</dd></div>
+    <div id="def-inputs"><dt>Inputs</dt><dd>The data or configuration the tool takes.</dd></div>
+    <div id="def-outputs"><dt>Outputs</dt><dd>The data or results the tool produces.</dd></div>
+    <div id="def-language"><dt>Language</dt><dd>The main implementation languages.</dd></div>
+    <div id="def-license"><dt>License</dt><dd>The licence of the code or data, or a short description of the terms.</dd></div>
+    <div id="def-url"><dt>URL</dt><dd>The repository or website of the tool.</dd></div>
+    <div id="def-publication"><dt>Publication</dt><dd>The main publication describing the tool.</dd></div>
+    <div id="def-contact"><dt>Contact / org</dt><dd>The people or organisation responsible for the tool.</dd></div>
+    <div id="def-last-activity"><dt>Last activity</dt><dd>The most recent release, push or data update known when the entry was last verified. The evidence is given in brackets. Later activity may not appear.</dd></div>
+    <div id="def-last-verified"><dt>Last verified</dt><dd>The month in which the link and activity date of the entry were last checked.</dd></div>
+    <div id="def-source"><dt>Source</dt><dd>How the entry was found: at Dagstuhl Seminar 26062, by an automated sweep of the literature and the web, or as a community submission.</dd></div>
+    <div id="def-notes"><dt>Notes / gaps</dt><dd>Anything else a researcher should know, such as access conditions, caveats and related tools.</dd></div>
+  </dl>
+</section>
+
 <footer>
-  <b>Last activity</b> is the most recent release, push or update found when the entry was last verified. A tool with no recent activity may still be in use.
-  Entries marked <span class="srcdot">SWEEP</span> were added by the literature and web sweeps of 2026; the rest come from the Dagstuhl 26062 collection and from community submissions.
+  A tool that has not been updated recently may still be useful, and is kept in the registry.
+  Entries marked <span class="srcdot">SWEEP</span> were found by automated sweeps of the literature and the web in 2026; the rest come from the Dagstuhl 26062 collection and from community submissions.
   <br><br>
   Maintained by the IETF/IRTF Space RG survey effort.
   Data: <a href="data/tools.json">JSON</a> &middot; <a href="data/tools.csv">CSV</a> &middot; <a href="__REPO_URL__">source repository</a>.
@@ -340,6 +373,12 @@ function sortRows(rows) {
   });
 }
 
+// Escape free text and link the web addresses in it, without final punctuation.
+function linkify(s) {
+  return s.split(/(https?:\/\/[^\s<>"']*[^\s<>"'.,;:!?)\]])/).map((x, i) => i % 2
+    ? `<a href="${esc(x)}" target="_blank" rel="noopener">${esc(x)}</a>` : esc(x)).join("");
+}
+
 // Link the parts of a publication. "Venue, doi:10..." and "Venue, https://..."
 // show only the venue, as a link. arXiv ids, RFCs and drafts link by themselves.
 function pubHTML(s) {
@@ -365,15 +404,17 @@ function pubHTML(s) {
 }
 
 function detailHTML(r) {
-  const f = (l, v) => v && v !== "UNKNOWN" && v !== "N/A" ? `<div class="dcell"><div class="dl">${l}</div><div class="dv">${esc(v)}</div></div>` : "";
+  const lab = (l, id) => id ? `<a class="deflink" href="#def-${id}" title="What this field means">${l}</a>` : l;
+  const f = (l, v, id) => v && v !== "UNKNOWN" && v !== "N/A" ? `<div class="dcell"><div class="dl">${lab(l, id)}</div><div class="dv">${esc(v)}</div></div>` : "";
   return `<div class="dgrid">
-    ${r.url ? `<div class="dcell wide"><div class="dl">URL</div><div class="dv"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)}</a></div></div>` : ""}
-    ${f("Dynamics model", r.dyn)}${f("Layers covered", r.layers)}${f("Scale demonstrated", r.scale)}
-    ${f("Inputs", r.inp)}${f("Outputs", r.out)}${f("Language", r.lang)}
-    ${r.pub && r.pub !== "UNKNOWN" && r.pub !== "N/A" ? `<div class="dcell"><div class="dl">Publication</div><div class="dv">${pubHTML(r.pub)}</div></div>` : ""}${f("Contact / org", r.contact)}${f("Activity", r.actRaw)}
-    ${r.clsRaw !== r.cls ? f("Original class label", r.clsRaw) : ""}
-    ${r.domRaw !== r.dom.join("; ") ? f("Domain (raw)", r.domRaw) : ""}
-    ${r.notes ? `<div class="dcell wide"><div class="dl">Notes / gaps</div><div class="dv">${esc(r.notes)}</div></div>` : ""}
+    ${r.url ? `<div class="dcell wide"><div class="dl">${lab("URL", "url")}</div><div class="dv"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)}</a></div></div>` : ""}
+    ${f("Dynamics model", r.dyn, "dynamics")}${f("Layers covered", r.layers, "layers")}${f("Scale demonstrated", r.scale, "scale")}
+    ${f("Inputs", r.inp, "inputs")}${f("Outputs", r.out, "outputs")}${f("Language", r.lang, "language")}
+    ${r.pub && r.pub !== "UNKNOWN" && r.pub !== "N/A" ? `<div class="dcell"><div class="dl">${lab("Publication", "publication")}</div><div class="dv">${pubHTML(r.pub)}</div></div>` : ""}${f("Contact / org", r.contact, "contact")}
+    ${f("Last activity", r.last + (r.actRaw ? " (" + r.actRaw + ")" : ""), "last-activity")}${f("Last verified", r.verified, "last-verified")}
+    ${r.clsRaw !== r.cls ? f("Original class label", r.clsRaw, "class") : ""}
+    ${r.domRaw !== r.dom.join("; ") ? f("Domain (raw)", r.domRaw, "domains") : ""}
+    ${r.notes ? `<div class="dcell wide"><div class="dl">${lab("Notes / gaps", "notes")}</div><div class="dv">${linkify(r.notes)}</div></div>` : ""}
   </div>`;
 }
 
@@ -391,10 +432,8 @@ function render() {
       <td><span class="dtag">${r.dom.map(d => `<span>${esc(d)}</span>`).join(" &middot; ")}</span></td>
       <td><span class="sm">${esc(r.sub)}</span></td>
       <td><span class="${r.real === "yes" ? "real-yes" : "real-no"}">${r.real === "yes" ? "yes" : r.real === "na" ? "&mdash;" : r.real === "partial" ? "partial" : "no"}</span></td>
-      <td><span class="last mono">${esc(r.last)}</span></td>
-      <td><span class="last mono">${esc(r.verified)}</span></td>
       <td><span class="sm" title="${esc(r.lic)}">${esc((r.lic || "").length > 26 ? r.lic.slice(0, 24) + "…" : r.lic)}</span></td>
-    </tr>${open ? `<tr class="detail"><td colspan="8">${detailHTML(r)}</td></tr>` : ""}`;
+    </tr>${open ? `<tr class="detail"><td colspan="6">${detailHTML(r)}</td></tr>` : ""}`;
   }).join("");
   tb.querySelectorAll("tr.item").forEach(tr => {
     const toggle = () => {
@@ -417,7 +456,8 @@ function render() {
     `<span class="hstat"><b>${DATA.length}</b> entries</span>` +
     `<span class="hstat"><b>${classes}</b> resource classes</span>` +
     `<span class="hstat"><b>${doms}</b> domains</span>` +
-    `<span class="hstat">updated <b class="mono">__BUILD_DATE__</b></span>`;
+    `<span class="hstat">last check <b>December 2026</b></span>` +
+    `<span class="hstat">next check planned <b>June 2027</b></span>`;
 })();
 
 chips("f-cls", uniq("cls"), "cls");
