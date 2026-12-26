@@ -340,13 +340,37 @@ function sortRows(rows) {
   });
 }
 
+// Link the parts of a publication. "Venue, doi:10..." and "Venue, https://..."
+// show only the venue, as a link. arXiv ids, RFCs and drafts link by themselves.
+function pubHTML(s) {
+  const a = (u, l) => `<a href="${esc(u)}" title="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`;
+  const rfc = n => "https://www.rfc-editor.org/rfc/rfc" + n;
+  const ids = x => {
+    const re = /arXiv:(\d{4}\.\d{4,5})|RFC (\d{3,5})(?:\/(\d{3,5}))?|(draft-[a-z0-9-]+[a-z0-9])/g;
+    let out = "", at = 0;
+    for (const m of x.matchAll(re)) {
+      out += esc(x.slice(at, m.index)); at = m.index + m[0].length;
+      if (m[1]) out += a("https://arxiv.org/abs/" + m[1], m[0]);
+      else if (m[2]) out += a(rfc(m[2]), "RFC " + m[2]) + (m[3] ? "/" + a(rfc(m[3]), m[3]) : "");
+      else out += a("https://datatracker.ietf.org/doc/" + m[4] + "/", m[4]);
+    }
+    return out + esc(x.slice(at));
+  };
+  return s.split(/;\s*/).map(part => {
+    const m = part.match(/^(.*?),?\s*(?:doi:\s*(10\.\d{4,9}\/[^\s,()]+)|(https?:\/\/[^\s,()]+))(.*)$/);
+    if (!m) return ids(part);
+    const url = m[2] ? "https://doi.org/" + m[2] : m[3];
+    return a(url, m[1] || (m[2] ? "doi:" + m[2] : m[3])) + ids(m[4]);
+  }).join("; ");
+}
+
 function detailHTML(r) {
   const f = (l, v) => v && v !== "UNKNOWN" && v !== "N/A" ? `<div class="dcell"><div class="dl">${l}</div><div class="dv">${esc(v)}</div></div>` : "";
   return `<div class="dgrid">
     ${r.url ? `<div class="dcell wide"><div class="dl">URL</div><div class="dv"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)}</a></div></div>` : ""}
     ${f("Dynamics model", r.dyn)}${f("Layers covered", r.layers)}${f("Scale demonstrated", r.scale)}
     ${f("Inputs", r.inp)}${f("Outputs", r.out)}${f("Language", r.lang)}
-    ${f("Publication", r.pub)}${f("Contact / org", r.contact)}${f("Activity", r.actRaw)}
+    ${r.pub && r.pub !== "UNKNOWN" && r.pub !== "N/A" ? `<div class="dcell"><div class="dl">Publication</div><div class="dv">${pubHTML(r.pub)}</div></div>` : ""}${f("Contact / org", r.contact)}${f("Activity", r.actRaw)}
     ${r.clsRaw !== r.cls ? f("Original class label", r.clsRaw) : ""}
     ${r.domRaw !== r.dom.join("; ") ? f("Domain (raw)", r.domRaw) : ""}
     ${r.notes ? `<div class="dcell wide"><div class="dl">Notes / gaps</div><div class="dv">${esc(r.notes)}</div></div>` : ""}
