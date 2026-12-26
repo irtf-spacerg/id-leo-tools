@@ -3,22 +3,22 @@ class: Emulator
 subtype: Mininet real-time emulation
 domains:
 - LEO
-domain_detail: LEO broadband
-dynamics: Precomputed orbital dynamics (propagator undisclosed)
+domain_detail: LEO broadband; v2.0 also supports MEO and GEO
+dynamics: SGP4 propagation from TLEs; topology precomputed for each timestep
 layers: Dynamic ISL/GSL topology; routing; real TCP/QUIC end-to-end
 real_stack: 'yes'
 real_stack_detail: Yes (Mininet process-level)
-scale: ~4096 node Mininet bound; real-time 1s=1s
-inputs: Scenario configs (not public)
-outputs: Performance metrics (not public)
+scale: ~4096 node Mininet bound; real time (wall clock = simulation time)
+inputs: TLEs; scenario configs (examples supplied on registration)
+outputs: Performance metrics; globe visualiser
 language: Python
-license: Proprietary, non-commercial, code by registration
-activity_detail: Closed distribution
-last_activity: Unknown
-url: https://netsys.surrey.ac.uk/softwares/xeoverse/
+license: Source available; non-commercial use, no redistribution without consent
+activity_detail: v2.0 project page updated 2026-09
+last_activity: 2026-09
+url: https://netsys.surrey.ac.uk/softwares/xeoverse/v2/
 publication: IFIP Networking 2024 (arXiv:2406.11366)
-contact: NetSys, Univ. of Surrey (Kassem; Sastry)
-notes: Claims 2.9x faster than Hypatia; 40x vs StarryNet; closed license limits reproducibility
+contact: NetSys, Univ. of Surrey (Sastry; maintainers Prince Bhardwaj and Emi Digby)
+notes: Source code supplied as a zip file after registering and accepting the licence terms; paper reports 2.9x faster than Hypatia and 40x faster than StarryNet
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12
