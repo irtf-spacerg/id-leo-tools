@@ -4,8 +4,7 @@ subtype: Mininet real-time emulation
 domains:
 - LEO
 domain_detail: LEO broadband; v2.0 also supports MEO and GEO
-dynamics: SGP4 propagation from TLEs; topology precomputed for each timestep
-layers: Dynamic ISL/GSL topology; routing; real TCP/QUIC end-to-end
+technical_description: 'Dynamic ISL/GSL topology; routing; real TCP/QUIC end-to-end. Orbital dynamics: SGP4 propagation (a standard, widely used method for propagating satellite positions) from TLEs (two-line elements, a standard format for orbital data); topology precomputed for each timestep.'
 real_stack: 'yes'
 real_stack_detail: Yes (Mininet process-level)
 scale: ~4096 node Mininet bound; real time (wall clock = simulation time)

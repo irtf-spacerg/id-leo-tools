@@ -44,16 +44,18 @@ SOURCES = {"dagstuhl", "sweep", "community"}
 REQUIRED = ["name", "class", "subtype", "domains", "url"]
 # Fields dropped from the schema. Submissions written against the old template
 # still validate, with a warning, but the values are not published.
-RETIRED = {"maintenance", "maintenance_detail"}
-# Fields that new submissions may already carry, but that the page does not show
-# yet. They validate with a warning and are not published.
-UPCOMING = {"technical_description"}
+RETIRED = {
+    "maintenance": "last_activity and activity_detail",
+    "maintenance_detail": "last_activity and activity_detail",
+    "dynamics": "technical_description",
+    "layers": "technical_description",
+}
 
 # yaml key -> key expected by the site's JavaScript
 JS_KEYS = {
     "name": "name", "class": "cls", "class_detail": "clsRaw", "subtype": "sub",
-    "domains": "dom", "domain_detail": "domRaw", "dynamics": "dyn",
-    "layers": "layers", "real_stack": "real", "real_stack_detail": "realRaw",
+    "domains": "dom", "domain_detail": "domRaw",
+    "technical_description": "tech", "real_stack": "real", "real_stack_detail": "realRaw",
     "scale": "scale", "inputs": "inp", "outputs": "out", "language": "lang",
     "license": "lic", "activity_detail": "actRaw",
     "last_activity": "last", "url": "url", "publication": "pub",
@@ -131,14 +133,10 @@ def load_tools():
         if n in names:
             errors.append(f"{f.name}: duplicate tool name '{n}' (also in {names[n]})")
         names[n] = f.name
-        retired = RETIRED & set(rec)
-        if retired:
-            print(f"warning: {f.name}: ignoring retired fields {sorted(retired)}; "
-                  "use last_activity and activity_detail", file=sys.stderr)
-        if UPCOMING & set(rec):
-            print(f"warning: {f.name}: {sorted(UPCOMING & set(rec))} is accepted "
-                  "but not published yet", file=sys.stderr)
-        unknown = set(rec) - set(JS_KEYS) - RETIRED - UPCOMING
+        for k in sorted(set(RETIRED) & set(rec)):
+            print(f"warning: {f.name}: ignoring the retired field '{k}'; "
+                  f"use {RETIRED[k]}", file=sys.stderr)
+        unknown = set(rec) - set(JS_KEYS) - set(RETIRED)
         if unknown:
             errors.append(f"{f.name}: unknown fields {sorted(unknown)}")
         tools.append(rec)

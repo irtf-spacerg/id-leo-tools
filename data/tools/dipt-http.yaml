@@ -4,8 +4,7 @@ subtype: HTTP over space-profiled QUIC
 domains:
 - Deep space / DTN
 domain_detail: Deep space (IP/QUIC)
-dynamics: None (run over external delay environment)
-layers: Application HTTP over QUIC
+technical_description: 'Application HTTP over QUIC. Link conditions: none of its own; run over an external delay environment.'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: Point-to-point

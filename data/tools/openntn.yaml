@@ -5,8 +5,7 @@ subtype: TR 38.811 NTN channels for Sionna
 domains:
 - NTN-5G
 domain_detail: NTN-5G/6G PHY
-dynamics: 3GPP statistical channel models (elevation-dependent)
-layers: PHY channel/antenna only
+technical_description: 'PHY channel/antenna only. Link conditions: 3GPP statistical channel models (elevation-dependent).'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: Link-level

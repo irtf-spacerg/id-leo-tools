@@ -4,8 +4,7 @@ subtype: Didactic Python CGR/SABR reference
 domains:
 - Deep space / DTN
 domain_detail: Space DTN routing education
-dynamics: ION-style contact plans
-layers: CGR route search; SABR concepts; no BP
+technical_description: 'CGR route search; SABR concepts; no BP. Contact plans: ION-style; a contact plan lists when nodes can communicate.'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: Teaching scale

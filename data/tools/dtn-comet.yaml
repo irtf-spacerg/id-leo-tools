@@ -5,8 +5,7 @@ subtype: Automated benchmarking of DTN implementations
 domains:
 - Deep space / DTN
 domain_detail: Deep space DTN
-dynamics: N/A (node-to-node scenarios)
-layers: Bundle layer of real DTN stacks (uD3TN; ION); goodput/RTT/CPU/RAM
+technical_description: 'Bundle layer of real DTN stacks (uD3TN; ION); goodput/RTT/CPU/RAM. Topology: node-to-node scenarios, with no orbital dynamics.'
 real_stack: 'yes'
 real_stack_detail: Yes (real DTN implementations)
 scale: Two-node evaluations demonstrated

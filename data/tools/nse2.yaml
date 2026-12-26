@@ -6,8 +6,7 @@ domains:
 - Deep space / DTN
 - LEO
 - Ground segment
-dynamics: Contact plans played back over the running topology
-layers: Emulated links (tc netem); real network stacks and applications in Docker containers
+technical_description: 'Emulated links (tc netem); real network stacks and applications in Docker containers. Contact plans: played back over the running topology; a contact plan lists when nodes can communicate.'
 real_stack: 'yes'
 inputs: Docker Compose topology; contact plan; timed actions; CCSDS DTN reference scenarios
 outputs: Web visualizer or headless runs

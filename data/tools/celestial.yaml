@@ -5,8 +5,7 @@ domains:
 - LEO
 - Orbital compute
 domain_detail: LEO edge computing
-dynamics: TOML shell descriptors + SGP4; bounding-box live subset
-layers: tc-netem links from geometry; full Linux stacks in microVMs; built-in DNS
+technical_description: 'tc-netem links from geometry; full Linux stacks in microVMs; built-in DNS. Orbital dynamics: shells described in TOML, with satellite positions from SGP4 (a standard, widely used method for propagating satellite positions); only the satellites inside a bounding box are emulated live.'
 real_stack: 'yes'
 real_stack_detail: Yes (microVMs)
 scale: 66-sat Iridium class evaluated; Starlink shell-1 as motivating config

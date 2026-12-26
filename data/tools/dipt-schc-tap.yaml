@@ -4,8 +4,7 @@ subtype: SCHC header compression over Linux TAP
 domains:
 - Deep space / DTN
 domain_detail: Deep space / constrained links
-dynamics: None (TAP interface; any emulated link below)
-layers: Adaptation-layer compression below IP
+technical_description: 'Adaptation-layer compression below IP. Link conditions: none of its own; TAP interface, with any emulated link below.'
 real_stack: 'yes'
 real_stack_detail: Yes (kernel TAP)
 scale: Single link pair

@@ -4,8 +4,7 @@ subtype: Cross-operator LEO core-network collaboration
 domains:
 - LEO
 domain_detail: Multi-operator constellation interoperability
-dynamics: Consumes StarPerf HDF5 topology outputs
-layers: Inter-operator handoff scenarios (e.g. Starlink+Kuiper, Telesat+OneWeb+Qianfan)
+technical_description: 'Inter-operator handoff scenarios (e.g. Starlink+Kuiper, Telesat+OneWeb+Qianfan). Topology: consumes StarPerf HDF5 topology outputs.'
 real_stack: 'no'
 scale: Multi-constellation scenarios
 inputs: StarPerf HDF5 outputs; configs

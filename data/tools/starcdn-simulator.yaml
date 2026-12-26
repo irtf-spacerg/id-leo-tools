@@ -4,8 +4,7 @@ subtype: In-orbit CDN caching simulation
 domains:
 - LEO
 domain_detail: Space content delivery
-dynamics: Constellation model (see paper)
-layers: CDN placement and caching over LEO; bandwidth-reduction studies
+technical_description: 'CDN placement and caching over LEO; bandwidth-reduction studies. Orbital dynamics: constellation model (see paper).'
 real_stack: 'no'
 scale: Constellation-scale
 inputs: Scenario and trace inputs

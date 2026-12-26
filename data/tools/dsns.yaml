@@ -5,8 +5,7 @@ domains:
 - LEO
 - Deep space / DTN
 domain_detail: Deep space DTN + multi-constellation
-dynamics: Fixed points; Walker params; TLE + SGP4; manual links
-layers: Abstract PHY; store-and-forward routing with lookahead; detailed LTP; BP-style delivery
+technical_description: 'Abstract PHY; store-and-forward routing with lookahead; detailed LTP; BP-style delivery. Orbital dynamics: fixed points; Walker parameters (a regular pattern of evenly spaced satellites); TLE (two-line elements, a standard format for orbital data) with SGP4 (a standard, widely used method for propagating satellite positions); manual links.'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: 50,688 satellites; faster than real time on 1 core

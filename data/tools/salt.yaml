@@ -5,8 +5,7 @@ domains:
 - GEO / DVB
 - LEO
 domain_detail: GEO/DVB satellite broadband
-dynamics: N/A (real links)
-layers: Transport behavior; congestion control; PMTUD; IP-over-DVB
+technical_description: 'Transport behavior; congestion control; PMTUD; IP-over-DVB. Links: real links.'
 real_stack: 'yes'
 real_stack_detail: Yes (real terminals)
 scale: Single site; dishes 0.3-2.5 m

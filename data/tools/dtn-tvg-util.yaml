@@ -4,8 +4,7 @@ subtype: Time-varying-graph / contact-plan generation
 domains:
 - Deep space / DTN
 domain_detail: Space DTN tooling
-dynamics: TLE-derived and synthetic contact generation
-layers: Contact plans / TVGs only
+technical_description: 'Contact plans / TVGs only. Contact plans: contacts generated from TLEs (two-line elements, a standard format for orbital data) or synthetically.'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: N/A

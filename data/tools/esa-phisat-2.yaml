@@ -4,8 +4,7 @@ subtype: 6U CubeSat running uploadable AI apps (NMF)
 domains:
 - Orbital compute
 domain_detail: Onboard AI / in-orbit computing
-dynamics: N/A
-layers: Multispectral imager + AI accelerator; app management via open-source NanoSat MO Framework
+technical_description: 'Multispectral imager + AI accelerator; app management via open-source NanoSat MO Framework.'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: 1 CubeSat (launched 2024-08)

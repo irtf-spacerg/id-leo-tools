@@ -4,8 +4,7 @@ subtype: Standardized DTN benchmark scenarios
 domains:
 - Deep space / DTN
 domain_detail: LEO, lunar and Mars communication scenarios
-dynamics: Curated visibility windows plus planned and actual contact plans (schedule deviation captured explicitly)
-layers: 'Scenario definition only: nodes, contacts, traffic, policy'
+technical_description: 'Scenario definition only: nodes, contacts, traffic, policy. Contact plans: curated visibility windows, plus planned and actual contact plans (a contact plan lists when nodes can communicate), so that deviations from the schedule are captured explicitly.'
 real_stack: na
 scale: Three scenarios (low-earth-orbit, lunar-communication, mars-communication), versions 1.0.x
 inputs: n/a

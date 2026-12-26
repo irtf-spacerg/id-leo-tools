@@ -5,8 +5,7 @@ subtype: Mobile Starlink at highway speeds
 domains:
 - LEO
 domain_detail: LEO broadband
-dynamics: N/A
-layers: RTT; iperf3 throughput; loss vs vehicle speed
+technical_description: 'RTT; iperf3 throughput; loss vs vehicle speed.'
 real_stack: na
 real_stack_detail: N/A
 scale: Osnabrück-Bunde route + stationary baselines

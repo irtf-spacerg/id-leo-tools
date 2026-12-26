@@ -5,8 +5,7 @@ subtype: Orbital element distribution
 domains:
 - Orbits / astro
 domain_detail: Orbital elements
-dynamics: N/A (source of TLE/GP data)
-layers: N/A
+technical_description: 'Orbital data: source of TLE/GP data (two-line elements, a standard format for orbital data).'
 real_stack: na
 real_stack_detail: N/A
 scale: Full public catalog since 1985

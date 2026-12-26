@@ -6,8 +6,7 @@ domains:
 - LEO
 - Orbital compute
 domain_detail: LEO edge computing
-dynamics: Ground-side orbital position computation (details undocumented)
-layers: Orchestration/scheduling over emulated latencies; real K8s/Docker
+technical_description: 'Orchestration/scheduling over emulated latencies; real K8s/Docker. Orbital dynamics: orbital positions computed on the ground side (details undocumented).'
 real_stack: 'yes'
 real_stack_detail: Yes (real K8s cluster)
 scale: ~6 physical nodes demonstrated

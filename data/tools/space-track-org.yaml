@@ -5,8 +5,7 @@ subtype: Authoritative USSF satellite catalog + GP data
 domains:
 - Orbits / astro
 domain_detail: Orbital elements
-dynamics: N/A (the source)
-layers: GP/GP_History elsets; conjunctions; decay; metadata for 47k+ objects
+technical_description: 'GP/GP_History elsets; conjunctions; decay; metadata for 47k+ objects. Orbital data: the original source of TLE/GP data (two-line elements, a standard format for orbital data).'
 real_stack: na
 real_stack_detail: N/A
 scale: Full catalog; multiple daily updates

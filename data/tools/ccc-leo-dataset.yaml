@@ -5,8 +5,7 @@ subtype: Continuous latency + dish diagnostics
 domains:
 - LEO
 domain_detail: LEO broadband
-dynamics: N/A
-layers: ICMP/IRTT latency; gRPC diagnostics
+technical_description: 'ICMP/IRTT latency; gRPC diagnostics.'
 real_stack: na
 real_stack_detail: N/A
 scale: 30+ dishes; 6 continents; ~20 TB since 2023

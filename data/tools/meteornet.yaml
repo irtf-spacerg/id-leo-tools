@@ -4,8 +4,7 @@ subtype: Mininet + ONOS SDN + Docker services
 domains:
 - LEO
 domain_detail: LEO broadband / MEC
-dynamics: TLE files + SGP4; contact tables for handover
-layers: SDN topology/routing (OpenFlow/ONOS); real container apps; telemetry
+technical_description: 'SDN topology/routing (OpenFlow/ONOS); real container apps; telemetry. Orbital dynamics: TLE files (two-line elements, a standard format for orbital data) propagated with SGP4 (a standard, widely used method for propagating satellite positions); contact tables for handover.'
 real_stack: 'yes'
 real_stack_detail: Yes (Mininet + Docker)
 scale: Constellation-scale scripts; single-host Mininet bound

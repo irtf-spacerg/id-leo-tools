@@ -4,8 +4,7 @@ subtype: Synthetic CDN trace generator
 domains:
 - LEO
 domain_detail: CDN workload traces for satellite network studies
-dynamics: n/a
-layers: Popularity-correlated workload trace generation
+technical_description: 'Popularity-correlated workload trace generation.'
 real_stack: na
 scale: n/a
 inputs: Generation parameters

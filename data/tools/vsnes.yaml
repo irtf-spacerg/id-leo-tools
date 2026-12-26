@@ -11,8 +11,7 @@ domains:
 - Orbits / astro
 - Ground segment
 - Security
-dynamics: TLE with SGP4 or two-body propagation; links follow line of sight
-layers: Link delay between nodes; routing (olsrd, babel); applications inside VMs and containers
+technical_description: 'Link delay between nodes; routing (olsrd, babel); applications inside VMs and containers. Orbital dynamics: TLE (two-line elements, a standard format for orbital data) with SGP4 (a standard, widely used method for propagating satellite positions) or two-body propagation; links follow line of sight.'
 real_stack: 'yes'
 inputs: TOML scenario configuration; TLE files
 outputs: Cesium 3D visualization (CZML); REST API; MCP server

@@ -4,8 +4,7 @@ subtype: Constellation sizing under survivability constraints
 domains:
 - LEO
 domain_detail: Constellation dimensioning
-dynamics: Constellation models
-layers: Optimization of constellation size against performance and survivability constraints
+technical_description: 'Optimization of constellation size against performance and survivability constraints. Orbital dynamics: constellation models.'
 real_stack: 'no'
 scale: Mega-constellation design space
 inputs: Constraints and configs

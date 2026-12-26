@@ -4,8 +4,7 @@ subtype: BPv7 as Core Flight System app + embedded library
 domains:
 - Deep space / DTN
 domain_detail: Flight software DTN
-dynamics: Mission-configured contacts
-layers: BPv7; UDP/CCSDS encapsulation CLAs; storage abstraction
+technical_description: 'BPv7; UDP/CCSDS encapsulation CLAs; storage abstraction. Contacts: mission-configured.'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: Flight computer targets

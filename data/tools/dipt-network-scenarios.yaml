@@ -5,7 +5,7 @@ subtype: JSON deep-space scenario definitions
 domains:
 - Deep space / DTN
 domain_detail: Deep space
-dynamics: Hand-authored JSON (topology; timed link events; no propagator)
+technical_description: 'Contacts: hand-authored JSON with the topology and timed link events; no orbit propagator.'
 real_stack: na
 real_stack_detail: N/A
 scale: Few-node scenarios

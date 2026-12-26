@@ -3,8 +3,7 @@ class: Emulator
 subtype: eBPF-based emulation of large LEO networks
 domains:
 - LEO
-dynamics: Events generated in advance from satellite motion and Earth rotation
-layers: Link delay set by an eBPF module in the kernel; routing (FRR) and applications in Docker containers
+technical_description: 'Link delay set by an eBPF module in the kernel; routing (FRR) and applications in Docker containers. Orbital dynamics: events generated in advance from satellite motion and Earth rotation.'
 real_stack: 'yes'
 inputs: Configuration file with the scenario parameters
 outputs: Live emulated network; traffic counters per interface

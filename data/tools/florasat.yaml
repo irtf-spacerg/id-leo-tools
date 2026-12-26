@@ -4,8 +4,7 @@ subtype: Packet-level discrete-event (OMNeT++)
 domains:
 - IoT
 domain_detail: IoT direct-to-satellite (LoRa)
-dynamics: Keplerian params; Walker Star/Delta; SGP4 (leosatellites/OS3); TLE in development
-layers: Full LoRa PHY; LoRaWAN MAC (Class A/B/S; FSA); ISLs; routing (v2)
+technical_description: 'Full LoRa PHY; LoRaWAN MAC (Class A/B/S; FSA); ISLs; routing (v2). Orbital dynamics: Keplerian parameters; Walker Star/Delta (a regular pattern of evenly spaced satellites); SGP4 (a standard, widely used method for propagating satellite positions) through leosatellites/OS3; TLE in development.'
 real_stack: 'no'
 real_stack_detail: No (INET protocol models)
 scale: 16 sats + up to 1500 ground IoT nodes in samples

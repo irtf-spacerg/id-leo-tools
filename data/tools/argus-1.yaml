@@ -4,8 +4,7 @@ subtype: CubeSat (AI compute; vision-based navigation)
 domains:
 - Orbital compute
 domain_detail: Orbital edge computing
-dynamics: N/A
-layers: Onboard ML inference (Jetson Orin Nano 8GB); CubeSat radio; no ISL
+technical_description: 'Onboard ML inference (Jetson Orin Nano 8GB); CubeSat radio; no ISL.'
 real_stack: na
 real_stack_detail: N/A
 scale: Single CubeSat (Argus-2 in development)

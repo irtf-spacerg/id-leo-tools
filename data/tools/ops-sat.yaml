@@ -4,8 +4,7 @@ subtype: 3U CubeSat flying laboratory
 domains:
 - Other
 domain_detail: Software-defined operations
-dynamics: N/A
-layers: SEPP processor (ARM+FPGA Linux); S/X-band; SDR; optical receiver
+technical_description: 'SEPP processor (ARM+FPGA Linux); S/X-band; SDR; optical receiver.'
 real_stack: 'yes'
 real_stack_detail: Yes (experimenter software onboard)
 scale: 1 satellite; >100 experimenter teams

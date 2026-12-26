@@ -5,8 +5,7 @@ subtype: Internet scanning via exposed services
 domains:
 - LEO
 domain_detail: LEO broadband (Starlink/OneWeb)
-dynamics: N/A
-layers: TTL-limited pings over satellite hop
+technical_description: 'TTL-limited pings over satellite hop.'
 real_stack: na
 real_stack_detail: N/A
 scale: Global; running since 2023

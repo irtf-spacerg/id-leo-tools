@@ -4,8 +4,7 @@ subtype: Optical ground station + FSOC lab
 domains:
 - Optical
 domain_detail: Optical
-dynamics: N/A (real links)
-layers: Optical channel; turbulence; adaptive optics
+technical_description: 'Optical channel; turbulence; adaptive optics. Links: real links.'
 real_stack: na
 real_stack_detail: N/A
 scale: Single site (Delft)

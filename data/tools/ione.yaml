@@ -4,8 +4,7 @@ subtype: Community ION fork with experimental features
 domains:
 - Deep space / DTN
 domain_detail: Deep space DTN
-dynamics: Contact plans
-layers: BPv6/v7; ION CLAs; CGR + inter-regional forwarding
+technical_description: 'BPv6/v7; ION CLAs; CGR + inter-regional forwarding. Contact plans: used as input for routing; a contact plan lists when nodes can communicate.'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: Research deployments

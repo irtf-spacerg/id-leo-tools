@@ -4,8 +4,7 @@ subtype: Batteryless computational PocketQube (1p)
 domains:
 - Orbital compute
 domain_detail: Orbital edge computing
-dynamics: N/A
-layers: Supercapacitor EPS; intermittent computing; low-rate radio; ran cote onboard
+technical_description: 'Supercapacitor EPS; intermittent computing; low-rate radio; ran cote onboard.'
 real_stack: na
 real_stack_detail: N/A
 scale: 1 PocketQube (launched 2022-01)

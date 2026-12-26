@@ -4,8 +4,7 @@ subtype: Global Starlink performance analysis and prediction
 domains:
 - LEO
 domain_detail: Starlink measurement and ML prediction
-dynamics: n/a
-layers: Cloudflare AIM and M-Lab NDT7 pipeline; latency and throughput prediction models
+technical_description: 'Cloudflare AIM and M-Lab NDT7 pipeline; latency and throughput prediction models.'
 real_stack: na
 scale: Global (reported MAE 17.8 ms latency, 25.6 Mbps throughput)
 inputs: n/a

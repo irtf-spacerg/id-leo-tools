@@ -4,8 +4,7 @@ subtype: Deterministic in-memory network sim with real QUIC
 domains:
 - Deep space / DTN
 domain_detail: Deep space (IP/QUIC)
-dynamics: JSON topology + timed link events (hand-authored contact windows; no TLE)
-layers: IP store-and-forward with per-node buffers; real Quinn QUIC; HTTP-like app
+technical_description: 'IP store-and-forward with per-node buffers; real Quinn QUIC; HTTP-like app. Contacts: JSON topology + timed link events (hand-authored contact windows; no TLE).'
 real_stack: 'no'
 real_stack_detail: Real QUIC stack over simulated network
 scale: Few-node scenarios (Earth-Moon/Mars/Voyager)

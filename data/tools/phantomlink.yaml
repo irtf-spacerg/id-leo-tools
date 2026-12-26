@@ -4,8 +4,7 @@ subtype: Virtual end-to-end link (Rust; raw sockets)
 domains:
 - Orbits / astro
 domain_detail: Generic (satellite path dynamics)
-dynamics: N/A (CSV scenarios; can derive from orbit models)
-layers: Link/path only (delay; rate; reordering; route changes); real stack above
+technical_description: 'Link/path only (delay; rate; reordering; route changes); real stack above. Link conditions: CSV scenarios, which can be derived from orbit models.'
 real_stack: 'yes'
 real_stack_detail: Yes (network namespaces)
 scale: One end-to-end link

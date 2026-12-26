@@ -4,8 +4,7 @@ subtype: Classic opportunistic-DTN discrete-event simulator
 domains:
 - Deep space / DTN
 domain_detail: Terrestrial opportunistic DTN
-dynamics: Synthetic mobility models; imported traces
-layers: Abstract messages; Epidemic/PRoPHET/Spray-and-Wait/MaxProp routing
+technical_description: 'Abstract messages; Epidemic/PRoPHET/Spray-and-Wait/MaxProp routing. Mobility: synthetic mobility models; imported traces.'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: City-scale opportunistic scenarios

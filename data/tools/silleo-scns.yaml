@@ -4,8 +4,7 @@ subtype: Graph/snapshot-level + interactive 3D
 domains:
 - LEO
 domain_detail: LEO broadband
-dynamics: Parametric Walker-style; custom Kepler solver (no TLE)
-layers: Positions; ISL/GSL graph; shortest-path routing
+technical_description: 'Positions; ISL/GSL graph; shortest-path routing. Orbital dynamics: parametric Walker-style constellations (a regular pattern of evenly spaced satellites); custom Kepler solver (no TLE).'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: Hundreds to thousands (int16 cap ~32k)

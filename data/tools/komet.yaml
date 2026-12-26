@@ -6,8 +6,7 @@ domains:
 - LEO
 - Orbital compute
 domain_detail: LEO edge computing
-dynamics: Inherited from Celestial (SGP4 microVMs)
-layers: FaaS runtime (tinyFaaS) + data replication (FReD) + scheduler
+technical_description: 'FaaS runtime (tinyFaaS) + data replication (FReD) + scheduler. Orbital dynamics: inherited from Celestial, which uses SGP4 (a standard, widely used method for propagating satellite positions) and microVMs.'
 real_stack: 'yes'
 real_stack_detail: Yes (real code in microVMs)
 scale: Celestial-scale scenarios

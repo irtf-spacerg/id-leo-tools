@@ -6,8 +6,7 @@ domains:
 - NTN-5G
 - GEO / DVB
 domain_detail: NTN-5G (GEO/LEO)
-dynamics: Geocentric coordinates + satellite mobility models (TR 38.811)
-layers: NR PHY/MAC/RLC/PDCP + full ns-3 stack; atmospheric/scintillation channel
+technical_description: 'NR PHY/MAC/RLC/PDCP + full ns-3 stack; atmospheric/scintillation channel. Orbital dynamics: geocentric coordinates + satellite mobility models (TR 38.811).'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: TR 38.821 calibration scenarios; LEO demo example (GSoC 2025)

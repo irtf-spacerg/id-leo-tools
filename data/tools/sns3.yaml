@@ -5,8 +5,7 @@ domains:
 - GEO / DVB
 - LEO
 domain_detail: GEO broadband
-dynamics: Static GEO 72-beam reference; SGP4 constellation extensions
-layers: Per-packet SNIR PHY; DAMA/CRDSA MAC; ns-3 IP/transport above
+technical_description: 'Per-packet SNIR PHY; DAMA/CRDSA MAC; ns-3 IP/transport above. Orbital dynamics: static GEO 72-beam reference; SGP4 (a standard, widely used method for propagating satellite positions) for constellation extensions.'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: 72-beam multi-spot GEO system

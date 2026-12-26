@@ -222,7 +222,7 @@
     <div class="eyebrow"><a href="https://datatracker.ietf.org/rg/space/about/" target="_blank" rel="noopener">IETF / IRTF Space RG</a> &middot; Dagstuhl 26062 follow-up</div>
   </div>
   <h1>Space Networking <span class="haccent">Tools Registry</span></h1>
-  <p class="sub">A living registry of tools, simulators, emulators, testbeds, in-orbit platforms, datasets, and protocol implementations for space networking research. Click a row for the full record: dynamics model, layers, formats, license, contact. Data source: one YAML file per tool in the <a href="__REPO_URL__">GitHub repository</a>.</p>
+  <p class="sub">A living registry of tools, simulators, emulators, testbeds, in-orbit platforms, datasets, and protocol implementations for space networking research. Click a row for the full record: technical description, scale, inputs and outputs, license, contact. Data source: one YAML file per tool in the <a href="__REPO_URL__">GitHub repository</a>.</p>
   <div class="hstats" id="hstats"></div>
   <p class="checknote">Entries are checked every six months, so recent changes to a tool may not appear here yet. Click a tool to see when its entry was last verified.</p>
   <div class="sibling">Companion registry: <a href="https://irtf-spacerg.github.io/id-leo-constellations/registry/">announced, filed and deployed satellite constellations &rarr;</a></div>
@@ -309,8 +309,7 @@
     <div id="def-domains"><dt>Domains</dt><dd>The areas of space networking the tool applies to, from a fixed list. The raw domain is a more specific description.</dd></div>
     <div id="def-subtype"><dt>Fidelity / subtype</dt><dd>A one-line description of what the tool is.</dd></div>
     <div id="def-real-stack"><dt>Real stack</dt><dd>Whether real protocol implementations run in the tool, as opposed to models of them. A dash means that the question does not apply, for example to a dataset.</dd></div>
-    <div id="def-dynamics"><dt>Dynamics model</dt><dd>How orbits, topology or contacts are defined, for example from TLEs with SGP4, or from a contact plan.</dd></div>
-    <div id="def-layers"><dt>Layers covered</dt><dd>The parts of the network the tool covers, for example physical layer, topology, routing, transport or application.</dd></div>
+    <div id="def-technical-description"><dt>Technical description</dt><dd>What the tool does and covers, for example protocol layers, network functions or what is measured. Where it applies, it also says how orbital dynamics, contacts or link conditions are defined.</dd></div>
     <div id="def-scale"><dt>Scale demonstrated</dt><dd>The largest scale reported for the tool, preferably in a publication.</dd></div>
     <div id="def-inputs"><dt>Inputs</dt><dd>The data or configuration the tool takes.</dd></div>
     <div id="def-outputs"><dt>Outputs</dt><dd>The data or results the tool produces.</dd></div>
@@ -371,7 +370,7 @@ function match(r) {
   if (state.src.size && !state.src.has(r.src)) return false;
   if (state.q) {
     const h = [r.name, r.contact, r.pub, r.notes, r.sub, r.lang, r.clsRaw, r.domRaw,
-      r.url, r.lic, r.dyn, r.layers, r.inp, r.out].join(" ").toLowerCase();
+      r.url, r.lic, r.tech, r.inp, r.out].join(" ").toLowerCase();
     if (!h.includes(state.q)) return false;
   }
   return true;
@@ -428,7 +427,8 @@ function detailHTML(r) {
   const f = (l, v, id) => v && v !== "UNKNOWN" && v !== "N/A" ? `<div class="dcell"><div class="dl">${lab(l, id)}</div><div class="dv">${esc(v)}</div></div>` : "";
   return `<div class="dgrid">
     ${r.url ? `<div class="dcell wide"><div class="dl">${lab("URL", "url")}</div><div class="dv"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)}</a></div></div>` : ""}
-    ${f("Dynamics model", r.dyn, "dynamics")}${f("Layers covered", r.layers, "layers")}${f("Scale demonstrated", r.scale, "scale")}
+    ${r.tech ? `<div class="dcell wide"><div class="dl">${lab("Technical description", "technical-description")}</div><div class="dv">${esc(r.tech)}</div></div>` : ""}
+    ${f("Scale demonstrated", r.scale, "scale")}
     ${f("Inputs", r.inp, "inputs")}${f("Outputs", r.out, "outputs")}${f("Language", r.lang, "language")}
     ${r.pub && r.pub !== "UNKNOWN" && r.pub !== "N/A" ? `<div class="dcell"><div class="dl">${lab("Publication", "publication")}</div><div class="dv">${pubHTML(r.pub)}</div></div>` : ""}${f("Contact / org", r.contact, "contact")}
     ${f("Last activity", r.last + (r.actRaw ? " (" + r.actRaw + ")" : ""), "last-activity")}${f("Last verified", r.verified, "last-verified")}

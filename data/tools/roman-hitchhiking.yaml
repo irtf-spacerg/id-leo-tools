@@ -5,8 +5,7 @@ subtype: Internet scanning for LEO outage detection
 domains:
 - LEO
 domain_detail: LEO broadband (Starlink)
-dynamics: N/A
-layers: TTL-limited probing of exposed customer IPs; router dedup
+technical_description: 'TTL-limited probing of exposed customer IPs; router dedup.'
 real_stack: na
 real_stack_detail: N/A
 scale: Global Starlink user coverage

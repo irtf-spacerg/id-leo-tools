@@ -4,8 +4,7 @@ subtype: Container-based constellation emulation
 domains:
 - LEO
 domain_detail: LEO broadband (ISTN)
-dynamics: config.json (altitude/inclination/phases) + skyfield/sgp4
-layers: Positions/link distances; tc-shaped links; real routing (Bird OSPF); real apps
+technical_description: 'Positions/link distances; tc-shaped links; real routing (Bird OSPF); real apps. Orbital dynamics: config.json (altitude/inclination/phases), propagated with SGP4 (a standard, widely used method for propagating satellite positions) through skyfield/sgp4.'
 real_stack: 'yes'
 real_stack_detail: Yes (Docker + Linux kernel)
 scale: 27 nodes in README walkthrough; larger multi-machine in NSDI paper

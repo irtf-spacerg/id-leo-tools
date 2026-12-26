@@ -5,8 +5,7 @@ subtype: Crowdsourced community Starlink monitoring
 domains:
 - LEO
 domain_detail: LEO broadband
-dynamics: N/A
-layers: Latency every 15s + speedtests every 15min from volunteer dishes
+technical_description: 'Latency every 15s + speedtests every 15min from volunteer dishes.'
 real_stack: na
 real_stack_detail: N/A
 scale: ~1.7M measurements; ~300 stations; ~29 countries

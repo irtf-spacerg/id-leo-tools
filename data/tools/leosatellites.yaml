@@ -4,8 +4,7 @@ subtype: LEO constellation library for OMNeT++/INET
 domains:
 - LEO
 domain_detail: LEO broadband
-dynamics: Walker-style params + SGP4/OS3 mobility; validated vs Hypatia
-layers: Mobility; ISL topology (igraph); INET TCP variants
+technical_description: 'Mobility; ISL topology (igraph); INET TCP variants. Orbital dynamics: Walker-style parameters (a regular pattern of evenly spaced satellites) + SGP4/OS3 mobility, where SGP4 is a standard, widely used method for propagating satellite positions; validated vs Hypatia.'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: Mega-constellation topologies

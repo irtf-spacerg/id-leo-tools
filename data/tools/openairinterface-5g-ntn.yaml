@@ -6,8 +6,7 @@ domains:
 - NTN-5G
 - GEO / DVB
 domain_detail: NTN-5G (GEO/LEO)
-dynamics: Built-in delay/Doppler NTN models in RFsim; real SDR/satellite for OTA
-layers: Full 5G PHY-RRC + core interfaces; real IP user plane
+technical_description: 'Full 5G PHY-RRC + core interfaces; real IP user plane. Link conditions: built-in delay/Doppler NTN models in RFsim; real SDR/satellite for OTA (over-the-air) use.'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: Validated over live GEO transponders

@@ -4,8 +4,7 @@ subtype: Research BPv7 stack + portable CGR/SABR module
 domains:
 - Deep space / DTN
 domain_detail: Space DTN research
-dynamics: ION-compatible contact plans
-layers: BPv7; own LTP (RFC 5326); TCPCLv3/UDP; Unibo-CGR plugs into ION/DTNME/Unibo-BP
+technical_description: 'BPv7; own LTP (RFC 5326); TCPCLv3/UDP; Unibo-CGR plugs into ION/DTNME/Unibo-BP. Contact plans: ION-compatible; a contact plan lists when nodes can communicate.'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: Ground testbeds; GEO/deep-space emulation

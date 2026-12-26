@@ -5,8 +5,7 @@ subtype: Browser plugin (per-network QoE)
 domains:
 - LEO
 domain_detail: Generic (used for Starlink studies)
-dynamics: N/A
-layers: Goodput; bufferbloat; web QoE; DASH video QoE
+technical_description: 'Goodput; bufferbloat; web QoE; DASH video QoE.'
 real_stack: na
 real_stack_detail: N/A
 scale: Any volunteer browser

@@ -5,8 +5,7 @@ domains:
 - Orbits / astro
 - LEO
 domain_detail: Space weather impact on constellations
-dynamics: TLE time series
-layers: Orbit shift and decay measurement after solar events (Starlink case study)
+technical_description: 'Orbit shift and decay measurement after solar events (Starlink case study). Orbital data: TLE time series (two-line elements, a standard format for orbital data).'
 real_stack: na
 scale: Constellation-scale TLE analysis
 inputs: TLE archives

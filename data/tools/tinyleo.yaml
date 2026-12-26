@@ -4,8 +4,7 @@ subtype: Sparse constellation design toolkit
 domains:
 - LEO
 domain_detail: Constellation design and control plane
-dynamics: Demand-driven orbital synthesis with model-predictive orchestration
-layers: Network synthesizer plus orbital MPC orchestrator
+technical_description: 'Network synthesizer plus orbital MPC orchestrator. Orbital dynamics: demand-driven orbital synthesis with model-predictive orchestration.'
 real_stack: 'no'
 scale: Mega-constellation design space (2-7.9x size reduction reported)
 inputs: Demand and scenario configs

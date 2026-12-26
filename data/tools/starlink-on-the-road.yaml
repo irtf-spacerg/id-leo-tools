@@ -5,8 +5,7 @@ subtype: First public in-motion Starlink dataset
 domains:
 - LEO
 domain_detail: LEO broadband
-dynamics: N/A
-layers: 17,479 throughput + 1,191 RTT + 519 power samples vs speed
+technical_description: '17,479 throughput + 1,191 RTT + 519 power samples vs speed.'
 real_stack: na
 real_stack_detail: N/A
 scale: Osnabrück region campaign

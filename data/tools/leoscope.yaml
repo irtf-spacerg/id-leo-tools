@@ -4,8 +4,7 @@ subtype: Global field testbed over commercial LEO
 domains:
 - LEO
 domain_detail: LEO broadband (Starlink)
-dynamics: N/A (real satellites)
-layers: Real end-to-end links; containerized experiment workloads; terminal telemetry
+technical_description: 'Real end-to-end links; containerized experiment workloads; terminal telemetry. Links: real satellites.'
 real_stack: 'yes'
 real_stack_detail: Yes (real networks)
 scale: 10s of nodes; 5 continents

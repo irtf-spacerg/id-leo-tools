@@ -8,8 +8,7 @@ domains:
 - Ground segment
 - Transport
 domain_detail: LEO, MEO, HEO and GEO constellations, cislunar relays and Earth-Mars relay chains, in one session; ground-station handover
-dynamics: Two-body, J2 and SGP4 (TLE) propagation; JPL/NAIF ephemerides for Earth, Moon and Mars; constellations, sites and links declared in a YAML session grammar; links follow line of sight, range and terminal field of regard
-layers: Kernel links (veth, VXLAN between servers) carrying light-time delay and terminal data rates from the geometry; routing (FRR IS-IS, OSPF, static; IPv4 and IPv6; MPLS and segment routing); DTN (HDTN, ION, uD3TN) and QUIC (picoquic) as node workloads; applications
+technical_description: 'Kernel links (veth, VXLAN between servers) carrying light-time delay and terminal data rates from the geometry; routing (FRR IS-IS, OSPF, static; IPv4 and IPv6; MPLS and segment routing); DTN (HDTN, ION, uD3TN) and QUIC (picoquic) as node workloads; applications. Orbital dynamics: two-body, J2 and SGP4 (TLE) propagation, where SGP4 is a standard, widely used method for propagating satellite positions; JPL/NAIF ephemerides for Earth, Moon and Mars; constellations, sites and links declared in a YAML session grammar; links follow line of sight, range and terminal field of regard.'
 real_stack: 'yes'
 scale: Over 200 nodes; scales with the size of the Kubernetes cluster
 inputs: User-configurable YAML for nodes, terminals, constellations, protocols and more, with a catalog of bodies, orbits, terminals, nodes and sites; TLEs

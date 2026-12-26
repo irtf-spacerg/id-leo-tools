@@ -4,8 +4,7 @@ subtype: Live CesiumJS globe of DTC satellites
 domains:
 - LEO
 domain_detail: Direct-to-cell
-dynamics: Client-side satellite.js propagation from ephemeris feed
-layers: Orbital positions only
+technical_description: 'Orbital positions only. Orbital dynamics: client-side satellite.js propagation from an ephemeris feed.'
 real_stack: na
 real_stack_detail: N/A
 scale: Starlink DTC subset

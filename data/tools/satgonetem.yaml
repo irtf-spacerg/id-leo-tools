@@ -5,8 +5,7 @@ domains:
 - LEO
 - NTN-5G
 - GEO / DVB
-dynamics: SGP4 from TLEs or Walker patterns
-layers: Links shaped with tc netem, with link budgets; routing (precomputed or OSPF with FRR); applications in Docker containers
+technical_description: 'Links shaped with tc netem, with link budgets; routing (precomputed or OSPF with FRR); applications in Docker containers. Orbital dynamics: SGP4 (a standard, widely used method for propagating satellite positions), from TLEs (two-line elements, a standard format for orbital data) or Walker patterns (a regular pattern of evenly spaced satellites).'
 real_stack: 'yes'
 scale: 1,584 satellites (Starlink shell 1)
 inputs: YAML scenarios; TLE files

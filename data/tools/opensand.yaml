@@ -4,8 +4,7 @@ subtype: DVB-S2(X)/RCS2 GEO satcom emulation
 domains:
 - GEO / DVB
 domain_detail: GEO satcom access
-dynamics: None (static GEO; link/attenuation scenarios)
-layers: DVB-S2/RCS2 link/MAC; GSE; IP QoS; real apps via tun/tap
+technical_description: 'DVB-S2/RCS2 link/MAC; GSE; IP QoS; real apps via tun/tap. Link conditions: static GEO, with link/attenuation scenarios.'
 real_stack: 'yes'
 real_stack_detail: Yes (real Linux stacks)
 scale: System-level (gateway/terminals)

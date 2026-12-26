@@ -4,8 +4,7 @@ subtype: Distributed container emulation (VXLAN overlay)
 domains:
 - LEO
 domain_detail: LEO broadband
-dynamics: JSON scenario + precomputed epoch files (TLE/Walker handling in generators)
-layers: L2 VXLAN ISLs; L3 auto-addressing; pluggable routing (IS-IS; oracle; SRv6)
+technical_description: 'L2 VXLAN ISLs; L3 auto-addressing; pluggable routing (IS-IS; oracle; SRv6). Orbital dynamics: JSON scenario and precomputed epoch files; the generators handle TLE (two-line elements, a standard format for orbital data) and Walker constellations (a regular pattern of evenly spaced satellites).'
 real_stack: 'yes'
 real_stack_detail: Yes (containers + sat-agent per node)
 scale: 10-node tutorial; large-scale target

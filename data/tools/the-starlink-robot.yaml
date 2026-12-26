@@ -5,8 +5,7 @@ subtype: Mobile robotic platform + multimodal dataset
 domains:
 - LEO
 domain_detail: Mobile Starlink
-dynamics: N/A
-layers: Link performance + fisheye sky camera + LiDAR + IMU/GPS synchronized
+technical_description: 'Link performance + fisheye sky camera + LiDAR + IMU/GPS synchronized.'
 real_stack: na
 real_stack_detail: N/A
 scale: ~7h / ~120 GB; London environments

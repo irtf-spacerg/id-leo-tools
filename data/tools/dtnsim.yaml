@@ -4,8 +4,7 @@ subtype: Bundle-level discrete-event (OMNeT++)
 domains:
 - Deep space / DTN
 domain_detail: Deep space DTN
-dynamics: Contact plan files (mobility precomputed externally)
-layers: Contacts; DTN routing (real ION 3.5.0 CGR on support-ion branch); bundle traffic
+technical_description: 'Contacts; DTN routing (real ION 3.5.0 CGR on support-ion branch); bundle traffic. Contact plans: contact plan files (mobility precomputed externally); a contact plan lists when nodes can communicate.'
 real_stack: partial
 real_stack_detail: Partially (ION CGR flight code inside simulator)
 scale: Typical DTN topologies (no published limits)

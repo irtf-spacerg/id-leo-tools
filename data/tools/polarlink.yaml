@@ -5,8 +5,7 @@ domains:
 - LEO
 - Optical
 domain_detail: LEO interoperability / optical ISL
-dynamics: N/A
-layers: Optical + RF payloads; space-to-space links with commercial LEO
+technical_description: 'Optical + RF payloads; space-to-space links with commercial LEO.'
 real_stack: na
 real_stack_detail: N/A
 scale: 1 CubeSat planned

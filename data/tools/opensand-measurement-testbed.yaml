@@ -7,8 +7,7 @@ domains:
 - GEO / DVB
 - Transport
 - Ground segment
-dynamics: Fixed delay profiles for GEO, MEO and LEO
-layers: Transport and application (QUIC, TCP, HTTP/1.1, HTTP/3), with and without PEPs, over an emulated satellite link
+technical_description: 'Transport and application (QUIC, TCP, HTTP/1.1, HTTP/3), with and without PEPs, over an emulated satellite link. Link conditions: fixed delay profiles for GEO, MEO and LEO.'
 real_stack: 'yes'
 inputs: Scenario files or command-line parameters (orbit, delay, loss, attenuation, congestion control)
 outputs: Goodput, congestion window, connection setup, time to first byte and web performance results

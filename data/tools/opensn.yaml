@@ -4,8 +4,7 @@ subtype: Container-based constellation emulation (Go)
 domains:
 - LEO
 domain_detail: LEO broadband
-dynamics: Config via key-value store (propagator undocumented)
-layers: Dynamic virtual links; real routing daemons per container
+technical_description: 'Dynamic virtual links; real routing daemons per container. Topology: configured through a key-value store (orbit propagator undocumented).'
 real_stack: 'yes'
 real_stack_detail: Yes (containers)
 scale: Mega-constellation scale claimed (5-10x faster build than StarryNet)

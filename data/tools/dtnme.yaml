@@ -4,8 +4,7 @@ subtype: NASA Marshall DTN2-heritage stack (ISS ops)
 domains:
 - Deep space / DTN
 domain_detail: Near-Earth DTN operations
-dynamics: Configured links/schedules
-layers: BPv6+v7; TCPCL/LTP/UDP CLAs; static/external routing (Unibo-CGR integrable)
+technical_description: 'BPv6+v7; TCPCL/LTP/UDP CLAs; static/external routing (Unibo-CGR integrable). Contacts: configured links/schedules.'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: ISS payload operations

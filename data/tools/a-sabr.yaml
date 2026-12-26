@@ -4,8 +4,7 @@ subtype: Adaptive modular Rust SABR/CGR library
 domains:
 - Deep space / DTN
 domain_detail: Space DTN routing
-dynamics: Contact plans (multiple parsers)
-layers: CGR/SABR + variants (SPSN; alt pathfinding; volume management)
+technical_description: 'CGR/SABR + variants (SPSN; alt pathfinding; volume management). Contact plans: multiple parsers; a contact plan lists when nodes can communicate.'
 real_stack: 'no'
 real_stack_detail: No (embeddable in real stacks)
 scale: Benchmark-oriented

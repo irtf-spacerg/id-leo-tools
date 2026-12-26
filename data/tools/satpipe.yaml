@@ -5,8 +5,7 @@ domains:
 - LEO
 - Transport
 domain_detail: LEO transport and video delivery
-dynamics: Handover-aware deterministic LEO path model
-layers: Transport adaptation plus DASH video demo
+technical_description: 'Transport adaptation plus DASH video demo. Link dynamics: handover-aware deterministic LEO path model.'
 real_stack: 'yes'
 scale: Path-level evaluation
 inputs: Configs

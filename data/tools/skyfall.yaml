@@ -5,8 +5,7 @@ domains:
 - LEO
 - Security
 domain_detail: LEO network security and resilience
-dynamics: Time-varying topology models
-layers: Bottleneck identification; link-flooding attack simulation; countermeasures
+technical_description: 'Bottleneck identification; link-flooding attack simulation; countermeasures. Topology: time-varying topology models.'
 real_stack: 'no'
 scale: Constellation-scale
 inputs: Topology and attack configs

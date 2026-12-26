@@ -5,8 +5,7 @@ subtype: Browser plugin (crowdsourced)
 domains:
 - LEO
 domain_detail: LEO broadband
-dynamics: N/A
-layers: User-perceived speed and page-load metrics
+technical_description: 'User-perceived speed and page-load metrics.'
 real_stack: na
 real_stack_detail: N/A
 scale: Any volunteer browser

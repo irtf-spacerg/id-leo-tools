@@ -4,8 +4,7 @@ subtype: Python opportunistic network simulator for DTN, built on SimPy
 domains:
 - Deep space / DTN
 - LEO
-dynamics: Contact plans (ION, core contact plan); random waypoint, ONE and ns-2 movement; static graphs
-layers: DTN routing (epidemic, spray and wait, first contact, direct delivery, PRoPHET, static); simulated applications
+technical_description: 'DTN routing (epidemic, spray and wait, first contact, direct delivery, PRoPHET, static); simulated applications. Contacts: contact plans (ION, core contact plan), which list when nodes can communicate; random waypoint, ONE and ns-2 movement; static graphs.'
 real_stack: 'no'
 inputs: Contact plans; GraphML topologies; movement traces; CCSDS DTN reference scenarios
 outputs: Network and routing statistics; event logs; animations

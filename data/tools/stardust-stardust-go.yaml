@@ -5,8 +5,7 @@ domains:
 - LEO
 - Orbital compute
 domain_detail: LEO edge + routing
-dynamics: Internal circular-shell constellation model
-layers: ISL topologies; dynamic routing; ground stations; orchestration plugins
+technical_description: 'ISL topologies; dynamic routing; ground stations; orchestration plugins. Orbital dynamics: internal circular-shell constellation model.'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: ~20k satellites on one machine

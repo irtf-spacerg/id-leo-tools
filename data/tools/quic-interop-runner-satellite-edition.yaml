@@ -6,8 +6,7 @@ domains:
 - GEO / DVB
 - Transport
 domain_detail: Transport (GEO)
-dynamics: netem GEO delay/loss profiles + real satellite links (Astra/Eutelsat)
-layers: Transport/application (QUIC/HTTP3 stacks in containers)
+technical_description: 'Transport/application (QUIC/HTTP3 stacks in containers). Link conditions: netem GEO delay/loss profiles + real satellite links (Astra/Eutelsat).'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: Many QUIC implementations compared

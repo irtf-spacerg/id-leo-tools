@@ -4,8 +4,7 @@ subtype: Path-level Mininet replay
 domains:
 - LEO
 domain_detail: LEO broadband
-dynamics: StarPerf-derived propagation; Starlink/Kuiper/Telesat shells
-layers: Precomputed paths; real-time delay/handover updates; real TCP/QUIC/apps
+technical_description: 'Precomputed paths; real-time delay/handover updates; real TCP/QUIC/apps. Orbital dynamics: propagation derived from StarPerf, for Starlink/Kuiper/Telesat shells.'
 real_stack: 'yes'
 real_stack_detail: Yes (Linux kernel in namespaces)
 scale: Shell-scale propagation offline; one end-to-end path live

@@ -5,8 +5,7 @@ subtype: Starlink + synchronized weather observations
 domains:
 - LEO
 domain_detail: LEO broadband
-dynamics: N/A
-layers: iperf/ping/traceroute + co-located weather stations
+technical_description: 'iperf/ping/traceroute + co-located weather stations.'
 real_stack: na
 real_stack_detail: N/A
 scale: 2 sites (Enschede NL; Osnabrück DE); ~6 months

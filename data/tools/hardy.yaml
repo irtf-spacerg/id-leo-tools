@@ -3,8 +3,7 @@ class: Implementation
 subtype: Modular BPv7 implementation in Rust
 domains:
 - Deep space / DTN
-dynamics: Contact schedules through a time-variant routing agent
-layers: BPv7, BPSec, BIBE; TCPCLv4 convergence layer
+technical_description: 'BPv7, BPSec, BIBE; TCPCLv4 convergence layer. Contacts: contact schedules through a time-variant routing agent.'
 real_stack: 'yes'
 inputs: gRPC API; contact schedules
 outputs: Bundle traffic; OpenTelemetry traces and metrics

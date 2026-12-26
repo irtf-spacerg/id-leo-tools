@@ -5,8 +5,7 @@ domains:
 - NTN-5G
 - Orbital compute
 domain_detail: Satellite computing / 6G
-dynamics: N/A (real satellites)
-layers: Onboard containers/K8s-style orchestration; sat-ground links
+technical_description: 'Onboard containers/K8s-style orchestration; sat-ground links. Links: real satellites.'
 real_stack: 'yes'
 real_stack_detail: Yes (real satellites)
 scale: 'Phase 1: 6 sats; phase 2: 24; target 300'

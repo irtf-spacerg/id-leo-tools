@@ -4,8 +4,7 @@ subtype: High-rate multi-Gbps modular BP stack
 domains:
 - Deep space / DTN
 domain_detail: Near-Earth high-rate DTN
-dynamics: JSON contact plans; scheduler module
-layers: BPv6+v7; BPSec; LTP/TCPCLv3-v4/UDP/STCP; CGR-based routing
+technical_description: 'BPv6+v7; BPSec; LTP/TCPCLv3-v4/UDP/STCP; CGR-based routing. Contact plans: JSON contact plans (a contact plan lists when nodes can communicate); scheduler module.'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: Multi-Gbps demonstrated

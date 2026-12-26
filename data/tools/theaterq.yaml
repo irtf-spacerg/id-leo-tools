@@ -4,8 +4,7 @@ subtype: Trace-driven Linux qdisc (1 microsecond resolution)
 domains:
 - LEO
 domain_detail: Dynamic/LEO link emulation
-dynamics: Trace files (incl. LEO traces)
-layers: Link only; real stack above
+technical_description: 'Link only; real stack above. Link conditions: trace files (incl. LEO traces).'
 real_stack: 'yes'
 real_stack_detail: Yes (kernel qdisc)
 scale: Single link; microsecond fidelity

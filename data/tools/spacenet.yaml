@@ -4,8 +4,7 @@ subtype: Two-phase Mininet (offline compute + real-time replay)
 domains:
 - LEO
 domain_detail: LEO broadband
-dynamics: Real TLEs (get_tles.sh) or synthetic shells; SGP4/skyfield
-layers: ISL/ground topology; configurable routing weights; real stacks in Mininet
+technical_description: 'ISL/ground topology; configurable routing weights; real stacks in Mininet. Orbital dynamics: real TLEs (two-line elements, a standard format for orbital data; get_tles.sh) or synthetic shells, propagated with SGP4 (a standard, widely used method for propagating satellite positions) through skyfield.'
 real_stack: 'yes'
 real_stack_detail: Yes (Mininet hosts)
 scale: Designed for thousands of sats; validated vs real Starlink data

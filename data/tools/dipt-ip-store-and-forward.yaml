@@ -4,8 +4,7 @@ subtype: IP-layer store-and-forward capability
 domains:
 - Deep space / DTN
 domain_detail: Deep space
-dynamics: Via workbench JSON (buffers + timed link events)
-layers: Network-layer queueing during disconnection
+technical_description: 'Network-layer queueing during disconnection. Contacts: via the workbench JSON (buffers + timed link events).'
 real_stack: 'no'
 real_stack_detail: Simulated (in workbench)
 scale: As per workbench scenarios

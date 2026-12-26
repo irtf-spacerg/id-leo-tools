@@ -4,8 +4,7 @@ subtype: Volunteer global multi-implementation BP testbed
 domains:
 - Deep space / DTN
 domain_detail: Interplanetary DTN interop
-dynamics: Real Internet links + scheduled contact plans
-layers: ION/uD3TN/HDTN/DTNME/Unibo-BP interop; BPv6/v7
+technical_description: 'ION/uD3TN/HDTN/DTNME/Unibo-BP interop; BPv6/v7. Contacts: real Internet links + scheduled contact plans (a contact plan lists when nodes can communicate).'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: Global volunteer nodes (JPL; GRC; APL; universities)

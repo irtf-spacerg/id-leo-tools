@@ -4,8 +4,7 @@ subtype: OMNeT++/INET space-terrestrial + spacecraft subsystems
 domains:
 - Other
 domain_detail: Smallsat networks
-dynamics: Orbit models (OMNeT++ framework)
-layers: Network + power and attitude subsystem models
+technical_description: 'Network + power and attitude subsystem models. Orbital dynamics: orbit models (OMNeT++ framework).'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: Smallsat constellations

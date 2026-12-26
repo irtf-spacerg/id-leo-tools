@@ -4,8 +4,7 @@ subtype: Packet-level discrete-event (ns-3)
 domains:
 - LEO
 domain_detail: LEO broadband
-dynamics: Parametric shells (Starlink/Kuiper/Telesat presets) + SGP4
-layers: ISL topology; GSL; precomputed routing; ns-3 transport/app models
+technical_description: 'ISL topology; GSL; precomputed routing; ns-3 transport/app models. Orbital dynamics: parametric shells (Starlink/Kuiper/Telesat presets); satellite positions are propagated using SGP4, a standard and widely used method.'
 real_stack: 'no'
 real_stack_detail: No (ns-3 abstract stacks)
 scale: ~1,584+ sats (Starlink shell-1); 5-shell generation

@@ -5,8 +5,7 @@ domains:
 - GEO / DVB
 - Transport
 domain_detail: Transport (GEO)
-dynamics: None
-layers: IP/TCP connection splitting; TCP Hybla on satellite segment
+technical_description: 'IP/TCP connection splitting; TCP Hybla on satellite segment.'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: Production-style proxy

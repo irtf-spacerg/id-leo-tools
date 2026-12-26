@@ -4,8 +4,7 @@ subtype: Satellite IAB extension of 5G-air-simulator
 domains:
 - NTN-5G
 domain_detail: NTN-5G
-dynamics: Internal satellite node/link models
-layers: RAN system level (scheduling; IAB topologies)
+technical_description: 'RAN system level (scheduling; IAB topologies). Link conditions: internal satellite node/link models.'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: System-level scenarios

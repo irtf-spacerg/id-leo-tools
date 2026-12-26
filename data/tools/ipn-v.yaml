@@ -4,8 +4,7 @@ subtype: Unity 3D interplanetary network visualization
 domains:
 - Deep space / DTN
 domain_detail: Deep space DTN
-dynamics: JSON scenarios from IPN-g (ESA GODOT) or IPN-d (built-in designer)
-layers: Topology; contacts; occlusions; bundle flows (visual only)
+technical_description: 'Topology; contacts; occlusions; bundle flows (visual only). Contacts: JSON scenarios from IPN-g (ESA GODOT) or IPN-d (built-in designer).'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: Solar-system scenarios (Earth-Mars)

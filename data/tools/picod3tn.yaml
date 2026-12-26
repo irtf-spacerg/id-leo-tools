@@ -7,7 +7,7 @@ domains:
 - IoT
 - Ground segment
 domain_detail: DTN (LEO + interplanetary)
-layers: BPv7; UDPCL/MTCP CLAs
+technical_description: 'BPv7; UDPCL/MTCP CLAs.'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: Flown on ESA OPS-SAT PRETTY

@@ -4,8 +4,7 @@ subtype: Graph/snapshot network performance
 domains:
 - LEO
 domain_detail: LEO broadband
-dynamics: TLE (tle.json) + skyfield/sgp4; parametric Walker
-layers: ISL grid topology; path computation; latency/coverage/attack models
+technical_description: 'ISL grid topology; path computation; latency/coverage/attack models. Orbital dynamics: TLE (tle.json; two-line elements, a standard format for orbital data) propagated with SGP4 (a standard, widely used method for propagating satellite positions) through skyfield/sgp4; parametric Walker (a regular pattern of evenly spaced satellites).'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: Starlink/OneWeb/Kuiper scale (thousands)

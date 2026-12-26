@@ -5,8 +5,7 @@ subtype: Open volunteer SDR ground-station network + DB
 domains:
 - Ground segment
 domain_detail: Community ground segment
-dynamics: N/A (real passes)
-layers: Scheduled observations; demodulated data; telemetry DB for thousands of sats
+technical_description: 'Scheduled observations; demodulated data; telemetry DB for thousands of sats. Contacts: real passes.'
 real_stack: 'yes'
 real_stack_detail: Yes (real RF)
 scale: Hundreds of stations online

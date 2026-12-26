@@ -5,8 +5,7 @@ domains:
 - GEO / DVB
 - Transport
 domain_detail: Transport (GEO)
-dynamics: None (ships OpenSAND-based testbed)
-layers: TCP interception; QUIC tunnel over satellite hop
+technical_description: 'TCP interception; QUIC tunnel over satellite hop. Link conditions: none of its own; ships an OpenSAND-based testbed.'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: Point-to-point proxy pair

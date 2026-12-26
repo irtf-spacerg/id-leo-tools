@@ -4,8 +4,7 @@ subtype: Discrete-time modular (node/model architecture)
 domains:
 - IoT
 domain_detail: IoT direct-to-satellite / EO
-dynamics: TLE (CelesTrak) + Skyfield
-layers: Orbits; LoRa-class PHY; MAC (CosMAC); compute and imaging models
+technical_description: 'Orbits; LoRa-class PHY; MAC (CosMAC); compute and imaging models. Orbital dynamics: TLE (two-line elements, a standard format for orbital data) from CelesTrak, propagated with Skyfield.'
 real_stack: 'no'
 real_stack_detail: No (abstract models)
 scale: 1,000 IoT devices + 150 LEO sats in examples

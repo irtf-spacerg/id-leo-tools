@@ -4,8 +4,7 @@ subtype: Streamlined flight-ready ION subset
 domains:
 - Deep space / DTN
 domain_detail: Deep space DTN
-dynamics: Contact plans
-layers: BPv7 core; selected CLAs; CGR
+technical_description: 'BPv7 core; selected CLAs; CGR. Contact plans: used as input for routing; a contact plan lists when nodes can communicate.'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: Embedded/flight targets

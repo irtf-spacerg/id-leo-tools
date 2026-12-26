@@ -4,8 +4,7 @@ subtype: Satellite edge computing task offloading DES
 domains:
 - Orbital compute
 domain_detail: Orbital edge computing
-dynamics: STK-precomputed position traces
-layers: Task generation; orchestration; bandwidth/delay; energy model
+technical_description: 'Task generation; orchestration; bandwidth/delay; energy model. Orbital dynamics: STK-precomputed position traces.'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: 1000+ mist nodes; 24 edge; 18 cloud satellites

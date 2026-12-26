@@ -4,8 +4,7 @@ subtype: Python DES for CGR variant evaluation
 domains:
 - Deep space / DTN
 domain_detail: Space DTN routing
-dynamics: Contact plans / contact graphs
-layers: Abstract bundles; CGR + anchoring variants
+technical_description: 'Abstract bundles; CGR + anchoring variants. Contact plans: contact plans / contact graphs; a contact plan lists when nodes can communicate.'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: Ring Road scale scenarios

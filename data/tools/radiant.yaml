@@ -5,8 +5,7 @@ domains:
 - Deep space / DTN
 - Ground segment
 domain_detail: Amateur radio DTN; LEO and cislunar payloads targeted
-dynamics: 'Real over-the-air disruption: terrestrial packet radio now; LEO passes and GEO transponder slots on the roadmap'
-layers: BPv7 over LTP in KISS framing; contact graph routing; implementation-agnostic abstraction over HDTN, ION, uD3TN and Hardy; callsign-derived endpoint IDs; no encryption (amateur radio rules)
+technical_description: 'BPv7 over LTP in KISS framing; contact graph routing; implementation-agnostic abstraction over HDTN, ION, uD3TN and Hardy; callsign-derived endpoint IDs; no encryption (amateur radio rules). Contacts: real over-the-air disruption: terrestrial packet radio now; LEO passes and GEO transponder slots on the roadmap.'
 real_stack: 'yes'
 real_stack_detail: Real BP implementations over real RF links
 scale: Two terrestrial nodes (phase 1); multi-station network and CubeSat payload planned

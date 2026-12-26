@@ -5,8 +5,7 @@ subtype: Dish telemetry extraction toolkit
 domains:
 - LEO
 domain_detail: Starlink terminal telemetry
-dynamics: N/A
-layers: Dish status/history/obstruction via local gRPC
+technical_description: 'Dish status/history/obstruction via local gRPC.'
 real_stack: na
 real_stack_detail: N/A
 scale: Single dish (the substrate under most dish-side datasets)

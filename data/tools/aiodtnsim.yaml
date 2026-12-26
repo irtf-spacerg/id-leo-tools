@@ -4,8 +4,7 @@ subtype: Minimal asyncio DTN forwarding/routing prototyping
 domains:
 - Deep space / DTN
 domain_detail: Space DTN
-dynamics: TVGs from dtn-tvg-util (TLE or synthetic)
-layers: Abstract bundles; pluggable CGR-family routing
+technical_description: 'Abstract bundles; pluggable CGR-family routing. Contacts: time-varying graphs (TVGs) from dtn-tvg-util, based on TLE (two-line elements, a standard format for orbital data) or synthetic.'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: Ring Road / LEO scenarios

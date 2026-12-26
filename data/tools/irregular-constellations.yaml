@@ -4,8 +4,7 @@ subtype: Reconstruction of the Starlink shells and ISL topologies from public or
 domains:
 - LEO
 - Orbits / astro
-dynamics: CelesTrak orbital elements propagated with SGP4 to a common epoch
-layers: Constellation geometry and ISL topology
+technical_description: 'Constellation geometry and ISL topology. Orbital dynamics: CelesTrak orbital elements propagated with SGP4 (a standard, widely used method for propagating satellite positions) to a common epoch.'
 real_stack: na
 scale: All operational Starlink satellites (snapshot of 2026-03-06)
 inputs: CelesTrak elements and the GCAT satellite catalog, both shipped with the code

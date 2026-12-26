@@ -4,8 +4,7 @@ subtype: O-RAN 5G CU/DU with Rel-17 NTN (GEO)
 domains:
 - NTN-5G
 domain_detail: NTN-5G
-dynamics: External channel emulator (bundled GNU Radio GEO delay flowgraph)
-layers: Full gNB PHY-RRC + O-RAN interfaces
+technical_description: 'Full gNB PHY-RRC + O-RAN interfaces. Link conditions: external channel emulator (bundled GNU Radio GEO delay flowgraph).'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: GEO scenarios reproducible; LEO planned (OCUDU v2.x)

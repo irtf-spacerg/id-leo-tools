@@ -5,8 +5,7 @@ subtype: Volunteer network of ESP32+LoRa ground stations
 domains:
 - IoT
 domain_detail: LoRa smallsat downlink
-dynamics: N/A
-layers: LoRa/FSK reception from small satellites; central MQTT scheduling
+technical_description: 'LoRa/FSK reception from small satellites; central MQTT scheduling.'
 real_stack: 'yes'
 real_stack_detail: Yes (real RF)
 scale: 2,250+ active stations; 8,750+ registered users (2026-12)

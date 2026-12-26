@@ -5,8 +5,7 @@ domains:
 - LEO
 - Deep space / DTN
 domain_detail: DTN (LEO + interplanetary)
-dynamics: External contacts via AAP/AAP2 (routing delegated to BDMs)
-layers: BPv6+v7; TCPCLv3/MTCP/SPP/BIBE CLAs; no built-in CGR (by design)
+technical_description: 'BPv6+v7; TCPCLv3/MTCP/SPP/BIBE CLAs; no built-in CGR (by design). Contacts: supplied externally via AAP/AAP2 (routing delegated to BDMs).'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: Flown on ESA OPS-SAT

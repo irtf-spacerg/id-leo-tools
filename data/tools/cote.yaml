@@ -4,8 +4,7 @@ subtype: Compute/energy/comms system simulator
 domains:
 - Orbital compute
 domain_detail: EO / orbital edge computing
-dynamics: TLE + SGP4-class; variable time-step
-layers: Orbit; power/energy; compute; ground contact windows
+technical_description: 'Orbit; power/energy; compute; ground contact windows. Orbital dynamics: TLE (two-line elements, a standard format for orbital data) with SGP4-class propagation; variable time-step.'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: Constellation-scale (nanosat EO)

@@ -4,8 +4,7 @@ subtype: Legacy embedded BPv6 stack
 domains:
 - Deep space / DTN
 domain_detail: Terrestrial/embedded DTN
-dynamics: IP neighbor discovery; opportunistic
-layers: BPv6 only; TCPCL/UDP/LoWPAN/Bluetooth CLAs; epidemic/PRoPHET
+technical_description: 'BPv6 only; TCPCL/UDP/LoWPAN/Bluetooth CLAs; epidemic/PRoPHET. Contacts: IP neighbor discovery; opportunistic.'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: OpenWrt/Android-class devices

@@ -5,8 +5,7 @@ subtype: Longitudinal latency/loss measurements
 domains:
 - LEO
 domain_detail: LEO broadband (Starlink + some OneWeb)
-dynamics: N/A
-layers: IRTT/ping latency; loss; jitter; dish gRPC diagnostics
+technical_description: 'IRTT/ping latency; loss; jitter; dish gRPC diagnostics.'
 real_stack: na
 real_stack_detail: N/A
 scale: 18+ sites; ~20 TB since Nov 2023

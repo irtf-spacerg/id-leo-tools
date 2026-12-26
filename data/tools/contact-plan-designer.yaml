@@ -5,8 +5,7 @@ domains:
 - Deep space / DTN
 - LEO
 domain_detail: DTN-based space-terrestrial networks, LEO to interplanetary
-dynamics: Keplerian two-body propagation; TLE/SGP4 and SPICE import; occlusion, elevation and boresight access conditions
-layers: Access computation; conflict-free contact plan design (fair contact plan solver); timeline editing; 2D/3D/timeline visualization; CLI, local web app and Python API
+technical_description: 'Access computation; conflict-free contact plan design (fair contact plan solver); timeline editing; 2D/3D/timeline visualization; CLI, local web app and Python API. Orbital dynamics: Keplerian two-body propagation, with import of TLE/SGP4 (a standard, widely used method for propagating satellite positions) and SPICE data; contacts follow occlusion, elevation and boresight access conditions.'
 real_stack: 'no'
 real_stack_detail: Planning tool; exports feed real stacks
 scale: Solar-system scale; Walker LEO constellations to interplanetary scenarios

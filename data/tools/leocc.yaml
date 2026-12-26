@@ -5,8 +5,7 @@ domains:
 - LEO
 - Transport
 domain_detail: LEO satellite network transport
-dynamics: Keyed on connection-reconfiguration signals (handover-aware)
-layers: Transport congestion control algorithm plus emulation scripts
+technical_description: 'Transport congestion control algorithm plus emulation scripts. Link dynamics: keyed on connection-reconfiguration signals (handover-aware).'
 real_stack: 'yes'
 scale: Emulation-scale evaluation
 inputs: Emulation configs

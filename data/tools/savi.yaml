@@ -4,8 +4,7 @@ subtype: Constellation orbit/coverage visualization
 domains:
 - LEO
 domain_detail: Generic constellations
-dynamics: Keplerian elements via Tcl scripts (Starlink/Iridium/GPS presets; no TLE ingestion)
-layers: Geometry/footprints/coverage only (no network stack)
+technical_description: 'Geometry/footprints/coverage only (no network stack). Orbital dynamics: Keplerian elements via Tcl scripts (Starlink/Iridium/GPS presets; no TLE ingestion).'
 real_stack: 'no'
 real_stack_detail: 'No'
 scale: Full constellations (thousands)

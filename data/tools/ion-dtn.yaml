@@ -4,8 +4,7 @@ subtype: NASA JPL reference BP/DTN stack
 domains:
 - Deep space / DTN
 domain_detail: Deep space DTN
-dynamics: Contact plans (ionrc format)
-layers: BPv6+BPv7; BPSec; LTP/TCPCL/STCP/UDP/BSSP CLAs; full CGR/SABR
+technical_description: 'BPv6+BPv7; BPSec; LTP/TCPCL/STCP/UDP/BSSP CLAs; full CGR/SABR. Contact plans: ionrc format; a contact plan lists when nodes can communicate.'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: Flight-proven (ISS); de facto standard

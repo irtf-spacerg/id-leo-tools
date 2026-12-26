@@ -6,8 +6,7 @@ domains:
 - GEO / DVB
 - Transport
 - Ground segment
-dynamics: n/a
-layers: Transport and application (QUIC, HTTP/3)
+technical_description: 'Transport and application (QUIC, HTTP/3).'
 real_stack: 'yes'
 language: Go
 license: Multiple (MIT, not stated)

@@ -4,8 +4,7 @@ subtype: Rust BPv7 daemon + library
 domains:
 - Deep space / DTN
 domain_detail: General DTN
-dynamics: Neighbor discovery; external routing hook
-layers: BPv7; MTCP/TCPCLv4/HTTP CLAs; epidemic/flooding/external routing
+technical_description: 'BPv7; MTCP/TCPCLv4/HTTP CLAs; epidemic/flooding/external routing. Contacts: neighbor discovery; external routing hook.'
 real_stack: 'yes'
 real_stack_detail: 'Yes'
 scale: Terrestrial + lab space scenarios

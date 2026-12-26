@@ -5,8 +5,7 @@ subtype: Starlink GeoIP dataset with GeoFeed and PoP assignment snapshots and DN
 domains:
 - LEO
 - Ground segment
-dynamics: n/a
-layers: Addressing and PoP mapping (GeoIP feed, DNS PTR, BGP announcements)
+technical_description: 'Addressing and PoP mapping (GeoIP feed, DNS PTR, BGP announcements).'
 real_stack: na
 inputs: n/a
 outputs: CSV and JSON snapshots

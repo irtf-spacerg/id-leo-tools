@@ -4,8 +4,7 @@ subtype: Starlink aviation connectivity measurements
 domains:
 - LEO
 domain_detail: Aeronautical mobility
-dynamics: n/a
-layers: In-flight Starlink versus GEO comparison
+technical_description: 'In-flight Starlink versus GEO comparison.'
 real_stack: na
 scale: Flight campaigns
 inputs: n/a

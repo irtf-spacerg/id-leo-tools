@@ -5,8 +5,7 @@ subtype: Terminal telemetry + dashboard
 domains:
 - LEO
 domain_detail: LEO broadband
-dynamics: N/A
-layers: Starlink gRPC telemetry; latency/throughput time series
+technical_description: 'Starlink gRPC telemetry; latency/throughput time series.'
 real_stack: na
 real_stack_detail: N/A
 scale: Same footprint as LEOScope

@@ -84,8 +84,8 @@ and run `python scripts/build_site.py --write-guidance`.
 - `outputs`: The data or results the resource produces.
 <!-- end of guidance.yaml -->
 
-`technical_description` will replace `dynamics` and `layers`. Until the existing
-entries are rewritten, it is accepted but not shown on the page.
+`technical_description` replaces the earlier `dynamics` and `layers` fields. The
+validator accepts those with a warning and does not publish them.
 
 ## Activity
 
