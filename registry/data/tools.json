@@ -192,7 +192,7 @@
   "notes": "NSERC RTI funded; public access platform under development",
   "src": "dagstuhl",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "Testbed"
  },
  {
@@ -270,14 +270,14 @@
   "lang": "N/A",
   "lic": "Free access per usage policy (501c3)",
   "actRaw": "Multiple daily updates",
-  "last": "2026-06",
+  "last": "2026-12",
   "url": "https://celestrak.org/",
   "pub": "N/A (service)",
   "contact": "T.S. Kelso",
   "notes": "De facto standard TLE source; SupGP includes operator ephemerides",
   "src": "dagstuhl",
   "added": "2026-07",
-  "verified": "2026-07"
+  "verified": "2026-12"
  },
  {
   "name": "Contact Plan Designer (CPD)",
@@ -486,12 +486,11 @@
   ],
   "domRaw": "Deep space",
   "dyn": "Hand-authored JSON (topology; timed link events; no propagator)",
-  "layers": "reproducable simulations with scripts, input and output data",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Few-node scenarios",
   "inp": "JSON",
-  "out": "Drives the QUIC workbench; pcaps, qlogs and logs",
+  "out": "Reproducible simulations for the QUIC workbench, with scripts, input and output data; pcaps, qlogs and logs",
   "lang": "JSON",
   "lic": "Apache-2.0 / MIT (in workbench)",
   "actRaw": "Developed with the DIPT QUIC workbench; last push 2026-08",
@@ -810,7 +809,7 @@
   "notes": "realistic external path to software on orbit; CCSDS-MO app layer networking-relevant",
   "src": "sweep",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "In-orbit platform"
  },
  {
@@ -1106,7 +1105,7 @@
   "out": "Bundle traffic",
   "lang": "C",
   "lic": "ION-derived",
-  "actRaw": "v1.1.0 2025-06",
+  "actRaw": "v1.1.0 2023-10; project page last updated 2025-06",
   "last": "2025-06",
   "url": "https://sourceforge.net/projects/ione/",
   "pub": "RFC 9171; inter-regional drafts",
@@ -1114,7 +1113,7 @@
   "notes": "where post-JPL Burleigh-lineage features (inter-regional routing) land first",
   "src": "sweep",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "Implementation"
  },
  {
@@ -1162,15 +1161,15 @@
   "out": "Interop reports",
   "lang": "N/A",
   "lic": "Open community",
-  "actRaw": "PWG site maintained",
-  "last": "2026",
+  "actRaw": "PWG site last updated 2024-03",
+  "last": "2024-03",
   "url": "https://ipnsig-pwg.github.io/",
   "pub": "RFC 9171 interop reports",
   "contact": "IPNSIG Projects WG",
   "notes": "the only open join-able multi-implementation BP testbed",
   "src": "sweep",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "Testbed"
  },
  {
@@ -1444,15 +1443,15 @@
   "out": "Logs to Azure Blob; public dashboard; LEO link profiles",
   "lang": "Python",
   "lic": "MIT",
-  "actRaw": "Last push 2026-06",
-  "last": "2026-06",
+  "actRaw": "Last push 2026-12",
+  "last": "2026-12",
   "url": "https://leoscope.surrey.ac.uk/",
   "pub": "ACM SIGCOMM CCR 2025, doi:10.1145/3750832.3750835",
   "contact": "Univ. of Surrey + Microsoft Research",
-  "notes": "\"PlanetLab for Starlink\"; access on request with per-node tokens",
+  "notes": "\"PlanetLab for Starlink\"; access on request with per-node tokens. Terminal telemetry is available separately, see the entry \"LEOScope gRPC data\": https://leoscope.surrey.ac.uk/dashboard",
   "src": "dagstuhl",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "Testbed"
  },
  {
@@ -1470,18 +1469,18 @@
   "realRaw": "N/A",
   "scale": "Same footprint as LEOScope",
   "inp": "N/A",
-  "out": "Dashboard; link profiles; formats unclear",
+  "out": "Dashboard; link profiles",
   "lang": "JavaScript (dashboard)",
-  "lic": "MIT (website repo); data license UNKNOWN",
-  "actRaw": "Testbed running; dashboard repo last pushed 2024-04",
-  "last": "2024-04",
+  "lic": "CC BY 4.0 (data); MIT (website repo)",
+  "actRaw": "Data current in 2026-12",
+  "last": "2026-12",
   "url": "https://leoscope.surrey.ac.uk/dashboard",
   "pub": "ACM SIGCOMM CCR 2025, doi:10.1145/3750832.3750835",
   "contact": "LEOScope team",
-  "notes": "Treat as data facet of LEOScope not standalone; bulk access model unclear",
+  "notes": "Telemetry from the terminals of the LEOScope testbed; can be obtained separately from testbed access. See the entry \"LEOScope\": https://leoscope.surrey.ac.uk/",
   "src": "dagstuhl",
   "added": "2026-07",
-  "verified": "2026-07"
+  "verified": "2026-12"
  },
  {
   "name": "LEOViz",
@@ -1735,7 +1734,7 @@
   "notes": "Artifact availability unclear; contact authors before listing repo",
   "src": "dagstuhl",
   "added": "2026-07",
-  "verified": "2026-07"
+  "verified": "2026-12"
  },
  {
   "name": "NSE2",
@@ -1923,15 +1922,15 @@
   "out": "Undocumented",
   "lang": "Go",
   "lic": "MIT (code); CC BY-SA 4.0 (site)",
-  "actRaw": "Last push 2026-05",
-  "last": "2026-05",
+  "actRaw": "Last push 2026-11",
+  "last": "2026-11",
   "url": "https://opensn-library.github.io/",
   "pub": "IEEE TPDS 36(8) 2025, doi:10.1109/tpds.2025.3575920",
   "contact": "Beihang Univ. (Lu; Wang; Zhang; Luo)",
   "notes": "Positions itself against StarryNet/Mininet on speed; docs sparse",
   "src": "dagstuhl",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "Emulator"
  },
  {
@@ -1951,7 +1950,7 @@
   "out": "Experiment results",
   "lang": "Various",
   "lic": "Open experimenter programme",
-  "actRaw": "Mission ended (reentry 2024-05); successor VOLT ~2026",
+  "actRaw": "Mission ended (reentry 2024-05); successor VOLT planned for 2027",
   "last": "2024-05",
   "url": "https://opssat.esa.int/",
   "pub": "ESA mission pages; eoPortal",
@@ -1959,7 +1958,7 @@
   "notes": "Archetype of open in-orbit software lab; lineage continues via Space Lab + VOLT (optical/QKD)",
   "src": "dagstuhl",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "In-orbit platform"
  },
  {
@@ -2075,7 +2074,7 @@
   "notes": "DRDC SpaceLEO program; CAD 2.82M; payload details not yet public",
   "src": "dagstuhl",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "In-orbit platform"
  },
  {
@@ -2129,7 +2128,7 @@
   "notes": "canonical readable CGR reference (self-citation to disclose)",
   "src": "sweep",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "Library"
  },
  {
@@ -2244,7 +2243,7 @@
   "notes": "Runs several BPv7 implementations interchangeably under genuine link disruption, which makes it a practical interoperability harness. Source repository not yet public.",
   "src": "community",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "Testbed"
  },
  {
@@ -2301,7 +2300,7 @@
   "notes": "Long IETF lineage (TSVWG; DVB/IP RFCs)",
   "src": "dagstuhl",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "Testbed"
  },
  {
@@ -2406,14 +2405,15 @@
   "out": "Observations; waterfalls; telemetry exports",
   "lang": "Python (stack)",
   "lic": "Data CC BY-SA; open-source software",
-  "last": "2026",
+  "actRaw": "Observations scheduled and repositories updated 2026-12",
+  "last": "2026-12",
   "url": "https://satnogs.org",
   "pub": "SmallSat Conference paper",
   "contact": "Libre Space Foundation",
   "notes": "reference community ground segment; schedulable real LEO passes + years of open data",
   "src": "sweep",
   "added": "2026-07",
-  "verified": "2026-07"
+  "verified": "2026-12"
  },
  {
   "name": "SatPerf",
@@ -2488,15 +2488,15 @@
   "out": "2D coverage maps; coverage stats; Geomview 3D; snapshots",
   "lang": "C + Tcl/Tk",
   "lic": "BSD",
-  "actRaw": "v1.6 2023; files updated 2026-03; single maintainer",
-  "last": "2026-03",
+  "actRaw": "v1.6 2023-04; website updated 2026-11; single maintainer",
+  "last": "2026-11",
   "url": "https://savi.sourceforge.io/",
   "pub": "arXiv:1204.3265 (2011; lineage to 1990s)",
   "contact": "Lloyd Wood",
   "notes": "~30-year lineage; teaching and constellation design staple",
   "src": "dagstuhl",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "Visualizer"
  },
  {
@@ -2628,14 +2628,15 @@
   "out": "OMM XML/KVN/JSON/CSV; legacy TLE",
   "lang": "N/A",
   "lic": "Free account; redistribution restricted",
-  "last": "2026",
+  "actRaw": "Operational; multiple daily updates",
+  "last": "2026-12",
   "url": "https://www.space-track.org",
   "pub": "N/A (operational service)",
   "contact": "US Space Command / 18 SDS",
   "notes": "upstream ground truth behind CelesTrak",
   "src": "sweep",
   "added": "2026-07",
-  "verified": "2026-07"
+  "verified": "2026-12"
  },
  {
   "name": "SpaceGEN",
@@ -2709,15 +2710,15 @@
   "out": "Real 5G traffic",
   "lang": "C++",
   "lic": "AGPLv3 (srsRAN); BSD-3 (OCUDU)",
-  "actRaw": "srsRAN archived 2026-06; OCUDU v1.0 2026-03",
-  "last": "2026-03",
+  "actRaw": "srsRAN archived 2026-06; OCUDU 26.12 2026-12",
+  "last": "2026-12",
   "url": "https://docs.ocudu.org",
   "pub": "srsRAN NTN tutorial docs",
   "contact": "SRS / Linux Foundation",
   "notes": "second major open NTN RAN; now under LF governance",
   "src": "sweep",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "Implementation"
  },
  {
@@ -2791,18 +2792,18 @@
   "realRaw": "N/A",
   "scale": "145 countries; Nov 2023-Sep 2025; 225k AIM tests; 6.1M traceroutes; 10.8M DNS queries",
   "inp": "N/A",
-  "out": "Archives via mediaTUM (formats TBC; site unreachable during check)",
+  "out": "Text files, tables and databases; 2 files, 7.6 GB, by HTTP, FTP or rsync from mediaTUM",
   "lang": "N/A",
-  "lic": "UNKNOWN (verify on mediaTUM)",
-  "actRaw": "Static snapshot",
-  "last": "2025-09 (campaign end)",
+  "lic": "CC BY 4.0",
+  "actRaw": "Dataset published 2026-01; data production ended 2025-10",
+  "last": "2026-01",
   "url": "https://mediatum.ub.tum.de/1840504",
   "pub": "ACM WWW 2026, doi:10.1145/3774904.3792227 (arXiv:2510.13710)",
   "contact": "Nitinder Mohan (TU Delft)",
-  "notes": "Key finding: PoP proximity dominates Starlink web performance; license/size to verify",
+  "notes": "Key finding: PoP proximity dominates Starlink web performance. Setup instructions: https://github.com/spear-lab/web-content-delivery-starlink-performance",
   "src": "dagstuhl",
   "added": "2026-07",
-  "verified": "2026-07"
+  "verified": "2026-12"
  },
  {
   "name": "Starlink DTC visualization",
@@ -2821,15 +2822,15 @@
   "out": "Interactive WebGL (no export)",
   "lang": "JavaScript",
   "lic": "UNKNOWN",
-  "actRaw": "Live site",
-  "last": "2026-01",
+  "actRaw": "Live site; orbital data feed current in 2026-12",
+  "last": "2026-12",
   "url": "https://constellation.jinwei.me/",
   "pub": "None",
   "contact": "Jinwei Zhao (UVic)",
   "notes": "Illustrative only; not a data source",
   "src": "dagstuhl",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "Visualizer"
  },
  {
@@ -2961,14 +2962,15 @@
   "out": "Web dashboards; bulk data by arrangement",
   "lang": "Open-source client",
   "lic": "Open source",
-  "last": "2026",
+  "actRaw": "Last push 2026-12",
+  "last": "2026-12",
   "url": "https://starlinkstatus.space",
   "pub": "IEEE ICC 2024, doi:10.1109/icc51166.2024.10622394",
   "contact": "Manuel Lausmann (community)",
   "notes": "rare independent crowdsourced effort already used in peer-reviewed work",
   "src": "sweep",
   "added": "2026-07",
-  "verified": "2026-07"
+  "verified": "2026-12"
  },
  {
   "name": "StarPerf 2.0",
@@ -3025,34 +3027,6 @@
   "added": "2026-07",
   "verified": "2026-12",
   "clsRaw": "Emulator"
- },
- {
-  "name": "STELIOS",
-  "cls": "In-orbit platform",
-  "sub": "ESA in-orbit secure telecom laboratory",
-  "dom": [
-   "GEO / DVB"
-  ],
-  "domRaw": "Secure satcom",
-  "dyn": "N/A",
-  "layers": "Secure telecom experimentation (details pre-award)",
-  "real": "na",
-  "realRaw": "N/A",
-  "scale": "Pre-award (tender stage)",
-  "inp": "N/A",
-  "out": "N/A",
-  "lang": "N/A",
-  "lic": "N/A",
-  "actRaw": "Planned; ARTES 4.0 4S activity 3E.031",
-  "last": "Pre-award",
-  "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/162569",
-  "pub": "ESA tender",
-  "contact": "ESA ARTES 4S",
-  "notes": "Likely the Dagstuhl row source (via Atlasis); complements OPS-SAT VOLT on security side",
-  "src": "dagstuhl",
-  "added": "2026-07",
-  "verified": "2026-07",
-  "clsRaw": "In-orbit platform"
  },
  {
   "name": "Tartan Artibeus 1",
@@ -3128,15 +3102,15 @@
   "out": "ROS bags; CSV; HDF5",
   "lang": "Python/ROS",
   "lic": "Open (see repo)",
-  "actRaw": "Docs maintained 2026",
-  "last": "2026",
+  "actRaw": "Project site updated 2026-03; code last pushed 2025-10",
+  "last": "2026-03",
   "url": "https://github.com/StarlinkRobot",
   "pub": "EAIS 2026, doi:10.1145/3774906.3800503 (arXiv:2506.19781)",
   "contact": "StarlinkRobot project",
   "notes": "uniquely couples environment sensing with link measurements for causal mobility analysis",
   "src": "sweep",
   "added": "2026-07",
-  "verified": "2026-07"
+  "verified": "2026-12"
  },
  {
   "name": "TheaterQ",
@@ -3184,22 +3158,22 @@
   "out": "Experiment results/telemetry; open datasets",
   "lang": "Mixed (Python; C; Rust)",
   "lic": "Varies per repo",
-  "actRaw": "GitHub activity through 2026-01",
-  "last": "2026-01",
+  "actRaw": "GitHub activity through 2026-11",
+  "last": "2026-11",
   "url": "http://www.tiansuan.org.cn/",
   "pub": "IEEE EDGE 2021, doi:10.1109/edge53862.2021.00022 (arXiv:2112.14957)",
   "contact": "BUPT, Prof. Shangguang Wang",
   "notes": "Rename row from {LEO}; open call at little/zero cost; site TLS cert broken (use http)",
   "src": "dagstuhl",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "In-orbit platform"
  },
  {
   "name": "TinyGS",
   "cls": "Testbed",
   "clsRaw": "Ground network",
-  "sub": "8000+ ESP32+LoRa ground stations",
+  "sub": "Volunteer network of ESP32+LoRa ground stations",
   "dom": [
    "IoT"
   ],
@@ -3208,19 +3182,20 @@
   "layers": "LoRa/FSK reception from small satellites; central MQTT scheduling",
   "real": "yes",
   "realRaw": "Yes (real RF)",
-  "scale": "8000+ stations global",
+  "scale": "2,250+ active stations; 8,750+ registered users (2026-12)",
   "inp": "~$20 ESP32 boards; browser flashing",
   "out": "Web dashboards; packets per satellite",
   "lang": "C++ (firmware)",
   "lic": "Open source",
-  "last": "2026",
+  "actRaw": "Last push 2026-12",
+  "last": "2026-12",
   "url": "https://tinygs.com",
   "pub": "None formal",
   "contact": "TinyGS non-profit",
   "notes": "extreme-low-cost community ground segment for IoT constellations",
   "src": "sweep",
   "added": "2026-07",
-  "verified": "2026-07"
+  "verified": "2026-12"
  },
  {
   "name": "TinyLEO",
@@ -3274,7 +3249,7 @@
   "notes": "Optical-link counterpart to RF testbeds; access by collaboration",
   "src": "dagstuhl",
   "added": "2026-07",
-  "verified": "2026-07",
+  "verified": "2026-12",
   "clsRaw": "Testbed"
  },
  {
