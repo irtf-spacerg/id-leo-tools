@@ -1,5 +1,5 @@
 name: The Starlink Robot
-class: Dataset / data
+class: Dataset
 class_detail: Dataset
 subtype: Mobile robotic platform + multimodal dataset
 domains:

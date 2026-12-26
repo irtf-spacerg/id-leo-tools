@@ -1,5 +1,5 @@
 name: CosmicDance
-class: Measurement
+class: Measurement resource
 subtype: TLE-driven orbital decay and shift analysis
 domains:
 - Orbits / astro

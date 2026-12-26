@@ -1,5 +1,5 @@
 name: DTN-COMET
-class: Measurement
+class: Measurement resource
 class_detail: Benchmark framework
 subtype: Automated benchmarking of DTN implementations
 domains:

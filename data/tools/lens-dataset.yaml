@@ -1,5 +1,5 @@
 name: LENS Dataset
-class: Dataset / data
+class: Dataset
 class_detail: Dataset
 subtype: Longitudinal latency/loss measurements
 domains:

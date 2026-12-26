@@ -1,5 +1,5 @@
 name: QUIC Interop Runner - Satellite Edition
-class: Measurement
+class: Measurement resource
 class_detail: Benchmark framework
 subtype: QUIC implementations over GEO profiles
 domains:

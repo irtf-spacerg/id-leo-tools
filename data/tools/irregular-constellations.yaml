@@ -1,5 +1,5 @@
 name: irregular-constellations
-class: Measurement
+class: Measurement resource
 subtype: Reconstruction of the Starlink shells and ISL topologies from public orbital data
 domains:
 - LEO

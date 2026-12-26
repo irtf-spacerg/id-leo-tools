@@ -1,5 +1,5 @@
 name: WetLinks
-class: Dataset / data
+class: Dataset
 class_detail: Dataset
 subtype: Starlink + synchronized weather observations
 domains:

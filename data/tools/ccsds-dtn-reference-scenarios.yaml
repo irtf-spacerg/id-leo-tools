@@ -1,5 +1,5 @@
 name: CCSDS DTN Reference Scenarios
-class: Dataset / data
+class: Dataset
 subtype: Standardized DTN benchmark scenarios
 domains:
 - Deep space / DTN

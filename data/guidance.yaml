@@ -20,11 +20,11 @@ technical_description:
     text: >-
       Give the protocols, versions and extensions supported and, where
       relevant, how contacts are configured.
-  - classes: [Dataset / data]
+  - classes: [Dataset]
     text: >-
       Say what is measured or described, how, from where and over what period,
       and give the data formats.
-  - classes: [Measurement]
+  - classes: [Measurement resource]
     text: >-
       Say what is measured, how, and from where.
   - classes: [Testbed, In-orbit platform, Research platform]
@@ -47,11 +47,11 @@ scale:
     text: >-
       Examples: "2 Gbit/s between two nodes"; "interoperability test with 5
       nodes".
-  - classes: [Dataset / data]
+  - classes: [Dataset]
     text: >-
       For a dataset, this is its extent. Examples: "145 countries, November 2023
       to September 2025"; "2 sites over 6 months, 20 GB".
-  - classes: [Measurement]
+  - classes: [Measurement resource]
     text: >-
       Examples: "300 stations in 29 countries"; "one user terminal".
   - classes: [Testbed, In-orbit platform, Research platform]

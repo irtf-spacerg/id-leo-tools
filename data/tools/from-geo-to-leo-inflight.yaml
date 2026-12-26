@@ -1,5 +1,5 @@
 name: From GEO to LEO in-flight dataset
-class: Dataset / data
+class: Dataset
 subtype: Starlink aviation connectivity measurements
 domains:
 - LEO

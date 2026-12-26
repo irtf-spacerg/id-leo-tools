@@ -1,5 +1,5 @@
 name: Roman-HitchHiking
-class: Measurement
+class: Measurement resource
 class_detail: Measurement methodology
 subtype: Internet scanning for LEO outage detection
 domains:

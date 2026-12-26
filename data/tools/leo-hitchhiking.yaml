@@ -1,5 +1,5 @@
 name: LEO-HitchHiking
-class: Measurement
+class: Measurement resource
 class_detail: Measurement methodology
 subtype: Internet scanning via exposed services
 domains:

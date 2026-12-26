@@ -1,5 +1,5 @@
 name: Starlink on the Road
-class: Dataset / data
+class: Dataset
 class_detail: Dataset
 subtype: First public in-motion Starlink dataset
 domains:

@@ -1,5 +1,5 @@
 name: CCC-LEO Dataset
-class: Dataset / data
+class: Dataset
 class_detail: Dataset
 subtype: Continuous latency + dish diagnostics
 domains:

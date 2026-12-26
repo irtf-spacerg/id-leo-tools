@@ -1,5 +1,5 @@
 name: DIPT Network scenarios simulations
-class: Dataset / data
+class: Dataset
 class_detail: Dataset
 subtype: JSON deep-space scenario definitions
 domains:

@@ -1,5 +1,5 @@
 name: Starlink CDN and DNS Performance Dataset
-class: Dataset / data
+class: Dataset
 class_detail: Dataset
 subtype: Global web-delivery performance over Starlink
 domains:

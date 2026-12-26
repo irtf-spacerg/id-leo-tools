@@ -1,5 +1,5 @@
 name: Space-Track.org
-class: Dataset / data
+class: Dataset
 class_detail: Data service
 subtype: Authoritative USSF satellite catalog + GP data
 domains:

@@ -1,5 +1,5 @@
 name: SatPerf
-class: Measurement
+class: Measurement resource
 class_detail: Measurement tool
 subtype: Browser plugin (crowdsourced)
 domains:

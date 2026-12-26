@@ -1,5 +1,5 @@
 name: Starlink on the Autobahn
-class: Dataset / data
+class: Dataset
 class_detail: Dataset
 subtype: Mobile Starlink at highway speeds
 domains:

@@ -33,8 +33,8 @@ listed in the survey draft instead.
 
 ## Allowed values
 
-- `class`: Simulator, Emulator, Testbed, In-orbit platform, Dataset / data,
-  Measurement, Implementation, Library, Design tool, Visualizer,
+- `class`: Simulator, Emulator, Testbed, In-orbit platform, Dataset,
+  Measurement resource, Implementation, Library, Design tool, Visualizer,
   Research platform, Meta-resource, Commercial / service, Unresolved, Other
 - `domains`: LEO, Deep space / DTN, IoT, NTN-5G, GEO / DVB, Optical,
   Orbital compute, Ground segment, Orbits / astro, Security, Transport, Other
@@ -57,9 +57,9 @@ and run `python scripts/build_site.py --write-guidance`.
     network functions are covered.
   - Implementation: Give the protocols, versions and extensions supported and,
     where relevant, how contacts are configured.
-  - Dataset / data: Say what is measured or described, how, from where and
-    over what period, and give the data formats.
-  - Measurement: Say what is measured, how, and from where.
+  - Dataset: Say what is measured or described, how, from where and over what
+    period, and give the data formats.
+  - Measurement resource: Say what is measured, how, and from where.
   - Testbed, In-orbit platform, Research platform: Describe the links and
     hardware, and what experimenters can run.
   - Meta-resource, Commercial / service, Unresolved, Other: Say what the
@@ -70,10 +70,9 @@ and run `python scripts/build_site.py --write-guidance`.
     satellites (Starlink shell 1)"; "16 satellites and 1,500 ground nodes".
   - Implementation: Examples: "2 Gbit/s between two nodes"; "interoperability
     test with 5 nodes".
-  - Dataset / data: For a dataset, this is its extent. Examples: "145
-    countries, November 2023 to September 2025"; "2 sites over 6 months, 20
-    GB".
-  - Measurement: Examples: "300 stations in 29 countries"; "one user
+  - Dataset: For a dataset, this is its extent. Examples: "145 countries,
+    November 2023 to September 2025"; "2 sites over 6 months, 20 GB".
+  - Measurement resource: Examples: "300 stations in 29 countries"; "one user
     terminal".
   - Testbed, In-orbit platform, Research platform: Examples: "30 terminals on
     6 continents"; "1 CubeSat, over 100 experiment teams".

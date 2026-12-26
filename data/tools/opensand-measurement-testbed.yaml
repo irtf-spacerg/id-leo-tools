@@ -1,5 +1,5 @@
 name: OpenSAND Measurement Testbed
-class: Measurement
+class: Measurement resource
 class_detail: Testbed
 subtype: Automated QUIC and TCP performance measurements over OpenSAND
 domains:

@@ -1,5 +1,5 @@
 name: starlinkstatus.space
-class: Measurement
+class: Measurement resource
 class_detail: Measurement platform
 subtype: Crowdsourced community Starlink monitoring
 domains:

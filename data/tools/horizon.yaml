@@ -1,5 +1,5 @@
 name: Horizon
-class: Dataset / data
+class: Dataset
 subtype: Global Starlink performance analysis and prediction
 domains:
 - LEO

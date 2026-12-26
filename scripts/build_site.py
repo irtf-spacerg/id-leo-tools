@@ -29,11 +29,14 @@ ENTRY_TEMPLATE = ROOT / "data" / "TEMPLATE.yaml"
 DATA_README = ROOT / "data" / "README.md"
 
 CLASSES = {
-    "Simulator", "Emulator", "Testbed", "In-orbit platform", "Dataset / data",
-    "Measurement", "Implementation", "Library", "Design tool", "Visualizer",
+    "Simulator", "Emulator", "Testbed", "In-orbit platform", "Dataset",
+    "Measurement resource", "Implementation", "Library", "Design tool", "Visualizer",
     "Research platform",
     "Meta-resource", "Commercial / service", "Unresolved", "Other",
 }
+# Earlier class names. Submissions that use them validate, with a warning, and
+# are published under the new name.
+RENAMED_CLASSES = {"Dataset / data": "Dataset", "Measurement": "Measurement resource"}
 DOMAINS = {
     "LEO", "Deep space / DTN", "IoT", "NTN-5G", "GEO / DVB", "Optical",
     "Orbital compute", "Ground segment", "Orbits / astro", "Security",
@@ -111,6 +114,10 @@ def load_tools():
         for k in REQUIRED:
             if not rec.get(k):
                 errors.append(f"{f.name}: missing required field '{k}'")
+        if rec.get("class") in RENAMED_CLASSES:
+            new = RENAMED_CLASSES[rec["class"]]
+            print(f"warning: {f.name}: class '{rec['class']}' is now '{new}'", file=sys.stderr)
+            rec["class"] = new
         if rec.get("class") and rec["class"] not in CLASSES:
             errors.append(f"{f.name}: unknown class '{rec['class']}'")
         # The url is rendered as a live href, so the scheme is not cosmetic:

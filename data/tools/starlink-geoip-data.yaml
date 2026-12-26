@@ -1,5 +1,5 @@
 name: starlink-geoip-data
-class: Dataset / data
+class: Dataset
 class_detail: Measurement
 subtype: Starlink GeoIP dataset with GeoFeed and PoP assignment snapshots and DNS PTR records
 domains:
