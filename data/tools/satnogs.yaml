@@ -14,11 +14,12 @@ inputs: REST APIs; web scheduling
 outputs: Observations; waterfalls; telemetry exports
 language: Python (stack)
 license: Data CC BY-SA; open-source software
-last_activity: '2026'
+activity_detail: Observations scheduled and repositories updated 2026-12
+last_activity: 2026-12
 url: https://satnogs.org
 publication: SmallSat Conference paper
 contact: Libre Space Foundation
 notes: reference community ground segment; schedulable real LEO passes + years of open data
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

@@ -14,11 +14,12 @@ inputs: ~$20 ESP32 boards; browser flashing
 outputs: Web dashboards; packets per satellite
 language: C++ (firmware)
 license: Open source
-last_activity: '2026'
+activity_detail: Last push 2026-12
+last_activity: 2026-12
 url: https://tinygs.com
 publication: None formal
 contact: TinyGS non-profit
 notes: extreme-low-cost community ground segment for IoT constellations
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

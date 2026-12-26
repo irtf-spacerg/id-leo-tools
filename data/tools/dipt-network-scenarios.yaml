@@ -6,12 +6,11 @@ domains:
 - Deep space / DTN
 domain_detail: Deep space
 dynamics: Hand-authored JSON (topology; timed link events; no propagator)
-layers: reproducable simulations with scripts, input and output data
 real_stack: na
 real_stack_detail: N/A
 scale: Few-node scenarios
 inputs: JSON
-outputs: Drives the QUIC workbench; pcaps, qlogs and logs
+outputs: Reproducible simulations for the QUIC workbench, with scripts, input and output data; pcaps, qlogs and logs
 language: JSON
 license: Apache-2.0 / MIT (in workbench)
 activity_detail: Developed with the DIPT QUIC workbench; last push 2026-08

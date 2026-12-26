@@ -13,12 +13,12 @@ inputs: Ephemeris CSV feed (auto-fetched)
 outputs: Interactive WebGL (no export)
 language: JavaScript
 license: UNKNOWN
-activity_detail: Live site
-last_activity: 2026-01
+activity_detail: Live site; orbital data feed current in 2026-12
+last_activity: 2026-12
 url: https://constellation.jinwei.me/
 publication: None
 contact: Jinwei Zhao (UVic)
 notes: Illustrative only; not a data source
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

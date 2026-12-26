@@ -13,7 +13,7 @@ inputs: Contact plans
 outputs: Bundle traffic
 language: C
 license: ION-derived
-activity_detail: v1.1.0 2025-06
+activity_detail: v1.1.0 2023-10; project page last updated 2025-06
 last_activity: 2025-06
 url: https://sourceforge.net/projects/ione/
 publication: RFC 9171; inter-regional drafts
@@ -21,4 +21,4 @@ contact: Scott Burleigh / SolarNetOne
 notes: where post-JPL Burleigh-lineage features (inter-regional routing) land first
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

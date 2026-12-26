@@ -13,12 +13,12 @@ inputs: Tcl constellation scripts
 outputs: 2D coverage maps; coverage stats; Geomview 3D; snapshots
 language: C + Tcl/Tk
 license: BSD
-activity_detail: v1.6 2023; files updated 2026-03; single maintainer
-last_activity: 2026-03
+activity_detail: v1.6 2023-04; website updated 2026-11; single maintainer
+last_activity: 2026-11
 url: https://savi.sourceforge.io/
 publication: arXiv:1204.3265 (2011; lineage to 1990s)
 contact: Lloyd Wood
 notes: ~30-year lineage; teaching and constellation design staple
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

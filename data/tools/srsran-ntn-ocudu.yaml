@@ -13,12 +13,12 @@ inputs: Configs + GNU Radio emulator
 outputs: Real 5G traffic
 language: C++
 license: AGPLv3 (srsRAN); BSD-3 (OCUDU)
-activity_detail: srsRAN archived 2026-06; OCUDU v1.0 2026-03
-last_activity: 2026-03
+activity_detail: srsRAN archived 2026-06; OCUDU 26.12 2026-12
+last_activity: 2026-12
 url: https://docs.ocudu.org
 publication: srsRAN NTN tutorial docs
 contact: SRS / Linux Foundation
 notes: second major open NTN RAN; now under LF governance
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

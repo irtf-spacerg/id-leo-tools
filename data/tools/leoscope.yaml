@@ -13,12 +13,12 @@ inputs: Experiment specs (cron + Docker images) via portal/CLI
 outputs: Logs to Azure Blob; public dashboard; LEO link profiles
 language: Python
 license: MIT
-activity_detail: Last push 2026-06
-last_activity: 2026-06
+activity_detail: Last push 2026-12
+last_activity: 2026-12
 url: https://leoscope.surrey.ac.uk/
 publication: ACM SIGCOMM CCR 2025, doi:10.1145/3750832.3750835
 contact: Univ. of Surrey + Microsoft Research
-notes: '"PlanetLab for Starlink"; access on request with per-node tokens'
+notes: '"PlanetLab for Starlink"; access on request with per-node tokens. Terminal telemetry is available separately, see the entry "LEOScope gRPC data": https://leoscope.surrey.ac.uk/dashboard'
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

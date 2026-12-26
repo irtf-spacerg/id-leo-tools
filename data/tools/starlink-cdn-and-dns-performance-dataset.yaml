@@ -11,15 +11,15 @@ real_stack: na
 real_stack_detail: N/A
 scale: 145 countries; Nov 2023-Sep 2025; 225k AIM tests; 6.1M traceroutes; 10.8M DNS queries
 inputs: N/A
-outputs: Archives via mediaTUM (formats TBC; site unreachable during check)
+outputs: Text files, tables and databases; 2 files, 7.6 GB, by HTTP, FTP or rsync from mediaTUM
 language: N/A
-license: UNKNOWN (verify on mediaTUM)
-activity_detail: Static snapshot
-last_activity: 2025-09 (campaign end)
+license: CC BY 4.0
+activity_detail: Dataset published 2026-01; data production ended 2025-10
+last_activity: 2026-01
 url: https://mediatum.ub.tum.de/1840504
 publication: ACM WWW 2026, doi:10.1145/3774904.3792227 (arXiv:2510.13710)
 contact: Nitinder Mohan (TU Delft)
-notes: 'Key finding: PoP proximity dominates Starlink web performance; license/size to verify'
+notes: 'Key finding: PoP proximity dominates Starlink web performance. Setup instructions: https://github.com/spear-lab/web-content-delivery-starlink-performance'
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

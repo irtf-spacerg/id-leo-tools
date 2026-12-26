@@ -14,12 +14,12 @@ inputs: N/A
 outputs: ROS bags; CSV; HDF5
 language: Python/ROS
 license: Open (see repo)
-activity_detail: Docs maintained 2026
-last_activity: '2026'
+activity_detail: Project site updated 2026-03; code last pushed 2025-10
+last_activity: 2026-03
 url: https://github.com/StarlinkRobot
 publication: EAIS 2026, doi:10.1145/3774906.3800503 (arXiv:2506.19781)
 contact: StarlinkRobot project
 notes: uniquely couples environment sensing with link measurements for causal mobility analysis
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

@@ -14,11 +14,12 @@ inputs: REST API (account required)
 outputs: OMM XML/KVN/JSON/CSV; legacy TLE
 language: N/A
 license: Free account; redistribution restricted
-last_activity: '2026'
+activity_detail: Operational; multiple daily updates
+last_activity: 2026-12
 url: https://www.space-track.org
 publication: N/A (operational service)
 contact: US Space Command / 18 SDS
 notes: upstream ground truth behind CelesTrak
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

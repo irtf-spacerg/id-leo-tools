@@ -14,11 +14,12 @@ inputs: Open client (RPi-class)
 outputs: Web dashboards; bulk data by arrangement
 language: Open-source client
 license: Open source
-last_activity: '2026'
+activity_detail: Last push 2026-12
+last_activity: 2026-12
 url: https://starlinkstatus.space
 publication: IEEE ICC 2024, doi:10.1109/icc51166.2024.10622394
 contact: Manuel Lausmann (community)
 notes: rare independent crowdsourced effort already used in peer-reviewed work
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

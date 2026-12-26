@@ -13,12 +13,12 @@ inputs: Join via IPNSIG PWG
 outputs: Interop reports
 language: N/A
 license: Open community
-activity_detail: PWG site maintained
-last_activity: '2026'
+activity_detail: PWG site last updated 2024-03
+last_activity: 2024-03
 url: https://ipnsig-pwg.github.io/
 publication: RFC 9171 interop reports
 contact: IPNSIG Projects WG
 notes: the only open join-able multi-implementation BP testbed
 source: sweep
 added: 2026-07
-verified: 2026-07
+verified: 2026-12

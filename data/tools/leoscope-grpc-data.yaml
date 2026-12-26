@@ -11,15 +11,15 @@ real_stack: na
 real_stack_detail: N/A
 scale: Same footprint as LEOScope
 inputs: N/A
-outputs: Dashboard; link profiles; formats unclear
+outputs: Dashboard; link profiles
 language: JavaScript (dashboard)
-license: MIT (website repo); data license UNKNOWN
-activity_detail: Testbed running; dashboard repo last pushed 2024-04
-last_activity: 2024-04
+license: CC BY 4.0 (data); MIT (website repo)
+activity_detail: Data current in 2026-12
+last_activity: 2026-12
 url: https://leoscope.surrey.ac.uk/dashboard
 publication: ACM SIGCOMM CCR 2025, doi:10.1145/3750832.3750835
 contact: LEOScope team
-notes: Treat as data facet of LEOScope not standalone; bulk access model unclear
+notes: 'Telemetry from the terminals of the LEOScope testbed; can be obtained separately from testbed access. See the entry "LEOScope": https://leoscope.surrey.ac.uk/'
 source: dagstuhl
 added: 2026-07
-verified: 2026-07
+verified: 2026-12
