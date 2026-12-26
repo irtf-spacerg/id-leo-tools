@@ -118,7 +118,7 @@ The categories are the following, under the names used by the registry:
 
 The registry vocabulary additionally reserves a small set of auxiliary labels (Meta-resource, Commercial / service, Unresolved, Other) for resources that fall outside these research categories or that await classification.
 
-These categories cover the current SPACERG registry, but they are not intended to be exhaustive. For instance, 
+These categories cover the current SPACERG registry, but they are not intended to be exhaustive. For instance,
 digital twins, AI-assisted experimentation platforms, workflow management systems, and cloud-based experimentation environments may need a class of their own if enough of them appear.
 Until then, they are recorded under the closest existing class.
 
