@@ -9,8 +9,7 @@
    "GEO / DVB"
   ],
   "domRaw": "NTN-5G (GEO/LEO)",
-  "dyn": "Geocentric coordinates + satellite mobility models (TR 38.811)",
-  "layers": "NR PHY/MAC/RLC/PDCP + full ns-3 stack; atmospheric/scintillation channel",
+  "tech": "NR PHY/MAC/RLC/PDCP + full ns-3 stack; atmospheric/scintillation channel. Orbital dynamics: geocentric coordinates + satellite mobility models (TR 38.811).",
   "real": "no",
   "realRaw": "No",
   "scale": "TR 38.821 calibration scenarios; LEO demo example (GSoC 2025)",
@@ -37,8 +36,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Space DTN routing",
-  "dyn": "Contact plans (multiple parsers)",
-  "layers": "CGR/SABR + variants (SPSN; alt pathfinding; volume management)",
+  "tech": "CGR/SABR + variants (SPSN; alt pathfinding; volume management). Contact plans: multiple parsers; a contact plan lists when nodes can communicate.",
   "real": "no",
   "realRaw": "No (embeddable in real stacks)",
   "scale": "Benchmark-oriented",
@@ -65,8 +63,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Space DTN",
-  "dyn": "TVGs from dtn-tvg-util (TLE or synthetic)",
-  "layers": "Abstract bundles; pluggable CGR-family routing",
+  "tech": "Abstract bundles; pluggable CGR-family routing. Contacts: time-varying graphs (TVGs) from dtn-tvg-util, based on TLE (two-line elements, a standard format for orbital data) or synthetic.",
   "real": "no",
   "realRaw": "No",
   "scale": "Ring Road / LEO scenarios",
@@ -93,8 +90,7 @@
    "Orbital compute"
   ],
   "domRaw": "Orbital edge computing",
-  "dyn": "N/A",
-  "layers": "Onboard ML inference (Jetson Orin Nano 8GB); CubeSat radio; no ISL",
+  "tech": "Onboard ML inference (Jetson Orin Nano 8GB); CubeSat radio; no ISL.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Single CubeSat (Argus-2 in development)",
@@ -120,8 +116,7 @@
   "dom": [
    "LEO"
   ],
-  "dyn": "Events generated in advance from satellite motion and Earth rotation",
-  "layers": "Link delay set by an eBPF module in the kernel; routing (FRR) and applications in Docker containers",
+  "tech": "Link delay set by an eBPF module in the kernel; routing (FRR) and applications in Docker containers. Orbital dynamics: events generated in advance from satellite motion and Earth rotation.",
   "real": "yes",
   "inp": "Configuration file with the scenario parameters",
   "out": "Live emulated network; traffic counters per interface",
@@ -148,8 +143,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "N/A",
-  "layers": "ICMP/IRTT latency; gRPC diagnostics",
+  "tech": "ICMP/IRTT latency; gRPC diagnostics.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "30+ dishes; 6 continents; ~20 TB since 2023",
@@ -175,8 +169,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "N/A (real satellites)",
-  "layers": "Real Starlink links; latency focus",
+  "tech": "Real Starlink links; latency focus. Links: real satellites.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "All Canadian provinces/territories + 30 dishes on 6 continents",
@@ -203,8 +196,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "LEO, lunar and Mars communication scenarios",
-  "dyn": "Curated visibility windows plus planned and actual contact plans (schedule deviation captured explicitly)",
-  "layers": "Scenario definition only: nodes, contacts, traffic, policy",
+  "tech": "Scenario definition only: nodes, contacts, traffic, policy. Contact plans: curated visibility windows, plus planned and actual contact plans (a contact plan lists when nodes can communicate), so that deviations from the schedule are captured explicitly.",
   "real": "na",
   "scale": "Three scenarios (low-earth-orbit, lunar-communication, mars-communication), versions 1.0.x",
   "inp": "n/a",
@@ -231,8 +223,7 @@
    "Orbital compute"
   ],
   "domRaw": "LEO edge computing",
-  "dyn": "TOML shell descriptors + SGP4; bounding-box live subset",
-  "layers": "tc-netem links from geometry; full Linux stacks in microVMs; built-in DNS",
+  "tech": "tc-netem links from geometry; full Linux stacks in microVMs; built-in DNS. Orbital dynamics: shells described in TOML, with satellite positions from SGP4 (a standard, widely used method for propagating satellite positions); only the satellites inside a bounding box are emulated live.",
   "real": "yes",
   "realRaw": "Yes (microVMs)",
   "scale": "66-sat Iridium class evaluated; Starlink shell-1 as motivating config",
@@ -260,8 +251,7 @@
    "Orbits / astro"
   ],
   "domRaw": "Orbital elements",
-  "dyn": "N/A (source of TLE/GP data)",
-  "layers": "N/A",
+  "tech": "Orbital data: source of TLE/GP data (two-line elements, a standard format for orbital data).",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Full public catalog since 1985",
@@ -288,8 +278,7 @@
    "LEO"
   ],
   "domRaw": "DTN-based space-terrestrial networks, LEO to interplanetary",
-  "dyn": "Keplerian two-body propagation; TLE/SGP4 and SPICE import; occlusion, elevation and boresight access conditions",
-  "layers": "Access computation; conflict-free contact plan design (fair contact plan solver); timeline editing; 2D/3D/timeline visualization; CLI, local web app and Python API",
+  "tech": "Access computation; conflict-free contact plan design (fair contact plan solver); timeline editing; 2D/3D/timeline visualization; CLI, local web app and Python API. Orbital dynamics: Keplerian two-body propagation, with import of TLE/SGP4 (a standard, widely used method for propagating satellite positions) and SPICE data; contacts follow occlusion, elevation and boresight access conditions.",
   "real": "no",
   "realRaw": "Planning tool; exports feed real stacks",
   "scale": "Solar-system scale; Walker LEO constellations to interplanetary scenarios",
@@ -316,8 +305,7 @@
    "IoT"
   ],
   "domRaw": "IoT direct-to-satellite / EO",
-  "dyn": "TLE (CelesTrak) + Skyfield",
-  "layers": "Orbits; LoRa-class PHY; MAC (CosMAC); compute and imaging models",
+  "tech": "Orbits; LoRa-class PHY; MAC (CosMAC); compute and imaging models. Orbital dynamics: TLE (two-line elements, a standard format for orbital data) from CelesTrak, propagated with Skyfield.",
   "real": "no",
   "realRaw": "No (abstract models)",
   "scale": "1,000 IoT devices + 150 LEO sats in examples",
@@ -345,8 +333,7 @@
    "LEO"
   ],
   "domRaw": "Space weather impact on constellations",
-  "dyn": "TLE time series",
-  "layers": "Orbit shift and decay measurement after solar events (Starlink case study)",
+  "tech": "Orbit shift and decay measurement after solar events (Starlink case study). Orbital data: TLE time series (two-line elements, a standard format for orbital data).",
   "real": "na",
   "scale": "Constellation-scale TLE analysis",
   "inp": "TLE archives",
@@ -372,8 +359,7 @@
    "Orbital compute"
   ],
   "domRaw": "EO / orbital edge computing",
-  "dyn": "TLE + SGP4-class; variable time-step",
-  "layers": "Orbit; power/energy; compute; ground contact windows",
+  "tech": "Orbit; power/energy; compute; ground contact windows. Orbital dynamics: TLE (two-line elements, a standard format for orbital data) with SGP4-class propagation; variable time-step.",
   "real": "no",
   "realRaw": "No",
   "scale": "Constellation-scale (nanosat EO)",
@@ -400,8 +386,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Deep space (IP/QUIC)",
-  "dyn": "None (run over external delay environment)",
-  "layers": "Application HTTP over QUIC",
+  "tech": "Application HTTP over QUIC. Link conditions: none of its own; run over an external delay environment.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Point-to-point",
@@ -428,8 +413,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Deep space",
-  "dyn": "Via workbench JSON (buffers + timed link events)",
-  "layers": "Network-layer queueing during disconnection",
+  "tech": "Network-layer queueing during disconnection. Contacts: via the workbench JSON (buffers + timed link events).",
   "real": "no",
   "realRaw": "Simulated (in workbench)",
   "scale": "As per workbench scenarios",
@@ -456,8 +440,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Deep space (network management)",
-  "dyn": "None",
-  "layers": "NETCONF over QUIC; SSH leg to netopeer2 backend",
+  "tech": "NETCONF over QUIC; SSH leg to netopeer2 backend.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Single management session",
@@ -485,7 +468,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Deep space",
-  "dyn": "Hand-authored JSON (topology; timed link events; no propagator)",
+  "tech": "Contacts: hand-authored JSON with the topology and timed link events; no orbit propagator.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Few-node scenarios",
@@ -511,8 +494,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Deep space (IP/QUIC)",
-  "dyn": "JSON topology + timed link events (hand-authored contact windows; no TLE)",
-  "layers": "IP store-and-forward with per-node buffers; real Quinn QUIC; HTTP-like app",
+  "tech": "IP store-and-forward with per-node buffers; real Quinn QUIC; HTTP-like app. Contacts: JSON topology + timed link events (hand-authored contact windows; no TLE).",
   "real": "no",
   "realRaw": "Real QUIC stack over simulated network",
   "scale": "Few-node scenarios (Earth-Moon/Mars/Voyager)",
@@ -539,8 +521,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Deep space / constrained links",
-  "dyn": "None (TAP interface; any emulated link below)",
-  "layers": "Adaptation-layer compression below IP",
+  "tech": "Adaptation-layer compression below IP. Link conditions: none of its own; TAP interface, with any emulated link below.",
   "real": "yes",
   "realRaw": "Yes (kernel TAP)",
   "scale": "Single link pair",
@@ -568,8 +549,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Deep space DTN + multi-constellation",
-  "dyn": "Fixed points; Walker params; TLE + SGP4; manual links",
-  "layers": "Abstract PHY; store-and-forward routing with lookahead; detailed LTP; BP-style delivery",
+  "tech": "Abstract PHY; store-and-forward routing with lookahead; detailed LTP; BP-style delivery. Orbital dynamics: fixed points; Walker parameters (a regular pattern of evenly spaced satellites); TLE (two-line elements, a standard format for orbital data) with SGP4 (a standard, widely used method for propagating satellite positions); manual links.",
   "real": "no",
   "realRaw": "No",
   "scale": "50,688 satellites; faster than real time on 1 core",
@@ -597,8 +577,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Deep space DTN",
-  "dyn": "N/A (node-to-node scenarios)",
-  "layers": "Bundle layer of real DTN stacks (uD3TN; ION); goodput/RTT/CPU/RAM",
+  "tech": "Bundle layer of real DTN stacks (uD3TN; ION); goodput/RTT/CPU/RAM. Topology: node-to-node scenarios, with no orbital dynamics.",
   "real": "yes",
   "realRaw": "Yes (real DTN implementations)",
   "scale": "Two-node evaluations demonstrated",
@@ -624,8 +603,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Space DTN tooling",
-  "dyn": "TLE-derived and synthetic contact generation",
-  "layers": "Contact plans / TVGs only",
+  "tech": "Contact plans / TVGs only. Contact plans: contacts generated from TLEs (two-line elements, a standard format for orbital data) or synthetically.",
   "real": "no",
   "realRaw": "No",
   "scale": "N/A",
@@ -652,8 +630,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "General DTN",
-  "dyn": "CLA discovery/config",
-  "layers": "BPv7; TCPCLv4/MTCP/QUIC(exp) CLAs; epidemic/spray routing",
+  "tech": "BPv7; TCPCLv4/MTCP/QUIC(exp) CLAs; epidemic/spray routing. Contacts: through convergence layer (CLA) discovery/config.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Research deployments",
@@ -680,8 +657,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "General DTN",
-  "dyn": "Neighbor discovery; external routing hook",
-  "layers": "BPv7; MTCP/TCPCLv4/HTTP CLAs; epidemic/flooding/external routing",
+  "tech": "BPv7; MTCP/TCPCLv4/HTTP CLAs; epidemic/flooding/external routing. Contacts: neighbor discovery; external routing hook.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Terrestrial + lab space scenarios",
@@ -708,8 +684,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Near-Earth DTN operations",
-  "dyn": "Configured links/schedules",
-  "layers": "BPv6+v7; TCPCL/LTP/UDP CLAs; static/external routing (Unibo-CGR integrable)",
+  "tech": "BPv6+v7; TCPCL/LTP/UDP CLAs; static/external routing (Unibo-CGR integrable). Contacts: configured links/schedules.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "ISS payload operations",
@@ -736,8 +711,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Deep space DTN",
-  "dyn": "Contact plan files (mobility precomputed externally)",
-  "layers": "Contacts; DTN routing (real ION 3.5.0 CGR on support-ion branch); bundle traffic",
+  "tech": "Contacts; DTN routing (real ION 3.5.0 CGR on support-ion branch); bundle traffic. Contact plans: contact plan files (mobility precomputed externally); a contact plan lists when nodes can communicate.",
   "real": "partial",
   "realRaw": "Partially (ION CGR flight code inside simulator)",
   "scale": "Typical DTN topologies (no published limits)",
@@ -764,8 +738,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband (Starlink; method generic)",
-  "dyn": "N/A (measured traces not orbits)",
-  "layers": "Link only (delay via EDT qdisc; loss via XDP); real stack above",
+  "tech": "Link only (delay via EDT qdisc; loss via XDP); real stack above. Link conditions: replayed from measured traces, not computed from orbits.",
   "real": "yes",
   "realRaw": "Yes (Linux kernel)",
   "scale": "Single link; 10k+ trace entries at 10ms granularity",
@@ -792,8 +765,7 @@
    "Orbital compute"
   ],
   "domRaw": "Onboard AI / in-orbit computing",
-  "dyn": "N/A",
-  "layers": "Multispectral imager + AI accelerator; app management via open-source NanoSat MO Framework",
+  "tech": "Multispectral imager + AI accelerator; app management via open-source NanoSat MO Framework.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "1 CubeSat (launched 2024-08)",
@@ -820,8 +792,7 @@
    "Other"
   ],
   "domRaw": "Smallsat networks",
-  "dyn": "Orbit models (OMNeT++ framework)",
-  "layers": "Network + power and attitude subsystem models",
+  "tech": "Network + power and attitude subsystem models. Orbital dynamics: orbit models (OMNeT++ framework).",
   "real": "no",
   "realRaw": "No",
   "scale": "Smallsat constellations",
@@ -848,8 +819,7 @@
    "IoT"
   ],
   "domRaw": "IoT direct-to-satellite (LoRa)",
-  "dyn": "Keplerian params; Walker Star/Delta; SGP4 (leosatellites/OS3); TLE in development",
-  "layers": "Full LoRa PHY; LoRaWAN MAC (Class A/B/S; FSA); ISLs; routing (v2)",
+  "tech": "Full LoRa PHY; LoRaWAN MAC (Class A/B/S; FSA); ISLs; routing (v2). Orbital dynamics: Keplerian parameters; Walker Star/Delta (a regular pattern of evenly spaced satellites); SGP4 (a standard, widely used method for propagating satellite positions) through leosatellites/OS3; TLE in development.",
   "real": "no",
   "realRaw": "No (INET protocol models)",
   "scale": "16 sats + up to 1500 ground IoT nodes in samples",
@@ -876,8 +846,7 @@
    "LEO"
   ],
   "domRaw": "Aeronautical mobility",
-  "dyn": "n/a",
-  "layers": "In-flight Starlink versus GEO comparison",
+  "tech": "In-flight Starlink versus GEO comparison.",
   "real": "na",
   "scale": "Flight campaigns",
   "inp": "n/a",
@@ -902,8 +871,7 @@
   "dom": [
    "Deep space / DTN"
   ],
-  "dyn": "Contact schedules through a time-variant routing agent",
-  "layers": "BPv7, BPSec, BIBE; TCPCLv4 convergence layer",
+  "tech": "BPv7, BPSec, BIBE; TCPCLv4 convergence layer. Contacts: contact schedules through a time-variant routing agent.",
   "real": "yes",
   "inp": "gRPC API; contact schedules",
   "out": "Bundle traffic; OpenTelemetry traces and metrics",
@@ -929,8 +897,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Near-Earth high-rate DTN",
-  "dyn": "JSON contact plans; scheduler module",
-  "layers": "BPv6+v7; BPSec; LTP/TCPCLv3-v4/UDP/STCP; CGR-based routing",
+  "tech": "BPv6+v7; BPSec; LTP/TCPCLv3-v4/UDP/STCP; CGR-based routing. Contact plans: JSON contact plans (a contact plan lists when nodes can communicate); scheduler module.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Multi-Gbps demonstrated",
@@ -957,8 +924,7 @@
    "LEO"
   ],
   "domRaw": "Starlink measurement and ML prediction",
-  "dyn": "n/a",
-  "layers": "Cloudflare AIM and M-Lab NDT7 pipeline; latency and throughput prediction models",
+  "tech": "Cloudflare AIM and M-Lab NDT7 pipeline; latency and throughput prediction models.",
   "real": "na",
   "scale": "Global (reported MAE 17.8 ms latency, 25.6 Mbps throughput)",
   "inp": "n/a",
@@ -984,8 +950,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "Parametric shells (Starlink/Kuiper/Telesat presets) + SGP4",
-  "layers": "ISL topology; GSL; precomputed routing; ns-3 transport/app models",
+  "tech": "ISL topology; GSL; precomputed routing; ns-3 transport/app models. Orbital dynamics: parametric shells (Starlink/Kuiper/Telesat presets); satellite positions are propagated using SGP4, a standard and widely used method.",
   "real": "no",
   "realRaw": "No (ns-3 abstract stacks)",
   "scale": "~1,584+ sats (Starlink shell-1); 5-shell generation",
@@ -1012,8 +977,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Terrestrial/embedded DTN",
-  "dyn": "IP neighbor discovery; opportunistic",
-  "layers": "BPv6 only; TCPCL/UDP/LoWPAN/Bluetooth CLAs; epidemic/PRoPHET",
+  "tech": "BPv6 only; TCPCL/UDP/LoWPAN/Bluetooth CLAs; epidemic/PRoPHET. Contacts: IP neighbor discovery; opportunistic.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "OpenWrt/Android-class devices",
@@ -1040,8 +1004,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Deep space DTN",
-  "dyn": "Contact plans",
-  "layers": "BPv7 core; selected CLAs; CGR",
+  "tech": "BPv7 core; selected CLAs; CGR. Contact plans: used as input for routing; a contact plan lists when nodes can communicate.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Embedded/flight targets",
@@ -1068,8 +1031,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Deep space DTN",
-  "dyn": "Contact plans (ionrc format)",
-  "layers": "BPv6+BPv7; BPSec; LTP/TCPCL/STCP/UDP/BSSP CLAs; full CGR/SABR",
+  "tech": "BPv6+BPv7; BPSec; LTP/TCPCL/STCP/UDP/BSSP CLAs; full CGR/SABR. Contact plans: ionrc format; a contact plan lists when nodes can communicate.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Flight-proven (ISS); de facto standard",
@@ -1096,8 +1058,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Deep space DTN",
-  "dyn": "Contact plans",
-  "layers": "BPv6/v7; ION CLAs; CGR + inter-regional forwarding",
+  "tech": "BPv6/v7; ION CLAs; CGR + inter-regional forwarding. Contact plans: used as input for routing; a contact plan lists when nodes can communicate.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Research deployments",
@@ -1124,8 +1085,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Deep space DTN",
-  "dyn": "JSON scenarios from IPN-g (ESA GODOT) or IPN-d (built-in designer)",
-  "layers": "Topology; contacts; occlusions; bundle flows (visual only)",
+  "tech": "Topology; contacts; occlusions; bundle flows (visual only). Contacts: JSON scenarios from IPN-g (ESA GODOT) or IPN-d (built-in designer).",
   "real": "no",
   "realRaw": "No",
   "scale": "Solar-system scenarios (Earth-Mars)",
@@ -1152,8 +1112,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Interplanetary DTN interop",
-  "dyn": "Real Internet links + scheduled contact plans",
-  "layers": "ION/uD3TN/HDTN/DTNME/Unibo-BP interop; BPv6/v7",
+  "tech": "ION/uD3TN/HDTN/DTNME/Unibo-BP interop; BPv6/v7. Contacts: real Internet links + scheduled contact plans (a contact plan lists when nodes can communicate).",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Global volunteer nodes (JPL; GRC; APL; universities)",
@@ -1180,8 +1139,7 @@
    "LEO",
    "Orbits / astro"
   ],
-  "dyn": "CelesTrak orbital elements propagated with SGP4 to a common epoch",
-  "layers": "Constellation geometry and ISL topology",
+  "tech": "Constellation geometry and ISL topology. Orbital dynamics: CelesTrak orbital elements propagated with SGP4 (a standard, widely used method for propagating satellite positions) to a common epoch.",
   "real": "na",
   "scale": "All operational Starlink satellites (snapshot of 2026-03-06)",
   "inp": "CelesTrak elements and the GCAT satellite catalog, both shipped with the code",
@@ -1210,8 +1168,7 @@
    "Orbital compute"
   ],
   "domRaw": "LEO edge computing",
-  "dyn": "Inherited from Celestial (SGP4 microVMs)",
-  "layers": "FaaS runtime (tinyFaaS) + data replication (FReD) + scheduler",
+  "tech": "FaaS runtime (tinyFaaS) + data replication (FReD) + scheduler. Orbital dynamics: inherited from Celestial, which uses SGP4 (a standard, widely used method for propagating satellite positions) and microVMs.",
   "real": "yes",
   "realRaw": "Yes (real code in microVMs)",
   "scale": "Celestial-scale scenarios",
@@ -1239,8 +1196,7 @@
    "Orbital compute"
   ],
   "domRaw": "LEO edge computing",
-  "dyn": "Ground-side orbital position computation (details undocumented)",
-  "layers": "Orchestration/scheduling over emulated latencies; real K8s/Docker",
+  "tech": "Orchestration/scheduling over emulated latencies; real K8s/Docker. Orbital dynamics: orbital positions computed on the ground side (details undocumented).",
   "real": "yes",
   "realRaw": "Yes (real K8s cluster)",
   "scale": "~6 physical nodes demonstrated",
@@ -1267,8 +1223,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband (Starlink + some OneWeb)",
-  "dyn": "N/A",
-  "layers": "IRTT/ping latency; loss; jitter; dish gRPC diagnostics",
+  "tech": "IRTT/ping latency; loss; jitter; dish gRPC diagnostics.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "18+ sites; ~20 TB since Nov 2023",
@@ -1295,8 +1250,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband (Starlink/OneWeb)",
-  "dyn": "N/A",
-  "layers": "TTL-limited pings over satellite hop",
+  "tech": "TTL-limited pings over satellite hop.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Global; running since 2023",
@@ -1323,8 +1277,7 @@
    "Transport"
   ],
   "domRaw": "LEO satellite network transport",
-  "dyn": "Keyed on connection-reconfiguration signals (handover-aware)",
-  "layers": "Transport congestion control algorithm plus emulation scripts",
+  "tech": "Transport congestion control algorithm plus emulation scripts. Link dynamics: keyed on connection-reconfiguration signals (handover-aware).",
   "real": "yes",
   "scale": "Emulation-scale evaluation",
   "inp": "Emulation configs",
@@ -1350,8 +1303,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "Parametric shells (+Grid ISL); Keplerian",
-  "layers": "ISL topology; route categories; throughput/latency/coverage",
+  "tech": "ISL topology; route categories; throughput/latency/coverage. Orbital dynamics: parametric shells (+Grid ISL); Keplerian.",
   "real": "no",
   "realRaw": "No",
   "scale": "Multi-shell Starlink/Kuiper/Telesat scale",
@@ -1378,8 +1330,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "StarPerf-derived propagation; Starlink/Kuiper/Telesat shells",
-  "layers": "Precomputed paths; real-time delay/handover updates; real TCP/QUIC/apps",
+  "tech": "Precomputed paths; real-time delay/handover updates; real TCP/QUIC/apps. Orbital dynamics: propagation derived from StarPerf, for Starlink/Kuiper/Telesat shells.",
   "real": "yes",
   "realRaw": "Yes (Linux kernel in namespaces)",
   "scale": "Shell-scale propagation offline; one end-to-end path live",
@@ -1406,8 +1357,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "Walker-style params + SGP4/OS3 mobility; validated vs Hypatia",
-  "layers": "Mobility; ISL topology (igraph); INET TCP variants",
+  "tech": "Mobility; ISL topology (igraph); INET TCP variants. Orbital dynamics: Walker-style parameters (a regular pattern of evenly spaced satellites) + SGP4/OS3 mobility, where SGP4 is a standard, widely used method for propagating satellite positions; validated vs Hypatia.",
   "real": "no",
   "realRaw": "No",
   "scale": "Mega-constellation topologies",
@@ -1434,8 +1384,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband (Starlink)",
-  "dyn": "N/A (real satellites)",
-  "layers": "Real end-to-end links; containerized experiment workloads; terminal telemetry",
+  "tech": "Real end-to-end links; containerized experiment workloads; terminal telemetry. Links: real satellites.",
   "real": "yes",
   "realRaw": "Yes (real networks)",
   "scale": "10s of nodes; 5 continents",
@@ -1463,8 +1412,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "N/A",
-  "layers": "Starlink gRPC telemetry; latency/throughput time series",
+  "tech": "Starlink gRPC telemetry; latency/throughput time series.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Same footprint as LEOScope",
@@ -1491,8 +1439,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband (Starlink/OneWeb)",
-  "dyn": "TLE + dish telemetry correlation",
-  "layers": "Dish gRPC; obstruction maps; ICMP latency; satellite ID",
+  "tech": "Dish gRPC; obstruction maps; ICMP latency; satellite ID. Orbital data: TLE (two-line elements, a standard format for orbital data) correlated with dish telemetry.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Per-dish tool",
@@ -1518,8 +1465,7 @@
    "LEO"
   ],
   "domRaw": "Constellation dimensioning",
-  "dyn": "Constellation models",
-  "layers": "Optimization of constellation size against performance and survivability constraints",
+  "tech": "Optimization of constellation size against performance and survivability constraints. Orbital dynamics: constellation models.",
   "real": "no",
   "scale": "Mega-constellation design space",
   "inp": "Constraints and configs",
@@ -1545,8 +1491,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband / MEC",
-  "dyn": "TLE files + SGP4; contact tables for handover",
-  "layers": "SDN topology/routing (OpenFlow/ONOS); real container apps; telemetry",
+  "tech": "SDN topology/routing (OpenFlow/ONOS); real container apps; telemetry. Orbital dynamics: TLE files (two-line elements, a standard format for orbital data) propagated with SGP4 (a standard, widely used method for propagating satellite positions); contact tables for handover.",
   "real": "yes",
   "realRaw": "Yes (Mininet + Docker)",
   "scale": "Constellation-scale scripts; single-host Mininet bound",
@@ -1573,8 +1518,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Flight software DTN",
-  "dyn": "Mission-configured contacts",
-  "layers": "BPv7; UDP/CCSDS encapsulation CLAs; storage abstraction",
+  "tech": "BPv7; UDP/CCSDS encapsulation CLAs; storage abstraction. Contacts: mission-configured.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Flight computer targets",
@@ -1602,8 +1546,7 @@
    "LEO"
   ],
   "domRaw": "Generic (used for Starlink studies)",
-  "dyn": "N/A",
-  "layers": "Goodput; bufferbloat; web QoE; DASH video QoE",
+  "tech": "Goodput; bufferbloat; web QoE; DASH video QoE.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Any volunteer browser",
@@ -1629,8 +1572,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "JSON scenario + precomputed epoch files (TLE/Walker handling in generators)",
-  "layers": "L2 VXLAN ISLs; L3 auto-addressing; pluggable routing (IS-IS; oracle; SRv6)",
+  "tech": "L2 VXLAN ISLs; L3 auto-addressing; pluggable routing (IS-IS; oracle; SRv6). Orbital dynamics: JSON scenario and precomputed epoch files; the generators handle TLE (two-line elements, a standard format for orbital data) and Walker constellations (a regular pattern of evenly spaced satellites).",
   "real": "yes",
   "realRaw": "Yes (containers + sat-agent per node)",
   "scale": "10-node tutorial; large-scale target",
@@ -1661,8 +1603,7 @@
    "Transport"
   ],
   "domRaw": "LEO, MEO, HEO and GEO constellations, cislunar relays and Earth-Mars relay chains, in one session; ground-station handover",
-  "dyn": "Two-body, J2 and SGP4 (TLE) propagation; JPL/NAIF ephemerides for Earth, Moon and Mars; constellations, sites and links declared in a YAML session grammar; links follow line of sight, range and terminal field of regard",
-  "layers": "Kernel links (veth, VXLAN between servers) carrying light-time delay and terminal data rates from the geometry; routing (FRR IS-IS, OSPF, static; IPv4 and IPv6; MPLS and segment routing); DTN (HDTN, ION, uD3TN) and QUIC (picoquic) as node workloads; applications",
+  "tech": "Kernel links (veth, VXLAN between servers) carrying light-time delay and terminal data rates from the geometry; routing (FRR IS-IS, OSPF, static; IPv4 and IPv6; MPLS and segment routing); DTN (HDTN, ION, uD3TN) and QUIC (picoquic) as node workloads; applications. Orbital dynamics: two-body, J2 and SGP4 (TLE) propagation, where SGP4 is a standard, widely used method for propagating satellite positions; JPL/NAIF ephemerides for Earth, Moon and Mars; constellations, sites and links declared in a YAML session grammar; links follow line of sight, range and terminal field of regard.",
   "real": "yes",
   "scale": "Over 200 nodes; scales with the size of the Kubernetes cluster",
   "inp": "User-configurable YAML for nodes, terminals, constellations, protocols and more, with a catalog of bodies, orbits, terminals, nodes and sites; TLEs",
@@ -1688,8 +1629,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "TLE import + Walker-style parameters",
-  "layers": "Mobility; propagation loss (ISL/GSL); ns-3 stack above",
+  "tech": "Mobility; propagation loss (ISL/GSL); ns-3 stack above. Orbital dynamics: TLE import (two-line elements, a standard format for orbital data) + Walker-style parameters (a regular pattern of evenly spaced satellites).",
   "real": "no",
   "realRaw": "No",
   "scale": "Starlink/Telesat topologies",
@@ -1717,8 +1657,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "Constellation built in ns-3 (propagator UNKNOWN)",
-  "layers": "ns-3 CSMA links + topology; real transport/apps in containers",
+  "tech": "ns-3 CSMA links + topology; real transport/apps in containers. Orbital dynamics: constellation built in ns-3 (propagator unknown).",
   "real": "yes",
   "realRaw": "Yes (Docker side)",
   "scale": "200 sats demonstrated; 88% memory saving vs pure Docker",
@@ -1746,8 +1685,7 @@
    "LEO",
    "Ground segment"
   ],
-  "dyn": "Contact plans played back over the running topology",
-  "layers": "Emulated links (tc netem); real network stacks and applications in Docker containers",
+  "tech": "Emulated links (tc netem); real network stacks and applications in Docker containers. Contact plans: played back over the running topology; a contact plan lists when nodes can communicate.",
   "real": "yes",
   "inp": "Docker Compose topology; contact plan; timed actions; CCSDS DTN reference scenarios",
   "out": "Web visualizer or headless runs",
@@ -1771,8 +1709,7 @@
    "NTN-5G"
   ],
   "domRaw": "NTN-5G",
-  "dyn": "Internal satellite node/link models",
-  "layers": "RAN system level (scheduling; IAB topologies)",
+  "tech": "RAN system level (scheduling; IAB topologies). Link conditions: internal satellite node/link models.",
   "real": "no",
   "realRaw": "No",
   "scale": "System-level scenarios",
@@ -1801,8 +1738,7 @@
    "GEO / DVB"
   ],
   "domRaw": "NTN-5G (GEO/LEO)",
-  "dyn": "Built-in delay/Doppler NTN models in RFsim; real SDR/satellite for OTA",
-  "layers": "Full 5G PHY-RRC + core interfaces; real IP user plane",
+  "tech": "Full 5G PHY-RRC + core interfaces; real IP user plane. Link conditions: built-in delay/Doppler NTN models in RFsim; real SDR/satellite for OTA (over-the-air) use.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Validated over live GEO transponders",
@@ -1830,8 +1766,7 @@
    "NTN-5G"
   ],
   "domRaw": "NTN-5G/6G PHY",
-  "dyn": "3GPP statistical channel models (elevation-dependent)",
-  "layers": "PHY channel/antenna only",
+  "tech": "PHY channel/antenna only. Link conditions: 3GPP statistical channel models (elevation-dependent).",
   "real": "no",
   "realRaw": "No",
   "scale": "Link-level",
@@ -1857,8 +1792,7 @@
    "GEO / DVB"
   ],
   "domRaw": "GEO satcom access",
-  "dyn": "None (static GEO; link/attenuation scenarios)",
-  "layers": "DVB-S2/RCS2 link/MAC; GSE; IP QoS; real apps via tun/tap",
+  "tech": "DVB-S2/RCS2 link/MAC; GSE; IP QoS; real apps via tun/tap. Link conditions: static GEO, with link/attenuation scenarios.",
   "real": "yes",
   "realRaw": "Yes (real Linux stacks)",
   "scale": "System-level (gateway/terminals)",
@@ -1888,8 +1822,7 @@
    "Transport",
    "Ground segment"
   ],
-  "dyn": "Fixed delay profiles for GEO, MEO and LEO",
-  "layers": "Transport and application (QUIC, TCP, HTTP/1.1, HTTP/3), with and without PEPs, over an emulated satellite link",
+  "tech": "Transport and application (QUIC, TCP, HTTP/1.1, HTTP/3), with and without PEPs, over an emulated satellite link. Link conditions: fixed delay profiles for GEO, MEO and LEO.",
   "real": "yes",
   "inp": "Scenario files or command-line parameters (orbit, delay, loss, attenuation, congestion control)",
   "out": "Goodput, congestion window, connection setup, time to first byte and web performance results",
@@ -1913,8 +1846,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "Config via key-value store (propagator undocumented)",
-  "layers": "Dynamic virtual links; real routing daemons per container",
+  "tech": "Dynamic virtual links; real routing daemons per container. Topology: configured through a key-value store (orbit propagator undocumented).",
   "real": "yes",
   "realRaw": "Yes (containers)",
   "scale": "Mega-constellation scale claimed (5-10x faster build than StarryNet)",
@@ -1941,8 +1873,7 @@
    "Other"
   ],
   "domRaw": "Software-defined operations",
-  "dyn": "N/A",
-  "layers": "SEPP processor (ARM+FPGA Linux); S/X-band; SDR; optical receiver",
+  "tech": "SEPP processor (ARM+FPGA Linux); S/X-band; SDR; optical receiver.",
   "real": "yes",
   "realRaw": "Yes (experimenter software onboard)",
   "scale": "1 satellite; >100 experimenter teams",
@@ -1970,8 +1901,7 @@
    "Transport"
   ],
   "domRaw": "Transport (GEO)",
-  "dyn": "None",
-  "layers": "IP/TCP connection splitting; TCP Hybla on satellite segment",
+  "tech": "IP/TCP connection splitting; TCP Hybla on satellite segment.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Production-style proxy",
@@ -1998,8 +1928,7 @@
    "Orbits / astro"
   ],
   "domRaw": "Generic (satellite path dynamics)",
-  "dyn": "N/A (CSV scenarios; can derive from orbit models)",
-  "layers": "Link/path only (delay; rate; reordering; route changes); real stack above",
+  "tech": "Link/path only (delay; rate; reordering; route changes); real stack above. Link conditions: CSV scenarios, which can be derived from orbit models.",
   "real": "yes",
   "realRaw": "Yes (network namespaces)",
   "scale": "One end-to-end link",
@@ -2029,7 +1958,7 @@
    "Ground segment"
   ],
   "domRaw": "DTN (LEO + interplanetary)",
-  "layers": "BPv7; UDPCL/MTCP CLAs",
+  "tech": "BPv7; UDPCL/MTCP CLAs.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Flown on ESA OPS-SAT PRETTY",
@@ -2057,8 +1986,7 @@
    "Optical"
   ],
   "domRaw": "LEO interoperability / optical ISL",
-  "dyn": "N/A",
-  "layers": "Optical + RF payloads; space-to-space links with commercial LEO",
+  "tech": "Optical + RF payloads; space-to-space links with commercial LEO.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "1 CubeSat planned",
@@ -2085,8 +2013,7 @@
    "Deep space / DTN",
    "LEO"
   ],
-  "dyn": "Contact plans (ION, core contact plan); random waypoint, ONE and ns-2 movement; static graphs",
-  "layers": "DTN routing (epidemic, spray and wait, first contact, direct delivery, PRoPHET, static); simulated applications",
+  "tech": "DTN routing (epidemic, spray and wait, first contact, direct delivery, PRoPHET, static); simulated applications. Contacts: contact plans (ION, core contact plan), which list when nodes can communicate; random waypoint, ONE and ns-2 movement; static graphs.",
   "real": "no",
   "inp": "Contact plans; GraphML topologies; movement traces; CCSDS DTN reference scenarios",
   "out": "Network and routing statistics; event logs; animations",
@@ -2111,8 +2038,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Space DTN routing education",
-  "dyn": "ION-style contact plans",
-  "layers": "CGR route search; SABR concepts; no BP",
+  "tech": "CGR route search; SABR concepts; no BP. Contact plans: ION-style; a contact plan lists when nodes can communicate.",
   "real": "no",
   "realRaw": "No",
   "scale": "Teaching scale",
@@ -2139,8 +2065,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Space DTN routing",
-  "dyn": "Contact plans / contact graphs",
-  "layers": "Abstract bundles; CGR + anchoring variants",
+  "tech": "Abstract bundles; CGR + anchoring variants. Contact plans: contact plans / contact graphs; a contact plan lists when nodes can communicate.",
   "real": "no",
   "realRaw": "No",
   "scale": "Ring Road scale scenarios",
@@ -2168,8 +2093,7 @@
    "Transport"
   ],
   "domRaw": "Transport (GEO)",
-  "dyn": "None (ships OpenSAND-based testbed)",
-  "layers": "TCP interception; QUIC tunnel over satellite hop",
+  "tech": "TCP interception; QUIC tunnel over satellite hop. Link conditions: none of its own; ships an OpenSAND-based testbed.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Point-to-point proxy pair",
@@ -2198,8 +2122,7 @@
    "Transport"
   ],
   "domRaw": "Transport (GEO)",
-  "dyn": "netem GEO delay/loss profiles + real satellite links (Astra/Eutelsat)",
-  "layers": "Transport/application (QUIC/HTTP3 stacks in containers)",
+  "tech": "Transport/application (QUIC/HTTP3 stacks in containers). Link conditions: netem GEO delay/loss profiles + real satellite links (Astra/Eutelsat).",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Many QUIC implementations compared",
@@ -2226,8 +2149,7 @@
    "Ground segment"
   ],
   "domRaw": "Amateur radio DTN; LEO and cislunar payloads targeted",
-  "dyn": "Real over-the-air disruption: terrestrial packet radio now; LEO passes and GEO transponder slots on the roadmap",
-  "layers": "BPv7 over LTP in KISS framing; contact graph routing; implementation-agnostic abstraction over HDTN, ION, uD3TN and Hardy; callsign-derived endpoint IDs; no encryption (amateur radio rules)",
+  "tech": "BPv7 over LTP in KISS framing; contact graph routing; implementation-agnostic abstraction over HDTN, ION, uD3TN and Hardy; callsign-derived endpoint IDs; no encryption (amateur radio rules). Contacts: real over-the-air disruption: terrestrial packet radio now; LEO passes and GEO transponder slots on the roadmap.",
   "real": "yes",
   "realRaw": "Real BP implementations over real RF links",
   "scale": "Two terrestrial nodes (phase 1); multi-station network and CubeSat payload planned",
@@ -2255,8 +2177,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband (Starlink)",
-  "dyn": "N/A",
-  "layers": "TTL-limited probing of exposed customer IPs; router dedup",
+  "tech": "TTL-limited probing of exposed customer IPs; router dedup.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Global Starlink user coverage",
@@ -2283,8 +2204,7 @@
    "LEO"
   ],
   "domRaw": "GEO/DVB satellite broadband",
-  "dyn": "N/A (real links)",
-  "layers": "Transport behavior; congestion control; PMTUD; IP-over-DVB",
+  "tech": "Transport behavior; congestion control; PMTUD; IP-over-DVB. Links: real links.",
   "real": "yes",
   "realRaw": "Yes (real terminals)",
   "scale": "Single site; dishes 0.3-2.5 m",
@@ -2311,8 +2231,7 @@
    "Orbital compute"
   ],
   "domRaw": "Orbital edge computing",
-  "dyn": "STK-precomputed position traces",
-  "layers": "Task generation; orchestration; bandwidth/delay; energy model",
+  "tech": "Task generation; orchestration; bandwidth/delay; energy model. Orbital dynamics: STK-precomputed position traces.",
   "real": "no",
   "realRaw": "No",
   "scale": "1000+ mist nodes; 24 edge; 18 cloud satellites",
@@ -2340,8 +2259,7 @@
    "NTN-5G",
    "GEO / DVB"
   ],
-  "dyn": "SGP4 from TLEs or Walker patterns",
-  "layers": "Links shaped with tc netem, with link budgets; routing (precomputed or OSPF with FRR); applications in Docker containers",
+  "tech": "Links shaped with tc netem, with link budgets; routing (precomputed or OSPF with FRR); applications in Docker containers. Orbital dynamics: SGP4 (a standard, widely used method for propagating satellite positions), from TLEs (two-line elements, a standard format for orbital data) or Walker patterns (a regular pattern of evenly spaced satellites).",
   "real": "yes",
   "scale": "1,584 satellites (Starlink shell 1)",
   "inp": "YAML scenarios; TLE files",
@@ -2368,8 +2286,7 @@
    "LEO"
   ],
   "domRaw": "Multi-operator constellation interoperability",
-  "dyn": "Consumes StarPerf HDF5 topology outputs",
-  "layers": "Inter-operator handoff scenarios (e.g. Starlink+Kuiper, Telesat+OneWeb+Qianfan)",
+  "tech": "Inter-operator handoff scenarios (e.g. Starlink+Kuiper, Telesat+OneWeb+Qianfan). Topology: consumes StarPerf HDF5 topology outputs.",
   "real": "no",
   "scale": "Multi-constellation scenarios",
   "inp": "StarPerf HDF5 outputs; configs",
@@ -2396,8 +2313,7 @@
    "Ground segment"
   ],
   "domRaw": "Community ground segment",
-  "dyn": "N/A (real passes)",
-  "layers": "Scheduled observations; demodulated data; telemetry DB for thousands of sats",
+  "tech": "Scheduled observations; demodulated data; telemetry DB for thousands of sats. Contacts: real passes.",
   "real": "yes",
   "realRaw": "Yes (real RF)",
   "scale": "Hundreds of stations online",
@@ -2424,8 +2340,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "N/A",
-  "layers": "User-perceived speed and page-load metrics",
+  "tech": "User-perceived speed and page-load metrics.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Any volunteer browser",
@@ -2452,8 +2367,7 @@
    "Transport"
   ],
   "domRaw": "LEO transport and video delivery",
-  "dyn": "Handover-aware deterministic LEO path model",
-  "layers": "Transport adaptation plus DASH video demo",
+  "tech": "Transport adaptation plus DASH video demo. Link dynamics: handover-aware deterministic LEO path model.",
   "real": "yes",
   "scale": "Path-level evaluation",
   "inp": "Configs",
@@ -2479,8 +2393,7 @@
    "LEO"
   ],
   "domRaw": "Generic constellations",
-  "dyn": "Keplerian elements via Tcl scripts (Starlink/Iridium/GPS presets; no TLE ingestion)",
-  "layers": "Geometry/footprints/coverage only (no network stack)",
+  "tech": "Geometry/footprints/coverage only (no network stack). Orbital dynamics: Keplerian elements via Tcl scripts (Starlink/Iridium/GPS presets; no TLE ingestion).",
   "real": "no",
   "realRaw": "No",
   "scale": "Full constellations (thousands)",
@@ -2509,8 +2422,7 @@
    "Transport",
    "Ground segment"
   ],
-  "dyn": "n/a",
-  "layers": "Transport and application (QUIC, HTTP/3)",
+  "tech": "Transport and application (QUIC, HTTP/3).",
   "real": "yes",
   "lang": "Go",
   "lic": "Multiple (MIT, not stated)",
@@ -2533,8 +2445,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "Parametric Walker-style; custom Kepler solver (no TLE)",
-  "layers": "Positions; ISL/GSL graph; shortest-path routing",
+  "tech": "Positions; ISL/GSL graph; shortest-path routing. Orbital dynamics: parametric Walker-style constellations (a regular pattern of evenly spaced satellites); custom Kepler solver (no TLE).",
   "real": "no",
   "realRaw": "No",
   "scale": "Hundreds to thousands (int16 cap ~32k)",
@@ -2562,8 +2473,7 @@
    "Security"
   ],
   "domRaw": "LEO network security and resilience",
-  "dyn": "Time-varying topology models",
-  "layers": "Bottleneck identification; link-flooding attack simulation; countermeasures",
+  "tech": "Bottleneck identification; link-flooding attack simulation; countermeasures. Topology: time-varying topology models.",
   "real": "no",
   "scale": "Constellation-scale",
   "inp": "Topology and attack configs",
@@ -2590,8 +2500,7 @@
    "LEO"
   ],
   "domRaw": "GEO broadband",
-  "dyn": "Static GEO 72-beam reference; SGP4 constellation extensions",
-  "layers": "Per-packet SNIR PHY; DAMA/CRDSA MAC; ns-3 IP/transport above",
+  "tech": "Per-packet SNIR PHY; DAMA/CRDSA MAC; ns-3 IP/transport above. Orbital dynamics: static GEO 72-beam reference; SGP4 (a standard, widely used method for propagating satellite positions) for constellation extensions.",
   "real": "no",
   "realRaw": "No",
   "scale": "72-beam multi-spot GEO system",
@@ -2619,8 +2528,7 @@
    "Orbits / astro"
   ],
   "domRaw": "Orbital elements",
-  "dyn": "N/A (the source)",
-  "layers": "GP/GP_History elsets; conjunctions; decay; metadata for 47k+ objects",
+  "tech": "GP/GP_History elsets; conjunctions; decay; metadata for 47k+ objects. Orbital data: the original source of TLE/GP data (two-line elements, a standard format for orbital data).",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Full catalog; multiple daily updates",
@@ -2646,8 +2554,7 @@
    "LEO"
   ],
   "domRaw": "CDN workload traces for satellite network studies",
-  "dyn": "n/a",
-  "layers": "Popularity-correlated workload trace generation",
+  "tech": "Popularity-correlated workload trace generation.",
   "real": "na",
   "scale": "n/a",
   "inp": "Generation parameters",
@@ -2673,8 +2580,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "Real TLEs (get_tles.sh) or synthetic shells; SGP4/skyfield",
-  "layers": "ISL/ground topology; configurable routing weights; real stacks in Mininet",
+  "tech": "ISL/ground topology; configurable routing weights; real stacks in Mininet. Orbital dynamics: real TLEs (two-line elements, a standard format for orbital data; get_tles.sh) or synthetic shells, propagated with SGP4 (a standard, widely used method for propagating satellite positions) through skyfield.",
   "real": "yes",
   "realRaw": "Yes (Mininet hosts)",
   "scale": "Designed for thousands of sats; validated vs real Starlink data",
@@ -2701,8 +2607,7 @@
    "NTN-5G"
   ],
   "domRaw": "NTN-5G",
-  "dyn": "External channel emulator (bundled GNU Radio GEO delay flowgraph)",
-  "layers": "Full gNB PHY-RRC + O-RAN interfaces",
+  "tech": "Full gNB PHY-RRC + O-RAN interfaces. Link conditions: external channel emulator (bundled GNU Radio GEO delay flowgraph).",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "GEO scenarios reproducible; LEO planned (OCUDU v2.x)",
@@ -2729,8 +2634,7 @@
    "LEO"
   ],
   "domRaw": "Space content delivery",
-  "dyn": "Constellation model (see paper)",
-  "layers": "CDN placement and caching over LEO; bandwidth-reduction studies",
+  "tech": "CDN placement and caching over LEO; bandwidth-reduction studies. Orbital dynamics: constellation model (see paper).",
   "real": "no",
   "scale": "Constellation-scale",
   "inp": "Scenario and trace inputs",
@@ -2757,8 +2661,7 @@
    "Orbital compute"
   ],
   "domRaw": "LEO edge + routing",
-  "dyn": "Internal circular-shell constellation model",
-  "layers": "ISL topologies; dynamic routing; ground stations; orchestration plugins",
+  "tech": "ISL topologies; dynamic routing; ground stations; orchestration plugins. Orbital dynamics: internal circular-shell constellation model.",
   "real": "no",
   "realRaw": "No",
   "scale": "~20k satellites on one machine",
@@ -2786,8 +2689,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "N/A",
-  "layers": "Speedtests; DNS; traceroutes; CDN reachability",
+  "tech": "Speedtests; DNS; traceroutes; CDN reachability.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "145 countries; Nov 2023-Sep 2025; 225k AIM tests; 6.1M traceroutes; 10.8M DNS queries",
@@ -2813,8 +2715,7 @@
    "LEO"
   ],
   "domRaw": "Direct-to-cell",
-  "dyn": "Client-side satellite.js propagation from ephemeris feed",
-  "layers": "Orbital positions only",
+  "tech": "Orbital positions only. Orbital dynamics: client-side satellite.js propagation from an ephemeris feed.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Starlink DTC subset",
@@ -2842,8 +2743,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "N/A",
-  "layers": "RTT; iperf3 throughput; loss vs vehicle speed",
+  "tech": "RTT; iperf3 throughput; loss vs vehicle speed.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Osnabrück-Bunde route + stationary baselines",
@@ -2870,8 +2770,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "N/A",
-  "layers": "17,479 throughput + 1,191 RTT + 519 power samples vs speed",
+  "tech": "17,479 throughput + 1,191 RTT + 519 power samples vs speed.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Osnabrück region campaign",
@@ -2898,8 +2797,7 @@
    "LEO",
    "Ground segment"
   ],
-  "dyn": "n/a",
-  "layers": "Addressing and PoP mapping (GeoIP feed, DNS PTR, BGP announcements)",
+  "tech": "Addressing and PoP mapping (GeoIP feed, DNS PTR, BGP announcements).",
   "real": "na",
   "inp": "n/a",
   "out": "CSV and JSON snapshots",
@@ -2925,8 +2823,7 @@
    "LEO"
   ],
   "domRaw": "Starlink terminal telemetry",
-  "dyn": "N/A",
-  "layers": "Dish status/history/obstruction via local gRPC",
+  "tech": "Dish status/history/obstruction via local gRPC.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Single dish (the substrate under most dish-side datasets)",
@@ -2953,8 +2850,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "N/A",
-  "layers": "Latency every 15s + speedtests every 15min from volunteer dishes",
+  "tech": "Latency every 15s + speedtests every 15min from volunteer dishes.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "~1.7M measurements; ~300 stations; ~29 countries",
@@ -2980,8 +2876,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "TLE (tle.json) + skyfield/sgp4; parametric Walker",
-  "layers": "ISL grid topology; path computation; latency/coverage/attack models",
+  "tech": "ISL grid topology; path computation; latency/coverage/attack models. Orbital dynamics: TLE (tle.json; two-line elements, a standard format for orbital data) propagated with SGP4 (a standard, widely used method for propagating satellite positions) through skyfield/sgp4; parametric Walker (a regular pattern of evenly spaced satellites).",
   "real": "no",
   "realRaw": "No",
   "scale": "Starlink/OneWeb/Kuiper scale (thousands)",
@@ -3008,8 +2903,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband (ISTN)",
-  "dyn": "config.json (altitude/inclination/phases) + skyfield/sgp4",
-  "layers": "Positions/link distances; tc-shaped links; real routing (Bird OSPF); real apps",
+  "tech": "Positions/link distances; tc-shaped links; real routing (Bird OSPF); real apps. Orbital dynamics: config.json (altitude/inclination/phases), propagated with SGP4 (a standard, widely used method for propagating satellite positions) through skyfield/sgp4.",
   "real": "yes",
   "realRaw": "Yes (Docker + Linux kernel)",
   "scale": "27 nodes in README walkthrough; larger multi-machine in NSDI paper",
@@ -3036,8 +2930,7 @@
    "Orbital compute"
   ],
   "domRaw": "Orbital edge computing",
-  "dyn": "N/A",
-  "layers": "Supercapacitor EPS; intermittent computing; low-rate radio; ran cote onboard",
+  "tech": "Supercapacitor EPS; intermittent computing; low-rate radio; ran cote onboard.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "1 PocketQube (launched 2022-01)",
@@ -3064,8 +2957,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Terrestrial opportunistic DTN",
-  "dyn": "Synthetic mobility models; imported traces",
-  "layers": "Abstract messages; Epidemic/PRoPHET/Spray-and-Wait/MaxProp routing",
+  "tech": "Abstract messages; Epidemic/PRoPHET/Spray-and-Wait/MaxProp routing. Mobility: synthetic mobility models; imported traces.",
   "real": "no",
   "realRaw": "No",
   "scale": "City-scale opportunistic scenarios",
@@ -3093,8 +2985,7 @@
    "LEO"
   ],
   "domRaw": "Mobile Starlink",
-  "dyn": "N/A",
-  "layers": "Link performance + fisheye sky camera + LiDAR + IMU/GPS synchronized",
+  "tech": "Link performance + fisheye sky camera + LiDAR + IMU/GPS synchronized.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "~7h / ~120 GB; London environments",
@@ -3120,8 +3011,7 @@
    "LEO"
   ],
   "domRaw": "Dynamic/LEO link emulation",
-  "dyn": "Trace files (incl. LEO traces)",
-  "layers": "Link only; real stack above",
+  "tech": "Link only; real stack above. Link conditions: trace files (incl. LEO traces).",
   "real": "yes",
   "realRaw": "Yes (kernel qdisc)",
   "scale": "Single link; microsecond fidelity",
@@ -3149,8 +3039,7 @@
    "Orbital compute"
   ],
   "domRaw": "Satellite computing / 6G",
-  "dyn": "N/A (real satellites)",
-  "layers": "Onboard containers/K8s-style orchestration; sat-ground links",
+  "tech": "Onboard containers/K8s-style orchestration; sat-ground links. Links: real satellites.",
   "real": "yes",
   "realRaw": "Yes (real satellites)",
   "scale": "Phase 1: 6 sats; phase 2: 24; target 300",
@@ -3178,8 +3067,7 @@
    "IoT"
   ],
   "domRaw": "LoRa smallsat downlink",
-  "dyn": "N/A",
-  "layers": "LoRa/FSK reception from small satellites; central MQTT scheduling",
+  "tech": "LoRa/FSK reception from small satellites; central MQTT scheduling.",
   "real": "yes",
   "realRaw": "Yes (real RF)",
   "scale": "2,250+ active stations; 8,750+ registered users (2026-12)",
@@ -3205,8 +3093,7 @@
    "LEO"
   ],
   "domRaw": "Constellation design and control plane",
-  "dyn": "Demand-driven orbital synthesis with model-predictive orchestration",
-  "layers": "Network synthesizer plus orbital MPC orchestrator",
+  "tech": "Network synthesizer plus orbital MPC orchestrator. Orbital dynamics: demand-driven orbital synthesis with model-predictive orchestration.",
   "real": "no",
   "scale": "Mega-constellation design space (2-7.9x size reduction reported)",
   "inp": "Demand and scenario configs",
@@ -3232,8 +3119,7 @@
    "Optical"
   ],
   "domRaw": "Optical",
-  "dyn": "N/A (real links)",
-  "layers": "Optical channel; turbulence; adaptive optics",
+  "tech": "Optical channel; turbulence; adaptive optics. Links: real links.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "Single site (Delft)",
@@ -3261,8 +3147,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "DTN (LEO + interplanetary)",
-  "dyn": "External contacts via AAP/AAP2 (routing delegated to BDMs)",
-  "layers": "BPv6+v7; TCPCLv3/MTCP/SPP/BIBE CLAs; no built-in CGR (by design)",
+  "tech": "BPv6+v7; TCPCLv3/MTCP/SPP/BIBE CLAs; no built-in CGR (by design). Contacts: supplied externally via AAP/AAP2 (routing delegated to BDMs).",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Flown on ESA OPS-SAT",
@@ -3289,8 +3174,7 @@
    "Deep space / DTN"
   ],
   "domRaw": "Space DTN research",
-  "dyn": "ION-compatible contact plans",
-  "layers": "BPv7; own LTP (RFC 5326); TCPCLv3/UDP; Unibo-CGR plugs into ION/DTNME/Unibo-BP",
+  "tech": "BPv7; own LTP (RFC 5326); TCPCLv3/UDP; Unibo-CGR plugs into ION/DTNME/Unibo-BP. Contact plans: ION-compatible; a contact plan lists when nodes can communicate.",
   "real": "yes",
   "realRaw": "Yes",
   "scale": "Ground testbeds; GEO/deep-space emulation",
@@ -3324,8 +3208,7 @@
    "Ground segment",
    "Security"
   ],
-  "dyn": "TLE with SGP4 or two-body propagation; links follow line of sight",
-  "layers": "Link delay between nodes; routing (olsrd, babel); applications inside VMs and containers",
+  "tech": "Link delay between nodes; routing (olsrd, babel); applications inside VMs and containers. Orbital dynamics: TLE (two-line elements, a standard format for orbital data) with SGP4 (a standard, widely used method for propagating satellite positions) or two-body propagation; links follow line of sight.",
   "real": "yes",
   "inp": "TOML scenario configuration; TLE files",
   "out": "Cesium 3D visualization (CZML); REST API; MCP server",
@@ -3350,8 +3233,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband",
-  "dyn": "N/A",
-  "layers": "iperf/ping/traceroute + co-located weather stations",
+  "tech": "iperf/ping/traceroute + co-located weather stations.",
   "real": "na",
   "realRaw": "N/A",
   "scale": "2 sites (Enschede NL; Osnabrück DE); ~6 months",
@@ -3377,8 +3259,7 @@
    "LEO"
   ],
   "domRaw": "LEO broadband; v2.0 also supports MEO and GEO",
-  "dyn": "SGP4 propagation from TLEs; topology precomputed for each timestep",
-  "layers": "Dynamic ISL/GSL topology; routing; real TCP/QUIC end-to-end",
+  "tech": "Dynamic ISL/GSL topology; routing; real TCP/QUIC end-to-end. Orbital dynamics: SGP4 propagation (a standard, widely used method for propagating satellite positions) from TLEs (two-line elements, a standard format for orbital data); topology precomputed for each timestep.",
   "real": "yes",
   "realRaw": "Yes (Mininet process-level)",
   "scale": "~4096 node Mininet bound; real time (wall clock = simulation time)",
