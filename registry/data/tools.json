@@ -136,7 +136,7 @@
  },
  {
   "name": "CCC-LEO Dataset",
-  "cls": "Dataset / data",
+  "cls": "Dataset",
   "clsRaw": "Dataset",
   "sub": "Continuous latency + dish diagnostics",
   "dom": [
@@ -190,7 +190,7 @@
  },
  {
   "name": "CCSDS DTN Reference Scenarios",
-  "cls": "Dataset / data",
+  "cls": "Dataset",
   "sub": "Standardized DTN benchmark scenarios",
   "dom": [
    "Deep space / DTN"
@@ -212,7 +212,7 @@
   "src": "community",
   "added": "2026-07",
   "verified": "2026-12",
-  "clsRaw": "Dataset / data"
+  "clsRaw": "Dataset"
  },
  {
   "name": "Celestial",
@@ -244,7 +244,7 @@
  },
  {
   "name": "CelesTrak",
-  "cls": "Dataset / data",
+  "cls": "Dataset",
   "clsRaw": "Data service",
   "sub": "Orbital element distribution",
   "dom": [
@@ -326,7 +326,7 @@
  },
  {
   "name": "CosmicDance",
-  "cls": "Measurement",
+  "cls": "Measurement resource",
   "sub": "TLE-driven orbital decay and shift analysis",
   "dom": [
    "Orbits / astro",
@@ -349,7 +349,7 @@
   "src": "sweep",
   "added": "2026-07",
   "verified": "2026-12",
-  "clsRaw": "Measurement"
+  "clsRaw": "Measurement resource"
  },
  {
   "name": "cote",
@@ -461,7 +461,7 @@
  },
  {
   "name": "DIPT Network scenarios simulations",
-  "cls": "Dataset / data",
+  "cls": "Dataset",
   "clsRaw": "Dataset",
   "sub": "JSON deep-space scenario definitions",
   "dom": [
@@ -570,7 +570,7 @@
  },
  {
   "name": "DTN-COMET",
-  "cls": "Measurement",
+  "cls": "Measurement resource",
   "clsRaw": "Benchmark framework",
   "sub": "Automated benchmarking of DTN implementations",
   "dom": [
@@ -840,7 +840,7 @@
  },
  {
   "name": "From GEO to LEO in-flight dataset",
-  "cls": "Dataset / data",
+  "cls": "Dataset",
   "sub": "Starlink aviation connectivity measurements",
   "dom": [
    "LEO"
@@ -862,7 +862,7 @@
   "src": "sweep",
   "added": "2026-07",
   "verified": "2026-12",
-  "clsRaw": "Dataset / data"
+  "clsRaw": "Dataset"
  },
  {
   "name": "Hardy",
@@ -918,7 +918,7 @@
  },
  {
   "name": "Horizon",
-  "cls": "Dataset / data",
+  "cls": "Dataset",
   "sub": "Global Starlink performance analysis and prediction",
   "dom": [
    "LEO"
@@ -940,7 +940,7 @@
   "src": "sweep",
   "added": "2026-07",
   "verified": "2026-12",
-  "clsRaw": "Dataset / data"
+  "clsRaw": "Dataset"
  },
  {
   "name": "Hypatia",
@@ -1133,7 +1133,7 @@
  },
  {
   "name": "irregular-constellations",
-  "cls": "Measurement",
+  "cls": "Measurement resource",
   "sub": "Reconstruction of the Starlink shells and ISL topologies from public orbital data",
   "dom": [
    "LEO",
@@ -1155,7 +1155,7 @@
   "src": "sweep",
   "added": "2026-12",
   "verified": "2026-12",
-  "clsRaw": "Measurement",
+  "clsRaw": "Measurement resource",
   "domRaw": "LEO; Orbits / astro"
  },
  {
@@ -1216,7 +1216,7 @@
  },
  {
   "name": "LENS Dataset",
-  "cls": "Dataset / data",
+  "cls": "Dataset",
   "clsRaw": "Dataset",
   "sub": "Longitudinal latency/loss measurements",
   "dom": [
@@ -1243,7 +1243,7 @@
  },
  {
   "name": "LEO-HitchHiking",
-  "cls": "Measurement",
+  "cls": "Measurement resource",
   "clsRaw": "Measurement methodology",
   "sub": "Internet scanning via exposed services",
   "dom": [
@@ -1405,7 +1405,7 @@
  },
  {
   "name": "LEOScope gRPC data",
-  "cls": "Dataset / data",
+  "cls": "Dataset",
   "clsRaw": "Dataset",
   "sub": "Terminal telemetry + dashboard",
   "dom": [
@@ -1432,7 +1432,7 @@
  },
  {
   "name": "LEOViz",
-  "cls": "Measurement",
+  "cls": "Measurement resource",
   "clsRaw": "Measurement tool",
   "sub": "Serving-satellite identification + visualization",
   "dom": [
@@ -1539,7 +1539,7 @@
  },
  {
   "name": "NetMet",
-  "cls": "Measurement",
+  "cls": "Measurement resource",
   "clsRaw": "Measurement tool",
   "sub": "Browser plugin (per-network QoE)",
   "dom": [
@@ -1813,7 +1813,7 @@
  },
  {
   "name": "OpenSAND Measurement Testbed",
-  "cls": "Measurement",
+  "cls": "Measurement resource",
   "clsRaw": "Testbed",
   "sub": "Automated QUIC and TCP performance measurements over OpenSAND",
   "dom": [
@@ -2114,7 +2114,7 @@
  },
  {
   "name": "QUIC Interop Runner - Satellite Edition",
-  "cls": "Measurement",
+  "cls": "Measurement resource",
   "clsRaw": "Benchmark framework",
   "sub": "QUIC implementations over GEO profiles",
   "dom": [
@@ -2170,7 +2170,7 @@
  },
  {
   "name": "Roman-HitchHiking",
-  "cls": "Measurement",
+  "cls": "Measurement resource",
   "clsRaw": "Measurement methodology",
   "sub": "Internet scanning for LEO outage detection",
   "dom": [
@@ -2333,7 +2333,7 @@
  },
  {
   "name": "SatPerf",
-  "cls": "Measurement",
+  "cls": "Measurement resource",
   "clsRaw": "Measurement tool",
   "sub": "Browser plugin (crowdsourced)",
   "dom": [
@@ -2521,7 +2521,7 @@
  },
  {
   "name": "Space-Track.org",
-  "cls": "Dataset / data",
+  "cls": "Dataset",
   "clsRaw": "Data service",
   "sub": "Authoritative USSF satellite catalog + GP data",
   "dom": [
@@ -2682,7 +2682,7 @@
  },
  {
   "name": "Starlink CDN and DNS Performance Dataset",
-  "cls": "Dataset / data",
+  "cls": "Dataset",
   "clsRaw": "Dataset",
   "sub": "Global web-delivery performance over Starlink",
   "dom": [
@@ -2736,7 +2736,7 @@
  },
  {
   "name": "Starlink on the Autobahn",
-  "cls": "Dataset / data",
+  "cls": "Dataset",
   "clsRaw": "Dataset",
   "sub": "Mobile Starlink at highway speeds",
   "dom": [
@@ -2763,7 +2763,7 @@
  },
  {
   "name": "Starlink on the Road",
-  "cls": "Dataset / data",
+  "cls": "Dataset",
   "clsRaw": "Dataset",
   "sub": "First public in-motion Starlink dataset",
   "dom": [
@@ -2790,7 +2790,7 @@
  },
  {
   "name": "starlink-geoip-data",
-  "cls": "Dataset / data",
+  "cls": "Dataset",
   "clsRaw": "Measurement",
   "sub": "Starlink GeoIP dataset with GeoFeed and PoP assignment snapshots and DNS PTR records",
   "dom": [
@@ -2816,7 +2816,7 @@
  },
  {
   "name": "starlink-grpc-tools",
-  "cls": "Measurement",
+  "cls": "Measurement resource",
   "clsRaw": "Measurement tool",
   "sub": "Dish telemetry extraction toolkit",
   "dom": [
@@ -2843,7 +2843,7 @@
  },
  {
   "name": "starlinkstatus.space",
-  "cls": "Measurement",
+  "cls": "Measurement resource",
   "clsRaw": "Measurement platform",
   "sub": "Crowdsourced community Starlink monitoring",
   "dom": [
@@ -2978,7 +2978,7 @@
  },
  {
   "name": "The Starlink Robot",
-  "cls": "Dataset / data",
+  "cls": "Dataset",
   "clsRaw": "Dataset",
   "sub": "Mobile robotic platform + multimodal dataset",
   "dom": [
@@ -3226,7 +3226,7 @@
  },
  {
   "name": "WetLinks",
-  "cls": "Dataset / data",
+  "cls": "Dataset",
   "clsRaw": "Dataset",
   "sub": "Starlink + synchronized weather observations",
   "dom": [
