@@ -1183,7 +1183,7 @@ The registry is updated continuously, while the typology is meant to remain stab
                 <p id="section-toc.1-1.3.2.2.1"><a href="#section-3.2" class="auto internal xref">3.2</a>.  <a href="#name-methodology" class="internal xref">Methodology</a></p>
 </li>
               <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3.2.3">
-                <p id="section-toc.1-1.3.2.3.1"><a href="#section-3.3" class="auto internal xref">3.3</a>.  <a href="#name-limits-of-the-classificatio" class="internal xref">Limits of the classification</a></p>
+                <p id="section-toc.1-1.3.2.3.1"><a href="#section-3.3" class="auto internal xref">3.3</a>.  <a href="#name-development-of-the-classifi" class="internal xref">Development of the classification</a></p>
 </li>
             </ul>
 </li>
@@ -1371,7 +1371,7 @@ It follows two considerations:<a href="#section-3.1-4" class="pilcrow">¶</a></p
         </ul>
 <p id="section-3.1-6">The procedure is a recommendation and not a requirement, because several questions ask for the main use of a resource, and curators may reasonably differ on that.
 If the class is chosen in another way, the record <span class="bcp14">SHOULD</span> give the reason.<a href="#section-3.1-6" class="pilcrow">¶</a></p>
-<p id="section-3.1-7">A testbed and the datasets it produces are described by separate records, because they have different licenses, contacts and lifecycles.<a href="#section-3.1-7" class="pilcrow">¶</a></p>
+<p id="section-3.1-7">A testbed and the datasets it produces are described by separate records, because they may have different licenses, contacts and lifecycles.<a href="#section-3.1-7" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="methodology">
@@ -1382,38 +1382,48 @@ If the class is chosen in another way, the record <span class="bcp14">SHOULD</sp
 <p id="section-3.2-1">The typology was developed from the resources in the registry, which were collected in three ways.
 The participants of a Dagstuhl seminar assembled an initial collection in February 2026 <span>[<a href="#DAGSTUHL" class="cite xref">DAGSTUHL</a>]</span>.
 Systematic literature and web sweeps extended it in July and December 2026, and members of the community submitted further resources.<a href="#section-3.2-1" class="pilcrow">¶</a></p>
-<p id="section-3.2-2">The questions in <a href="#choosing-a-class" class="auto internal xref">Section 3.1</a> were written after reviewing the first eight resources submitted by the community.
-Four of the eight were recorded under a different class from the one submitted.
-The differences were between testbed and emulator, simulator and emulator, testbed and measurement, and dataset and measurement.<a href="#section-3.2-2" class="pilcrow">¶</a></p>
 </section>
 </div>
-<div id="limits-of-the-classification">
+<div id="development-of-the-classification">
 <section id="section-3.3">
-        <h3 id="name-limits-of-the-classificatio">
-<a href="#section-3.3" class="section-number selfRef">3.3. </a><a href="#name-limits-of-the-classificatio" class="section-name selfRef">Limits of the classification</a>
+        <h3 id="name-development-of-the-classifi">
+<a href="#section-3.3" class="section-number selfRef">3.3. </a><a href="#name-development-of-the-classifi" class="section-name selfRef">Development of the classification</a>
         </h3>
 <p id="section-3.3-1">RFC Editor: please remove this section before publication.<a href="#section-3.3-1" class="pilcrow">¶</a></p>
-<p id="section-3.3-2">Some resources were difficult to describe with a single class.
-This section records four such cases, and one gap that led to a new class.
-They affected the design of the registry, and curators may still disagree about them.<a href="#section-3.3-2" class="pilcrow">¶</a></p>
-<p id="section-3.3-3">The first is the boundary between simulation and emulation.
-Researchers often want to know whether a resource runs real protocol stacks, but the class does not always show this.
-Some emulators run unmodified containers over shaped links, some simulators embed a real transport implementation, and some resources do either depending on how they are configured.
-For this reason, the registry records execution fidelity separately from the class.<a href="#section-3.3-3" class="pilcrow">¶</a></p>
-<p id="section-3.3-4">The second is the difference between a project and a resource.
-A testbed and the measurement traces it publishes have different licenses, contacts and lifecycles, so they are described by separate records under different classes even when one produces the other.
-Several projects in the registry have records under three or four classes.<a href="#section-3.3-4" class="pilcrow">¶</a></p>
-<p id="section-3.3-5">The third is that the distinction between a library and an implementation depends on how a resource is used.
-The same code can run as a standalone protocol stack or be embedded in other software, and the class records the more common use.<a href="#section-3.3-5" class="pilcrow">¶</a></p>
-<p id="section-3.3-6">The fourth is that in-orbit platforms and testbeds are accessed in similar ways, usually by joining an experimenter program.
-The class records where the asset is, and the access conditions are described separately.<a href="#section-3.3-6" class="pilcrow">¶</a></p>
-<p id="section-3.3-7">The gap was the lack of a class for design and analysis tools.
+<p id="section-3.3-2">This section records how the classes and the properties of a record changed as the typology was applied to the collected resources, and which cases remain difficult.<a href="#section-3.3-2" class="pilcrow">¶</a></p>
+<p id="section-3.3-3">The questions in <a href="#choosing-a-class" class="auto internal xref">Section 3.1</a> were written after reviewing the first eight resources submitted by the community.
+Four of the eight were recorded under a different class from the one submitted.
+The differences were between testbed and emulator, simulator and emulator, testbed and measurement, and dataset and measurement.<a href="#section-3.3-3" class="pilcrow">¶</a></p>
+<p id="section-3.3-4">The classes changed in two ways.
+The first was the addition of a class for design and analysis tools.
 A few resources design contact plans or constellations, generate synthetic traffic, or study attacks on links, without reproducing a network or running a protocol stack.
 They were first recorded as implementations, but they do not match that definition, so the Design tool class was added.
-It is broader than the other classes, and comments from the research group on its name and scope are welcome.<a href="#section-3.3-7" class="pilcrow">¶</a></p>
-<p id="section-3.3-8">None of the collected resources have so far required the Unresolved or Other labels.
+It is broader than the other classes, and comments from the research group on its name and scope are welcome.
+The second was the renaming of two classes.
+"Dataset / data" became "Dataset", because the two words overlap, and "Measurement" became "Measurement resource", because the class covers both tools and methods.<a href="#section-3.3-4" class="pilcrow">¶</a></p>
+<p id="section-3.3-5">Two properties of a record were also revised.
+The registry first had separate fields for dynamics and protocol layers.
+These suited simulators and emulators, but their meaning varied across the other classes: dynamics could refer to orbital dynamics, contact plans or link conditions, and seldom applied to datasets.
+Both are now part of the technical description defined in <a href="#technical-description" class="auto internal xref">Section 4.4</a>.
+The registry also gave each resource a maintenance state, which was a judgment based mostly on recent updates.
+A comment from the community noted that stable software may see no updates for years and still be useful.
+The state was therefore replaced by the two dates defined in <a href="#provenance-and-dates" class="auto internal xref">Section 4.6</a>, which readers can check for themselves.<a href="#section-3.3-5" class="pilcrow">¶</a></p>
+<p id="section-3.3-6">Some resources remain difficult to describe with a single class.
+The following four cases affected the design of the registry, and curators may still disagree about them.<a href="#section-3.3-6" class="pilcrow">¶</a></p>
+<p id="section-3.3-7">The first is the boundary between simulation and emulation.
+Researchers often want to know whether a resource runs real protocol stacks, but the class does not always show this.
+Some emulators run unmodified containers over shaped links, some simulators embed a real transport implementation, and some resources do either depending on how they are configured.
+For this reason, the registry records execution fidelity separately from the class.<a href="#section-3.3-7" class="pilcrow">¶</a></p>
+<p id="section-3.3-8">The second is the difference between a project and a resource.
+For instance, a testbed and the measurement traces it publishes may have different licenses, contacts and lifecycles, so they are described by separate records under different classes even when one produces the other.
+Several projects have records in the registry under multiple classes.<a href="#section-3.3-8" class="pilcrow">¶</a></p>
+<p id="section-3.3-9">The third is that the distinction between a library and an implementation depends on how a resource is used.
+The same code can run as a standalone protocol stack or be embedded in other software, and the class records the more common use.<a href="#section-3.3-9" class="pilcrow">¶</a></p>
+<p id="section-3.3-10">The fourth is that in-orbit platforms and testbeds are accessed in similar ways, usually by joining an experimenter program.
+The class records where the asset is, and the access conditions are described separately.<a href="#section-3.3-10" class="pilcrow">¶</a></p>
+<p id="section-3.3-11">None of the collected resources have so far required the Unresolved or Other labels.
 This does not show that the classes are complete, because the collection comes from a community with similar views of what counts as a research resource.
-A search in adjacent fields would probably find resources that do not fit.<a href="#section-3.3-8" class="pilcrow">¶</a></p>
+A search in adjacent fields would probably find resources that do not fit.<a href="#section-3.3-11" class="pilcrow">¶</a></p>
 </section>
 </div>
 </section>
