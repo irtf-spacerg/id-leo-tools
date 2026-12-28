@@ -5,8 +5,8 @@
 Systems and Protocol Aspects for Circumstellar Environments    N. Sastry
 Internet-Draft                                      University of Surrey
 Intended status: Informational                              J. A. Fraire
-Expires: 29 June 2027                                              Inria
-                                                        26 December 2026
+Expires: 1 July 2027                                               Inria
+                                                        28 December 2026
 
 
               A typology of Space Research Infrastructures
@@ -69,7 +69,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 29 June 2027.
+   This Internet-Draft will expire on 1 July 2027.
 
 Copyright Notice
 
@@ -289,7 +289,7 @@ Table of Contents
    The typology was developed from the resources in the registry, which
    were collected in three ways.  The participants of a Dagstuhl seminar
    assembled an initial collection in February 2026 [DAGSTUHL].
-   Automated literature and web sweeps extended it in July and December
+   Systematic literature and web sweeps extended it in July and December
    2026, and members of the community submitted further resources.
 
    The questions in Section 3.1 were written after reviewing the first
