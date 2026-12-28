@@ -149,7 +149,7 @@ It follows two considerations:
 The procedure is a recommendation and not a requirement, because several questions ask for the main use of a resource, and curators may reasonably differ on that.
 If the class is chosen in another way, the record SHOULD give the reason.
 
-A testbed and the datasets it produces are described by separate records, because they have different licenses, contacts and lifecycles.
+A testbed and the datasets it produces are described by separate records, because they may have different licenses, contacts and lifecycles.
 
 ## Methodology
 
@@ -157,17 +157,34 @@ The typology was developed from the resources in the registry, which were collec
 The participants of a Dagstuhl seminar assembled an initial collection in February 2026 {{DAGSTUHL}}.
 Systematic literature and web sweeps extended it in July and December 2026, and members of the community submitted further resources.
 
+## Development of the classification
+
+RFC Editor: please remove this section before publication.
+
+This section records how the classes and the properties of a record changed as the typology was applied to the collected resources, and which cases remain difficult.
+
 The questions in {{choosing-a-class}} were written after reviewing the first eight resources submitted by the community.
 Four of the eight were recorded under a different class from the one submitted.
 The differences were between testbed and emulator, simulator and emulator, testbed and measurement, and dataset and measurement.
 
-## Limits of the classification
+The classes changed in two ways.
+The first was the addition of a class for design and analysis tools.
+A few resources design contact plans or constellations, generate synthetic traffic, or study attacks on links, without reproducing a network or running a protocol stack.
+They were first recorded as implementations, but they do not match that definition, so the Design tool class was added.
+It is broader than the other classes, and comments from the research group on its name and scope are welcome.
+The second was the renaming of two classes.
+"Dataset / data" became "Dataset", because the two words overlap, and "Measurement" became "Measurement resource", because the class covers both tools and methods.
 
-RFC Editor: please remove this section before publication.
+Two properties of a record were also revised.
+The registry first had separate fields for dynamics and protocol layers.
+These suited simulators and emulators, but their meaning varied across the other classes: dynamics could refer to orbital dynamics, contact plans or link conditions, and seldom applied to datasets.
+Both are now part of the technical description defined in {{technical-description}}.
+The registry also gave each resource a maintenance state, which was a judgment based mostly on recent updates.
+A comment from the community noted that stable software may see no updates for years and still be useful.
+The state was therefore replaced by the two dates defined in {{provenance-and-dates}}, which readers can check for themselves.
 
-Some resources were difficult to describe with a single class.
-This section records four such cases, and one gap that led to a new class.
-They affected the design of the registry, and curators may still disagree about them.
+Some resources remain difficult to describe with a single class.
+The following four cases affected the design of the registry, and curators may still disagree about them.
 
 The first is the boundary between simulation and emulation.
 Researchers often want to know whether a resource runs real protocol stacks, but the class does not always show this.
@@ -175,19 +192,14 @@ Some emulators run unmodified containers over shaped links, some simulators embe
 For this reason, the registry records execution fidelity separately from the class.
 
 The second is the difference between a project and a resource.
-A testbed and the measurement traces it publishes have different licenses, contacts and lifecycles, so they are described by separate records under different classes even when one produces the other.
-Several projects in the registry have records under three or four classes.
+For instance, a testbed and the measurement traces it publishes may have different licenses, contacts and lifecycles, so they are described by separate records under different classes even when one produces the other.
+Several projects have records in the registry under multiple classes.
 
 The third is that the distinction between a library and an implementation depends on how a resource is used.
 The same code can run as a standalone protocol stack or be embedded in other software, and the class records the more common use.
 
 The fourth is that in-orbit platforms and testbeds are accessed in similar ways, usually by joining an experimenter program.
 The class records where the asset is, and the access conditions are described separately.
-
-The gap was the lack of a class for design and analysis tools.
-A few resources design contact plans or constellations, generate synthetic traffic, or study attacks on links, without reproducing a network or running a protocol stack.
-They were first recorded as implementations, but they do not match that definition, so the Design tool class was added.
-It is broader than the other classes, and comments from the research group on its name and scope are welcome.
 
 None of the collected resources have so far required the Unresolved or Other labels.
 This does not show that the classes are complete, because the collection comes from a community with similar views of what counts as a research resource.
