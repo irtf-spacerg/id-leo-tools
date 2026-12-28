@@ -1,0 +1,1744 @@
+<!DOCTYPE html>
+<html lang="en" class="Internet-Draft">
+<head>
+<meta charset="utf-8">
+<meta content="Common,Latin" name="scripts">
+<meta content="initial-scale=1.0" name="viewport">
+<title>A typology of Space Research Infrastructures</title>
+<meta content="Nishanth Sastry" name="author">
+<meta content="Juan A. Fraire" name="author">
+<meta content="
+       Space networking research increasingly relies on a heterogeneous ecosystem of software, datasets, experimental platforms, reference implementations, and operational research assets.
+These resources have historically been developed independently by different research groups, agencies, and projects, making discovery, comparison, interoperability, and reuse difficult.
+Existing registries typically catalog tools individually but provide limited guidance on their functional role within the research lifecycle. 
+       This document proposes a typology for research infrastructures relevant to the Space Research Group (SPACERG).
+The typology groups resources by the research function they serve, independently of their implementation technology or project origin.
+The typology provides a common vocabulary for describing software and non-software research assets, supports the organization of community registries, and facilitates interoperability, reproducibility, and long-term maintenance of research infrastructures.
+The typology is implemented by a machine-readable registry of research resources maintained by the research group.
+The registry is updated continuously, while the typology is meant to remain stable. 
+    " name="description">
+<meta content="xml2rfc 3.35.0" name="generator">
+<meta content="simulators" name="keyword">
+<meta content="emulators" name="keyword">
+<meta content="testbeds" name="keyword">
+<meta content="in-orbit platforms" name="keyword">
+<meta content="datasets" name="keyword">
+<meta content="measurement tools" name="keyword">
+<meta content="implementations" name="keyword">
+<meta content="libraries" name="keyword">
+<meta content="visualizers" name="keyword">
+<meta content="research platforms" name="keyword">
+<meta content="draft-sastry-spacerg-space-research-infra-typology-latest" name="ietf.draft">
+<!-- Generator version information:
+  xml2rfc 3.35.0
+    Python 3.14.10
+    ConfigArgParse 1.10.2
+    google-i18n-address 3.1.1
+    intervaltree 3.2.1
+    Jinja2 3.1.6
+    lxml 6.2.1
+    natsort 8.4.0
+    platformdirs 4.14.9
+    pycountry 24.6.1
+    PyYAML 6.0.4
+    requests 2.34.2
+    wcwidth 0.9.6
+-->
+<link href="draft-sastry-spacerg-space-research-infra-typology.xml" rel="alternate" type="application/rfc+xml">
+<link href="#copyright" rel="license">
+<style type="text/css">@font-face {
+  font-family: 'Lora';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Lora Italic'), local('Lora-Italic'), url('https://martinthomson.github.io/rfc-css/fonts/lora-italic-cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Lora Italic'), local('Lora-Italic'), url('https://martinthomson.github.io/rfc-css/fonts/lora-italic-cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Lora Italic'), local('Lora-Italic'), url('https://martinthomson.github.io/rfc-css/fonts/lora-italic-vietnamese.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Lora Italic'), local('Lora-Italic'), url('https://martinthomson.github.io/rfc-css/fonts/lora-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Lora Italic'), local('Lora-Italic'), url('https://martinthomson.github.io/rfc-css/fonts/lora-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Lora Regular'), local('Lora-Regular'), url('https://martinthomson.github.io/rfc-css/fonts/lora-regular-cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Lora Regular'), local('Lora-Regular'), url('https://martinthomson.github.io/rfc-css/fonts/lora-regular-cyrillic.woff2') format('woff2');
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Lora Regular'), local('Lora-Regular'), url('https://martinthomson.github.io/rfc-css/fonts/lora-regular-vietnamese.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Lora Regular'), local('Lora-Regular'), url('https://martinthomson.github.io/rfc-css/fonts/lora-regular-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Lora Regular'), local('Lora-Regular'), url('https://martinthomson.github.io/rfc-css/fonts/lora-regular-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local('Lora Bold'), local('Lora-Bold'), url('https://martinthomson.github.io/rfc-css/fonts/lora-bold-cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local('Lora Bold'), local('Lora-Bold'), url('https://martinthomson.github.io/rfc-css/fonts/lora-bold-cyrillic.woff2') format('woff2');
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local('Lora Bold'), local('Lora-Bold'), url('https://martinthomson.github.io/rfc-css/fonts/lora-bold-vietnamese.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local('Lora Bold'), local('Lora-Bold'), url('https://martinthomson.github.io/rfc-css/fonts/lora-bold-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local('Lora Bold'), local('Lora-Bold'), url('https://martinthomson.github.io/rfc-css/fonts/lora-bold-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: local('Lora SemiBold'), local('Lora-SemiBold'), url('https://martinthomson.github.io/rfc-css/fonts/lora-semibold-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Oxygen Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Oxygen Mono'), local('OxygenMono-Regular'), url('https://martinthomson.github.io/rfc-css/fonts/oxygenmono-regular-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Oxygen Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Oxygen Mono'), local('OxygenMono-Regular'), url('https://martinthomson.github.io/rfc-css/fonts/oxygenmono-regular-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: italic;
+  font-weight: 1 1000;
+  src: url('https://martinthomson.github.io/rfc-css/fonts/sofiasanssemicondensed-italic-cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: italic;
+  font-weight: 1 1000;
+  src: url('https://martinthomson.github.io/rfc-css/fonts/sofiasanssemicondensed-italic-cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: italic;
+  font-weight: 1 1000;
+  src: url('https://martinthomson.github.io/rfc-css/fonts/sofiasanssemicondensed-italic-greek.woff2') format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: italic;
+  font-weight: 1 1000;
+  src: url('https://martinthomson.github.io/rfc-css/fonts/sofiasanssemicondensed-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: italic;
+  font-weight: 1 1000;
+  src: url('https://martinthomson.github.io/rfc-css/fonts/sofiasanssemicondensed-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 1 1000;
+  src: url('https://martinthomson.github.io/rfc-css/fonts/sofiasanssemicondensed-regular-cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 1 1000;
+  src: url('https://martinthomson.github.io/rfc-css/fonts/sofiasanssemicondensed-regular-cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 1 1000;
+  src: url('https://martinthomson.github.io/rfc-css/fonts/sofiasanssemicondensed-regular-greek.woff2') format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 1 1000;
+  src: url('https://martinthomson.github.io/rfc-css/fonts/sofiasanssemicondensed-regular-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 1 1000;
+  src: url('https://martinthomson.github.io/rfc-css/fonts/sofiasanssemicondensed-regular-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  color-scheme: light dark;
+  --background-color: #fff;
+  --text-color: #222;
+  --title-color: #191919;
+  --link-color: #2a6496;
+  --highlight-color: #f9f9f9;
+  --line-color: #eee;
+  --pilcrow-weak: #ddd;
+  --pilcrow-strong: #bbb;
+  --small-font-size: 14.5px;
+  --font-mono: 'Oxygen Mono', monospace;
+  --font-title: "Sofia Sans Semi Condensed", sans-serif;
+  scrollbar-color: #bbb #eee;
+}
+body {
+  max-width: 600px;
+  margin: 75px auto;
+  padding: 0 5px;
+  color: var(--text-color);
+  background-color: var(--background-color);
+  font: 16px/22px "Lora", serif;
+  scroll-behavior: smooth;
+}
+
+.ears {
+  display: none;
+}
+
+/* headings */
+section {
+  clear: both;
+}
+.section-number {
+  padding-right: 0.5em;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-title);
+  font-weight: 680;
+  margin: 0.8em 0 0.3em;
+  font-size-adjust: 0.5;
+  color: var(--title-color);
+}
+h1 {
+  &#title {
+    font-size: 32px;
+    line-height: 40px;
+    clear: both;
+    margin: 1.5em 0 0.2em;
+  }
+  &#rfcnum {
+    margin: 1.5em 0 0.2em;
+    & + h1#title {
+      margin: 0.2em 0;
+    }
+  }
+}
+
+h1, h2, h3 {
+  font-size: 22px;
+  line-height: 27px;
+}
+h4, h5, h6 {
+  font-size: 20px;
+  line-height: 24px;
+}
+
+/* general structure */
+.author {
+  padding-bottom: 0.3em;
+  vertical-align: top;
+}
+#abstract+p {
+  font-size: 18px;
+  line-height: 24px;
+  & code, & samp, & tt {
+    font-size: 16px;
+    line-height: 0;
+  }
+}
+
+p {
+  padding: 0;
+  margin: 0.5em 0;
+  text-align: left;
+}
+div {
+  margin: 0;
+}
+.alignRight {
+  margin: 1em 0;
+  &.art-text {
+    background-color: var(--highlight-color);
+    border: 1px solid var(--line-color);
+    border-radius: 3px;
+    padding: 0.5em 1em 0;
+    margin-bottom: 0.5em;
+    & pre {
+      padding: 0;
+      width: auto;
+    }
+  }
+  & > *:first-child {
+    border: none;
+    margin: 0;
+    float: right;
+    clear: both;
+  }
+  & > *:nth-child(2) {
+    clear: both;
+    display: block;
+    border: none;
+  }
+}
+svg {
+  display: block;
+  /* font-family isn't space-separated, but =~ will have to do */
+  &[font-family~="monospace" i], & [font-family~="monospace" i] {
+    font-family: var(--font-mono);
+  }
+}
+.alignCenter {
+  margin: 1em 0;
+  &.art-text {
+    background-color: var(--highlight-color);
+    border: 1px solid var(--line-color);
+    border-radius: 3px;
+    padding: 0.5em 1em 0;
+    margin-bottom: 0.5em;
+    & pre {
+      padding: 0;
+      width: auto;
+    }
+  }
+  & > *:first-child {
+    border: none;
+    /* this isn't optimal, but it's an existence proof.  PrinceXML doesn't
+       support flexbox yet.
+    */
+    display: table;
+    margin: 0 auto;
+  }
+}
+
+/* lists */
+ol, ul {
+  padding: 0;
+  margin: 0 0 0.5em 2em;
+  & :is(ol, ul) {
+    margin-left: 1em;
+  }
+}
+li {
+  margin: 0 0 0.25em 0;
+}
+ul.empty, .ulEmpty {
+  list-style-type: none;
+  & li {
+    margin-top: 0.5em;
+  }
+}
+:is(ul, ol).compact, .ulCompact, .olCompact {
+  margin: 0 0 0 2em;
+  & li {
+    margin: 0;
+    & :first-child { margin-top: 0; }
+    & :last-child { margin-bottom: 0; }
+  }
+}
+
+/* definition lists */
+dl {
+  clear: left;
+  --indent: 3ch;
+  /* --indent: attr(indent ch); not supported in any browser, but we can dream */
+  &.olPercent {
+    --indent: 5ch;
+    & > dt {
+      min-width: calc(var(--indent) - 2ch);
+      float: none;
+    }
+  }
+
+  dl > dd > & {
+    margin-top: 0.5em;
+    margin-bottom: 0;
+  }
+
+  &:not(.dlNewline) > dt {
+    float: left;
+    margin-right: 2ch;
+    min-width: 8ch;
+  }
+  & > dd {
+    margin-bottom: .8em;
+    margin-left: var(--indent) !important; /* stupid element overrides */
+    min-height: 2ex;
+  }
+}
+:is(dl.compact, .dlCompact) > dd {
+  margin-bottom: 0;
+  & > :is(:first-child, .break:first-child + *) {
+    margin-top: 0;
+  }
+  & > :is(:last-child) {
+    margin-bottom: 0;
+  }
+}
+:is(dd, span).break {
+  display: none;
+}
+
+/* links */
+a {
+  text-decoration: none;
+  &[href] {
+    color: var(--link-color);
+    &:hover { text-decoration: underline; }
+    &.selfRef {
+      color: var(--text-color);
+      &:hover {
+        text-decoration: none;
+        background-color: var(--highlight-color);
+      }
+    }
+  }
+}
+.iref + a[href].internal {
+  color: var(--text-color);
+}
+a.xref:is(.cite, .auto), :is(#status-of-memo, #copyright) a {
+  white-space: nowrap;
+}
+
+/* Figures */
+tt, code, pre {
+  background-color: var(--highlight-color);
+  font: 14px/22px var(--font-mono);
+}
+tt, code {
+  /* changing the font for inline elements leads to different ascender
+     and descender heights; as we want to retain baseline alignment,
+     remove leading to avoid altering the final height of lines
+     note: this fails if these blocks take an entire line,
+     a different solution would be great */
+  line-height: 0;
+}
+:is(h1, h2, h3, h4, h5, h6) :is(tt, code) {
+  font-size: 84%;
+}
+pre {
+  border: 1px solid var(--line-color);
+  font-size: 13.5px;
+  line-height: 16px;
+  letter-spacing: -0.2px;
+  margin: 5px;
+  padding: 5px;
+}
+img {
+  max-width: 100%;
+}
+figure {
+  margin: 0.5em 0;
+  padding: 0;
+  & blockquote {
+    margin: 0.8em 0.4em 0.4em;
+  }
+}
+figcaption, caption {
+  font-style: italic;
+  margin: 0.5em 1.5em;
+  text-align: left;
+  caption-side: bottom;
+}
+@media screen {
+  /* Auto-collapse boilerplate. */
+  :is(#status-of-memo, #copyright) {
+    & p {
+      margin: -2px 0;
+      max-height: 0;
+      transition: max-height 2s ease, margin 0.5s ease 0.5s;
+      overflow: hidden;
+    }
+    &:hover p,
+    & h2:target ~ p {
+      margin: 0.5em 0;
+      max-height: 500px;
+      overflow: auto;
+    }
+  }
+  pre, svg {
+    display: inline-block;
+    /* In the horizontal direction, sometimes people make over-sized figures.
+       Scrollbars for those is therefore necessary: auto adds them as necessary..
+       In the vertical direction, the line-height can combine with the font
+       asender/descender height to produce scrollbars: hidden avoids that. */
+    overflow: auto hidden;
+  }
+  pre {
+    max-width: 100%;
+    width: calc(100% - 22px - 1em);
+  }
+  svg {
+    max-width: calc(100% - 22px - 1em);
+  }
+  figure pre {
+    display: block;
+    width: calc(100% - 25px);
+  }
+  :is(pre, svg) + .pilcrow {
+    display: inline-block;
+    vertical-align: text-bottom;
+    padding-bottom: 8px;
+  }
+}
+
+/* aside, blockquote */
+aside, blockquote {
+  margin-left: 0;
+  padding: 0 2em;
+  font-style: italic;
+}
+blockquote {
+  margin: 1em 0;
+  border-left: 2px var(--pilcrow-strong) solid;
+}
+cite {
+  display: block;
+  text-align: right;
+  font-style: italic;
+}
+
+/* tables */
+table {
+  width: auto;
+  max-width: 100%;
+  margin: 0 0 1em;
+  border-collapse: collapse;
+  &.right { margin-left: auto; }
+  &.center { margin-left: auto; margin-right: auto; }
+  &.left { margin-right: auto; }
+  & .text-left { text-align: left; }
+  & .text-center { text-align: center; }
+  & .text-right { text-align: right; }
+  & caption {
+    margin: 0;
+    padding: 3px 0 3px 1em;
+  }
+  & p { margin: 0; }
+}
+
+thead, tbody {
+  border: 1px solid var(--line-color);
+}
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 5px 10px;
+}
+th {
+  background-color: var(--line-color);
+}
+:is(tr:nth-child(2n), thead+tbody > tr:nth-child(2n+1)) > td {
+  background-color: var(--background-color);
+}
+:is(tr:nth-child(2n+1), thead+tbody > tr:nth-child(2n)) > td {
+  background-color: var(--highlight-color);
+}
+
+/* pilcrow */
+a.pilcrow {
+  margin-left: 3px;
+  opacity: 0.2;
+  user-select: none;
+  &[href] {
+    color: var(--pilcrow-weak);
+    &:hover { text-decoration: none; }
+  }
+  @media not print {
+    :hover > &, &:focus {
+      opacity: 1;
+    }
+    &[href]:hover {
+      color: var(--pilcrow-strong);
+      background-color: transparent;
+    }
+  }
+  @media print {
+    display: none;
+  }
+}
+
+/* misc */
+hr {
+  border: 0;
+  border-top: 1px solid var(--line-color);
+}
+.bcp14 {
+  font-variant: small-caps;
+  font-weight: 600;
+  font-size: var(--small-font-size);
+}
+.role {
+  font-variant: all-small-caps;
+}
+sub, sup {
+  line-height: 1;
+  font-size: 80%;
+}
+
+/* info block */
+#identifiers {
+  margin: 0;
+  font-size: var(--small-font-size);
+  line-height: 18px;
+  --identifier-width: 15ch;
+  & dt {
+    width: var(--identifier-width);
+    min-width: var(--identifier-width);
+    clear: left;
+    float: left;
+    text-align: right;
+    margin-right: 1ch;
+  }
+  & dd {
+    margin: 0;
+    margin-left: calc(1em + var(--identifier-width)) !important;
+    min-width: 5em;
+  }
+  & .authors {
+    & .author {
+      display: inline-block;
+      margin-right: 1.5em;
+    }
+    & .org {
+      font-style: italic;
+    }
+  }
+}
+
+/* The prepared/rendered info at the very bottom of the page */
+.docInfo {
+  color: #999;
+  font-size: 0.9em;
+  font-style: italic;
+  margin-top: 2em;
+  & .prepared {
+    float: right;
+  }
+}
+
+/* table of contents */
+#toc {
+  padding: 0.75em 0 2em 0;
+  margin-bottom: 1em;
+
+  & nav {
+    & ul {
+      margin: 0 0.5em 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    & li {
+      line-height: 1.3em;
+      margin: 2px 0;
+      padding-left: 1.2em;
+      text-indent: -1.2em;
+    }
+  }
+  & a.xref {
+    white-space: normal;
+  }
+}
+
+.references {
+  & > dt {
+    text-align: right;
+    font-weight: bold;
+    min-width: 10ch;
+    margin-right: 1.5ch;
+    &:target::before {
+      content: "⇒";
+      margin: 0 10px 0 -25px;
+    }
+  }
+  & > dd {
+    margin-left: 12ch !important;
+    overflow: visible;
+    & .refInstance {
+      margin-bottom: 0.8em;
+    }
+    & .ascii {
+      margin-bottom: 0.25em;
+    }
+  }
+}
+
+#rfc\.index\.index + ul {
+  margin-left: 0;
+}
+
+/* authors */
+address.vcard {
+  font-style: normal;
+  max-width: 20em;
+  margin: 1em auto 1em 0;
+
+  & .nameRole {
+    font-weight: 700;
+    margin-left: 0;
+  }
+  & .label {
+    margin: 0.5em 0;
+  }
+  & .type {
+    display: none;
+  }
+  & .alternative-contact {
+    margin: 0.5em 0 0.25em 0;
+  }
+  & .non-ascii {
+    margin: 0 0 0 2em;
+  }
+  & div.left {
+    text-align: left;
+  }
+  & div.right {
+    text-align: right;
+  }
+}
+
+hr.addr {
+  border-top: 1px dashed;
+  margin: 0;
+  color: #ddd;
+  max-width: calc(100% - 16px);
+}
+@media (min-width: 500px) {
+  #authors-addresses {
+    & > section {
+      column-count: 2;
+      column-gap: 20px;
+    }
+    & > section > h2 {
+      column-span: all;
+    }
+    /* hack for break-inside: avoid-column */
+    & address {
+      display: inline-block;
+      break-inside: avoid-column;
+    }
+  }
+}
+
+/* Comments */
+.rfcEditorRemove {
+  & p:first-of-type {
+    font-style: italic;
+  }
+}
+.cref {
+  background-color: rgba(249, 232, 105, 0.3);
+  padding: 2px 4px;
+}
+.crefSource {
+  font-style: italic;
+}
+
+@media screen {
+  #toc {
+    & nav {
+      font-family: var(--font-title);
+      font-weight: 360;
+      & > ul { margin-bottom: 2em; }
+      & ul {
+        margin: 0 0 0 4px;
+        & :is(p, li) {
+          margin: 2px 0;
+        }
+      }
+    }
+    & a.toplink {
+      float: right;
+    }
+  }
+}
+@media not screen {
+  #toc a.toplink {
+    display: none;
+  }
+}
+
+
+/* TOC layout for smaller screens */
+@media screen and (max-width: 929px) {
+  #toc {
+    position: fixed;
+    z-index: 2;
+    top: 0;
+    right: 0;
+    padding: 1px 0 0 0;
+    margin: 0;
+    border-bottom: 1px solid #ccc;
+    opacity: 0.6;
+    & h2 {
+      margin: 0;
+      padding: 2px 0 2px 6px;
+      padding-right: 1em;
+      font-size: 18px;
+      line-height: 24px;
+      min-width: 190px;
+      text-align: right;
+      background-color: #444;
+      color: white;
+      cursor: pointer;
+      &::before { /* css hamburger */
+        float: right;
+        position: relative;
+        width: 1em;
+        height: 1px;
+        left: -164px;
+        margin: 8px 0 0 0;
+        background: white none repeat scroll 0 0;
+        box-shadow: 0 4px 0 0 white, 0 8px 0 0 white;
+        content: "";
+      }
+    }
+    & nav {
+      display: none;
+      background-color: var(--background-color);
+      padding: 0.5em 1em 1em;
+      overflow: auto;
+      overscroll-behavior: contain;
+      height: calc(100vh - 48px);
+      border-left: 1px solid #ddd;
+    }
+    &.active {
+      opacity: 1;
+      & nav { display: block; }
+    }
+    /* Make the collapsed ToC header render white on gray also when it's a link */
+    & h2 a,
+    & h2 a:is(:link, :focus, :hover),
+    & a.toplink,
+    & a.toplink:hover {
+      color: white;
+      background-color: #444;
+      text-decoration: none;
+    }
+    & a.toplink {
+      margin: 2px 0.5em 0;
+    }
+  }
+}
+
+/* TOC layout for wide screens */
+@media screen and (min-width: 930px) {
+  body {
+    padding-right: 360px;
+    padding-right: calc(min(180px + 20%, 500px));
+  }
+  #toc {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    right: calc(50vw - 480px);
+    width: 312px;
+    margin: 0;
+    padding: 0;
+    z-index: 1;
+    & h2 {
+      margin: 0;
+      padding: 0.25em 1em 1em 0;
+    }
+    & nav {
+      display: block;
+      height: calc(90vh - 84px);
+      bottom: 0;
+      padding: 0.5em 0 2em;
+      overflow: auto;
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
+    }
+    & a.toplink {
+      margin: 8px 0.5em 0;
+    }
+  }
+  img { /* future proofing */
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* pagination */
+@media print {
+  body {
+    width: 100%;
+  }
+  p {
+    orphans: 3;
+    widows: 3;
+  }
+  #n-copyright-notice {
+    border-bottom: none;
+  }
+  #toc {
+    page-break-before: always;
+    border-top: none;
+    padding-top: 0;
+  }
+  #n-introduction {
+    page-break-before: always;
+  }
+  figure, pre, .vcard {
+    page-break-inside: avoid;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    page-break-after: avoid;
+  }
+  :is(h2, h3, h4, h5, h6)+*, dd {
+    page-break-before: avoid;
+  }
+  pre {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    font-size: 10pt;
+  }
+  table {
+    border: 1px solid #ddd;
+  }
+  td {
+    border-top: 1px solid #ddd;
+  }
+}
+
+@page :first {
+  padding-top: 0;
+  @top-left {
+    content: normal;
+    border: none;
+  }
+  @top-center {
+    content: normal;
+    border: none;
+  }
+  @top-right {
+    content: normal;
+    border: none;
+  }
+}
+
+@page {
+  size: A4;
+  margin-bottom: 45mm;
+  padding-top: 20px;
+}
+
+/* Dark mode. */
+@media (prefers-color-scheme: dark) {
+:root {
+  --background-color: #121212;
+  --text-color: #f0f0f0;
+  --title-color: #fff;
+  --link-color: #4da4f0;
+  --highlight-color: #282828;
+  --line-color: #444;
+  --pilcrow-weak: #444;
+  --pilcrow-strong: #666;
+  scrollbar-color: #777 #333;
+}
+}
+
+/* SVG Trick: a prefix match works because only black and white are allowed */
+svg {
+  & :is([stroke="black"], [stroke^="#000"]) {
+    stroke: var(--text-color);
+  }
+  & :is([stroke="white"], [stroke^="#fff"]) {
+    stroke: var(--background-color);
+  }
+  & :is([fill="black"], [fill^="#000"], :not([fill], [fill] *)) {
+    fill: var(--text-color);
+  }
+  & :is([fill="white"], [fill^="#fff"]) {
+    fill: var(--background-color);
+  }
+}
+</style>
+
+</head>
+<body class="xml2rfc">
+<table class="ears">
+<thead><tr>
+<td class="left">Internet-Draft</td>
+<td class="center">SpaceRG-Infra</td>
+<td class="right">December 2026</td>
+</tr></thead>
+<tfoot><tr>
+<td class="left">Sastry &amp; Fraire</td>
+<td class="center">Expires 1 July 2027</td>
+<td class="right">[Page]</td>
+</tr></tfoot>
+</table>
+<div id="external-metadata" class="document-information"></div>
+<div id="internal-metadata" class="document-information">
+<dl id="identifiers">
+<dt class="label-workgroup">Workgroup:</dt>
+<dd class="workgroup">Systems and Protocol Aspects for Circumstellar Environments</dd>
+<dt class="label-internet-draft">Internet-Draft:</dt>
+<dd class="internet-draft">draft-sastry-spacerg-space-research-infra-typology-latest</dd>
+<dt class="label-published">Published:</dt>
+<dd class="published">
+<time datetime="2026-12-28" class="published">28 December 2026</time>
+    </dd>
+<dt class="label-intended-status">Intended Status:</dt>
+<dd class="intended-status">Informational</dd>
+<dt class="label-expires">Expires:</dt>
+<dd class="expires"><time datetime="2027-07-01">1 July 2027</time></dd>
+<dt class="label-authors">Authors:</dt>
+<dd class="authors">
+<div class="author">
+      <div class="author-name">N. Sastry</div>
+<div class="org">University of Surrey</div>
+</div>
+<div class="author">
+      <div class="author-name">J. A. Fraire</div>
+<div class="org">Inria</div>
+</div>
+</dd>
+</dl>
+</div>
+<h1 id="title">A typology of Space Research Infrastructures</h1>
+<section id="section-abstract">
+      <h2 id="abstract"><a href="#abstract" class="selfRef">Abstract</a></h2>
+<p id="section-abstract-1">Space networking research increasingly relies on a heterogeneous ecosystem of software, datasets, experimental platforms, reference implementations, and operational research assets.
+These resources have historically been developed independently by different research groups, agencies, and projects, making discovery, comparison, interoperability, and reuse difficult.
+Existing registries typically catalog tools individually but provide limited guidance on their functional role within the research lifecycle.<a href="#section-abstract-1" class="pilcrow">¶</a></p>
+<p id="section-abstract-2">This document proposes a typology for research infrastructures relevant to the Space Research Group (SPACERG).
+The typology groups resources by the research function they serve, independently of their implementation technology or project origin.
+The typology provides a common vocabulary for describing software and non-software research assets, supports the organization of community registries, and facilitates interoperability, reproducibility, and long-term maintenance of research infrastructures.
+The typology is implemented by a machine-readable registry of research resources maintained by the research group.
+The registry is updated continuously, while the typology is meant to remain stable.<a href="#section-abstract-2" class="pilcrow">¶</a></p>
+</section>
+<section class="note rfcEditorRemove" id="section-note.1">
+      <h2 id="name-about-this-document">
+<a href="#name-about-this-document" class="section-name selfRef">About This Document</a>
+      </h2>
+<p id="section-note.1-1">This note is to be removed before publishing as an RFC.<a href="#section-note.1-1" class="pilcrow">¶</a></p>
+<p id="section-note.1-2">
+        The latest revision of this draft can be found at <span><a href="https://irtf-spacerg.github.io/id-leo-tools/draft-sastry-spacerg-space-research-infra-typology.html">https://irtf-spacerg.github.io/id-leo-tools/draft-sastry-spacerg-space-research-infra-typology.html</a></span>.
+        Status information for this document may be found at <span><a href="https://datatracker.ietf.org/doc/draft-sastry-spacerg-space-research-infra-typology/">https://datatracker.ietf.org/doc/draft-sastry-spacerg-space-research-infra-typology/</a></span>.<a href="#section-note.1-2" class="pilcrow">¶</a></p>
+<p id="section-note.1-3">
+        Discussion of this document takes place on the
+        Systems and Protocol Aspects for Circumstellar Environments Research Group mailing list (<span><a href="mailto:space@irtf.org">mailto:space@irtf.org</a></span>),
+        which is archived at <span><a href="https://mailarchive.ietf.org/arch/browse/space/">https://mailarchive.ietf.org/arch/browse/space/</a></span>.
+        Subscribe at <span><a href="https://www.ietf.org/mailman/listinfo/space/">https://www.ietf.org/mailman/listinfo/space/</a></span>.<a href="#section-note.1-3" class="pilcrow">¶</a></p>
+<p id="section-note.1-4">Source for this draft and an issue tracker can be found at
+        <span><a href="https://github.com/irtf-spacerg/id-leo-tools">https://github.com/irtf-spacerg/id-leo-tools</a></span>.<a href="#section-note.1-4" class="pilcrow">¶</a></p>
+</section>
+<div id="status-of-memo">
+<section id="section-boilerplate.1">
+        <h2 id="name-status-of-this-memo">
+<a href="#name-status-of-this-memo" class="section-name selfRef">Status of This Memo</a>
+        </h2>
+<p id="section-boilerplate.1-1">
+        This Internet-Draft is submitted in full conformance with the
+        provisions of BCP 78 and BCP 79.<a href="#section-boilerplate.1-1" class="pilcrow">¶</a></p>
+<p id="section-boilerplate.1-2">
+        Internet-Drafts are working documents of the Internet Engineering Task
+        Force (IETF). Note that other groups may also distribute working
+        documents as Internet-Drafts. The list of current Internet-Drafts is
+        at <span><a href="https://datatracker.ietf.org/drafts/current/">https://datatracker.ietf.org/drafts/current/</a></span>.<a href="#section-boilerplate.1-2" class="pilcrow">¶</a></p>
+<p id="section-boilerplate.1-3">
+        Internet-Drafts are draft documents valid for a maximum of six months
+        and may be updated, replaced, or obsoleted by other documents at any
+        time. It is inappropriate to use Internet-Drafts as reference
+        material or to cite them other than as "work in progress."<a href="#section-boilerplate.1-3" class="pilcrow">¶</a></p>
+<p id="section-boilerplate.1-4">
+        This Internet-Draft will expire on 1 July 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="copyright">
+<section id="section-boilerplate.2">
+        <h2 id="name-copyright-notice">
+<a href="#name-copyright-notice" class="section-name selfRef">Copyright Notice</a>
+        </h2>
+<p id="section-boilerplate.2-1">
+            Copyright (c) 2026 IETF Trust and the persons identified as the
+            document authors. All rights reserved.<a href="#section-boilerplate.2-1" class="pilcrow">¶</a></p>
+<p id="section-boilerplate.2-2">
+            This document is subject to BCP 78 and the IETF Trust's Legal
+            Provisions Relating to IETF Documents
+            (<span><a href="https://trustee.ietf.org/license-info">https://trustee.ietf.org/license-info</a></span>) in effect on the date of
+            publication of this document. Please review these documents
+            carefully, as they describe your rights and restrictions with
+            respect to this document.<a href="#section-boilerplate.2-2" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="toc">
+<section id="section-toc.1">
+        <a href="#" onclick="scroll(0,0)" class="toplink">▲</a><h2 id="name-table-of-contents">
+<a href="#name-table-of-contents" class="section-name selfRef">Table of Contents</a>
+        </h2>
+<nav class="toc"><ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.1">
+            <p id="section-toc.1-1.1.1" class="keepWithNext"><a href="#section-1" class="auto internal xref">1</a>.  <a href="#name-introduction" class="internal xref">Introduction</a></p>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.2">
+            <p id="section-toc.1-1.2.1" class="keepWithNext"><a href="#section-2" class="auto internal xref">2</a>.  <a href="#name-conventions-and-definitions" class="internal xref">Conventions and Definitions</a></p>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3">
+            <p id="section-toc.1-1.3.1"><a href="#section-3" class="auto internal xref">3</a>.  <a href="#name-the-typology" class="internal xref">The typology</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3.2.1">
+                <p id="section-toc.1-1.3.2.1.1" class="keepWithNext"><a href="#section-3.1" class="auto internal xref">3.1</a>.  <a href="#name-choosing-a-class" class="internal xref">Choosing a class</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3.2.2">
+                <p id="section-toc.1-1.3.2.2.1"><a href="#section-3.2" class="auto internal xref">3.2</a>.  <a href="#name-methodology" class="internal xref">Methodology</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3.2.3">
+                <p id="section-toc.1-1.3.2.3.1"><a href="#section-3.3" class="auto internal xref">3.3</a>.  <a href="#name-development-of-the-classifi" class="internal xref">Development of the classification</a></p>
+</li>
+            </ul>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4">
+            <p id="section-toc.1-1.4.1"><a href="#section-4" class="auto internal xref">4</a>.  <a href="#name-describing-a-resource" class="internal xref">Describing a resource</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.1">
+                <p id="section-toc.1-1.4.2.1.1"><a href="#section-4.1" class="auto internal xref">4.1</a>.  <a href="#name-required-and-optional-prope" class="internal xref">Required and optional properties</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.2">
+                <p id="section-toc.1-1.4.2.2.1"><a href="#section-4.2" class="auto internal xref">4.2</a>.  <a href="#name-domains" class="internal xref">Domains</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.3">
+                <p id="section-toc.1-1.4.2.3.1"><a href="#section-4.3" class="auto internal xref">4.3</a>.  <a href="#name-execution-fidelity" class="internal xref">Execution fidelity</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.4">
+                <p id="section-toc.1-1.4.2.4.1"><a href="#section-4.4" class="auto internal xref">4.4</a>.  <a href="#name-technical-description" class="internal xref">Technical description</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.5">
+                <p id="section-toc.1-1.4.2.5.1"><a href="#section-4.5" class="auto internal xref">4.5</a>.  <a href="#name-scale-inputs-and-outputs" class="internal xref">Scale, inputs and outputs</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.6">
+                <p id="section-toc.1-1.4.2.6.1"><a href="#section-4.6" class="auto internal xref">4.6</a>.  <a href="#name-provenance-and-dates" class="internal xref">Provenance and dates</a></p>
+</li>
+            </ul>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.5">
+            <p id="section-toc.1-1.5.1"><a href="#section-5" class="auto internal xref">5</a>.  <a href="#name-the-spacerg-registry" class="internal xref">The SPACERG Registry</a></p>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.6">
+            <p id="section-toc.1-1.6.1"><a href="#section-6" class="auto internal xref">6</a>.  <a href="#name-relationship-to-other-space" class="internal xref">Relationship to other SPACERG work</a></p>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.7">
+            <p id="section-toc.1-1.7.1"><a href="#section-7" class="auto internal xref">7</a>.  <a href="#name-security-considerations" class="internal xref">Security Considerations</a></p>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.8">
+            <p id="section-toc.1-1.8.1"><a href="#section-8" class="auto internal xref">8</a>.  <a href="#name-iana-considerations" class="internal xref">IANA Considerations</a></p>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9">
+            <p id="section-toc.1-1.9.1"><a href="#section-9" class="auto internal xref">9</a>.  <a href="#name-references" class="internal xref">References</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9.2.1">
+                <p id="section-toc.1-1.9.2.1.1"><a href="#section-9.1" class="auto internal xref">9.1</a>.  <a href="#name-normative-references" class="internal xref">Normative References</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9.2.2">
+                <p id="section-toc.1-1.9.2.2.1"><a href="#section-9.2" class="auto internal xref">9.2</a>.  <a href="#name-informative-references" class="internal xref">Informative References</a></p>
+</li>
+            </ul>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.10">
+            <p id="section-toc.1-1.10.1"><a href="#appendix-A" class="auto internal xref"></a><a href="#name-acknowledgments" class="internal xref">Acknowledgments</a></p>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.11">
+            <p id="section-toc.1-1.11.1"><a href="#appendix-B" class="auto internal xref"></a><a href="#name-authors-addresses" class="internal xref">Authors' Addresses</a></p>
+</li>
+        </ul>
+</nav>
+</section>
+</div>
+<div id="introduction">
+<section id="section-1">
+      <h2 id="name-introduction">
+<a href="#section-1" class="section-number selfRef">1. </a><a href="#name-introduction" class="section-name selfRef">Introduction</a>
+      </h2>
+<p id="section-1-1">Research in space networking depends upon a broad collection of complementary research infrastructures.
+These include simulation environments, network emulators, protocol implementations, datasets, browser-based experimentation environments, visualization tools, experimental testbeds, satellite constellations, and software supporting data collection and analysis.
+While many of these resources have become widely adopted within individual research communities, they are often documented independently, use inconsistent terminology, and overlap in functionality.<a href="#section-1-1" class="pilcrow">¶</a></p>
+<p id="section-1-2">As the Space Research Group (SPACERG) develops a shared registry of research infrastructures, it has become apparent that simply maintaining a list of available tools is insufficient.
+Users require a consistent method of understanding <em>what role</em> a resource plays within the research ecosystem, how it complements other resources, and where it fits within an experimental workflow.
+A common typology also improves discoverability, assists researchers in selecting appropriate infrastructures, and enables more consistent metadata across independently maintained registries.<a href="#section-1-2" class="pilcrow">¶</a></p>
+<p id="section-1-3">The purpose of this document is to establish a common vocabulary that lets researchers classify and discover research infrastructures relevant to space networking consistently.
+The registry will keep changing as tools appear and disappear, but its records are only comparable over time if the classes stay the same.
+The classes are therefore defined here, and adding or changing one requires an update to this document.
+The typology is intended to support the SPACERG registry, facilitate interoperability with other research infrastructure catalogs, and provide a foundation for future standardization efforts within the IRTF and IETF research communities.<a href="#section-1-3" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="conventions-and-definitions">
+<section id="section-2">
+      <h2 id="name-conventions-and-definitions">
+<a href="#section-2" class="section-number selfRef">2. </a><a href="#name-conventions-and-definitions" class="section-name selfRef">Conventions and Definitions</a>
+      </h2>
+<p id="section-2-1">The key words "<span class="bcp14">MUST</span>", "<span class="bcp14">MUST NOT</span>", "<span class="bcp14">REQUIRED</span>", "<span class="bcp14">SHALL</span>", "<span class="bcp14">SHALL NOT</span>", "<span class="bcp14">SHOULD</span>", "<span class="bcp14">SHOULD NOT</span>", "<span class="bcp14">RECOMMENDED</span>", "<span class="bcp14">NOT RECOMMENDED</span>",
+"<span class="bcp14">MAY</span>", and "<span class="bcp14">OPTIONAL</span>" in this document are to be interpreted as
+described in BCP 14 <span>[<a href="#RFC2119" class="cite xref">RFC2119</a>]</span> <span>[<a href="#RFC8174" class="cite xref">RFC8174</a>]</span> when, and only when, they
+appear in all capitals, as shown here.<a href="#section-2-1" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="the-typology">
+<section id="section-3">
+      <h2 id="name-the-typology">
+<a href="#section-3" class="section-number selfRef">3. </a><a href="#name-the-typology" class="section-name selfRef">The typology</a>
+      </h2>
+<p id="section-3-1">The categories are based on the primary research purpose each resource serves.
+Software architecture and implementation language proved to be poor discriminators: two resources built on the same framework and written in the same language may occupy entirely different positions in an experimental workflow.
+This functional approach accommodates both software and non-software research assets and remains applicable as new technologies are introduced.<a href="#section-3-1" class="pilcrow">¶</a></p>
+<p id="section-3-2">The categories are the following, under the names used by the registry:<a href="#section-3-2" class="pilcrow">¶</a></p>
+<ul class="normal">
+<li class="normal" id="section-3-3.1">
+          <p id="section-3-3.1.1"><strong>Simulator</strong>, modeling network behavior using abstract representations (e.g., flow-level, packet-level, or discrete-event) to support scalable experimentation without executing real protocol stacks.<a href="#section-3-3.1.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-3-3.2">
+          <p id="section-3-3.2.1"><strong>Emulator</strong>, reproducing the timing and topology of target systems while executing real protocol implementations and operating-system network stacks.<a href="#section-3-3.2.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-3-3.3">
+          <p id="section-3-3.3.1"><strong>Testbed</strong>, offering physical or hybrid environments with real links, such as terminal deployments and ground stations, for integrated experimental evaluation.<a href="#section-3-3.3.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-3-3.4">
+          <p id="section-3-3.4.1"><strong>In-orbit platform</strong>, representing operational or experimental space assets (research satellites, constellations, and hosted payloads) that provide real-world experimentation opportunities.<a href="#section-3-3.4.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-3-3.5">
+          <p id="section-3-3.5.1"><strong>Dataset</strong>, including curated measurement datasets, reference scenarios, and live data services such as orbital-element feeds.<a href="#section-3-3.5.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-3-3.6">
+          <p id="section-3-3.6.1"><strong>Measurement resource</strong>, used to produce new measurements or analyze public datasets. This includes measurement tools, such as browser-integrated extensions, terminal-telemetry collectors and benchmarking frameworks, and measurement methods, such as Internet scanning.<a href="#section-3-3.6.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-3-3.7">
+          <p id="section-3-3.7.1"><strong>Implementation</strong>, providing runnable protocol stacks, proxies, and flight software deployed in experiments, such as Bundle Protocol implementations, non-terrestrial-network radio access stacks, and performance-enhancing proxies.<a href="#section-3-3.7.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-3-3.8">
+          <p id="section-3-3.8.1"><strong>Library</strong>, providing reusable building blocks embedded by other resources, such as orbit propagators, contact-plan generators, and routing libraries.<a href="#section-3-3.8.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-3-3.9">
+          <p id="section-3-3.9.1"><strong>Design tool</strong>, used to design or analyze networks and experiments without reproducing a network, such as contact plan design, constellation sizing, resilience analysis, and workload generation.<a href="#section-3-3.9.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-3-3.10">
+          <p id="section-3-3.10.1"><strong>Visualizer</strong>, supporting analysis, interpretation, and presentation of orbital and network state.<a href="#section-3-3.10.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-3-3.11">
+          <p id="section-3-3.11.1"><strong>Research platform</strong>, offering orchestration and service environments for experimentation, such as satellite edge-computing and serverless frameworks.<a href="#section-3-3.11.1" class="pilcrow">¶</a></p>
+</li>
+      </ul>
+<p id="section-3-4">The registry vocabulary additionally reserves a small set of auxiliary labels (Meta-resource, Commercial / service, Unresolved, Other) for resources that fall outside these research categories or that await classification.<a href="#section-3-4" class="pilcrow">¶</a></p>
+<p id="section-3-5">These categories cover the current SPACERG registry, but they are not intended to be exhaustive. For instance,
+digital twins, AI-assisted experimentation platforms, workflow management systems, and cloud-based experimentation environments may need a class of their own if enough of them appear.
+Until then, they are recorded under the closest existing class.<a href="#section-3-5" class="pilcrow">¶</a></p>
+<div id="choosing-a-class">
+<section id="section-3.1">
+        <h3 id="name-choosing-a-class">
+<a href="#section-3.1" class="section-number selfRef">3.1. </a><a href="#name-choosing-a-class" class="section-name selfRef">Choosing a class</a>
+        </h3>
+<p id="section-3.1-1">Each record carries a single class, chosen by the main use of the resource.
+It is <span class="bcp14">RECOMMENDED</span> to choose the class by asking the following questions in order, where the first one answered with yes gives the class.<a href="#section-3.1-1" class="pilcrow">¶</a></p>
+<ol start="1" type="1" class="normal type-1" id="section-3.1-2">
+<li id="section-3.1-2.1">
+            <p id="section-3.1-2.1.1">Is the asset in orbit? It is an In-orbit platform.<a href="#section-3.1-2.1.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-3.1-2.2">
+            <p id="section-3.1-2.2.1">Does it give access to real links? It is a Testbed.<a href="#section-3.1-2.2.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-3.1-2.3">
+            <p id="section-3.1-2.3.1">Is the resource itself data, such as a dataset, a live feed, or a set of scenarios? It is a Dataset.<a href="#section-3.1-2.3.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-3.1-2.4">
+            <p id="section-3.1-2.4.1">Is it mainly used to measure or analyze real networks or other resources? It is a Measurement resource.<a href="#section-3.1-2.4.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-3.1-2.5">
+            <p id="section-3.1-2.5.1">Does it mainly host or orchestrate applications for experiments? It is a Research platform.<a href="#section-3.1-2.5.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-3.1-2.6">
+            <p id="section-3.1-2.6.1">Does it reproduce a network? It is an Emulator if real protocol stacks run over it in real time, and a Simulator otherwise.<a href="#section-3.1-2.6.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-3.1-2.7">
+            <p id="section-3.1-2.7.1">Is it a protocol stack, a proxy, or flight software? It is an Implementation if it runs on its own, and a Library if other software embeds it.<a href="#section-3.1-2.7.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-3.1-2.8">
+            <p id="section-3.1-2.8.1">Is it used on its own to design or analyze networks or experiments, for example contact plans or constellations? It is a Design tool.<a href="#section-3.1-2.8.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-3.1-2.9">
+            <p id="section-3.1-2.9.1">Is it another building block for other tools, such as an orbit propagator? It is a Library.<a href="#section-3.1-2.9.1" class="pilcrow">¶</a></p>
+</li>
+          <li id="section-3.1-2.10">
+            <p id="section-3.1-2.10.1">Does it mainly display orbital or network state? It is a Visualizer.<a href="#section-3.1-2.10.1" class="pilcrow">¶</a></p>
+</li>
+        </ol>
+<p id="section-3.1-3">Emulated links do not count as real links, so a setup built on them is not classed as a Testbed.<a href="#section-3.1-3" class="pilcrow">¶</a></p>
+<p id="section-3.1-4">Many resources fit more than one class, so the order of the questions matters.
+It follows two considerations:<a href="#section-3.1-4" class="pilcrow">¶</a></p>
+<ul class="normal">
+<li class="normal" id="section-3.1-5.1">
+            <p id="section-3.1-5.1.1">Questions that can be answered from facts come first. Whether an asset is in orbit, gives access to real links, or consists of data can usually be checked without judging its purpose.<a href="#section-3.1-5.1.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-3.1-5.2">
+            <p id="section-3.1-5.2.1">Among the remaining questions, the more specific uses come before the more general ones. A measurement tool or a research platform may contain an emulator, and a simulator may contain a real protocol stack, so the use of the whole resource is considered before that of its parts. Visualization comes last, because many resources include it without it being their main use.<a href="#section-3.1-5.2.1" class="pilcrow">¶</a></p>
+</li>
+        </ul>
+<p id="section-3.1-6">The procedure is a recommendation and not a requirement, because several questions ask for the main use of a resource, and curators may reasonably differ on that.
+If the class is chosen in another way, the record <span class="bcp14">SHOULD</span> give the reason.<a href="#section-3.1-6" class="pilcrow">¶</a></p>
+<p id="section-3.1-7">A testbed and the datasets it produces are described by separate records, because they may have different licenses, contacts and lifecycles.<a href="#section-3.1-7" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="methodology">
+<section id="section-3.2">
+        <h3 id="name-methodology">
+<a href="#section-3.2" class="section-number selfRef">3.2. </a><a href="#name-methodology" class="section-name selfRef">Methodology</a>
+        </h3>
+<p id="section-3.2-1">The typology was developed from the resources in the registry, which were collected in three ways.
+The participants of a Dagstuhl seminar assembled an initial collection in February 2026 <span>[<a href="#DAGSTUHL" class="cite xref">DAGSTUHL</a>]</span>.
+Systematic literature and web sweeps extended it in July and December 2026, and members of the community submitted further resources.<a href="#section-3.2-1" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="development-of-the-classification">
+<section id="section-3.3">
+        <h3 id="name-development-of-the-classifi">
+<a href="#section-3.3" class="section-number selfRef">3.3. </a><a href="#name-development-of-the-classifi" class="section-name selfRef">Development of the classification</a>
+        </h3>
+<p id="section-3.3-1">RFC Editor: please remove this section before publication.<a href="#section-3.3-1" class="pilcrow">¶</a></p>
+<p id="section-3.3-2">This section records how the classes and the properties of a record changed as the typology was applied to the collected resources, and which cases remain difficult.<a href="#section-3.3-2" class="pilcrow">¶</a></p>
+<p id="section-3.3-3">The questions in <a href="#choosing-a-class" class="auto internal xref">Section 3.1</a> were written after reviewing the first eight resources submitted by the community.
+Four of the eight were recorded under a different class from the one submitted.
+The differences were between testbed and emulator, simulator and emulator, testbed and measurement, and dataset and measurement.<a href="#section-3.3-3" class="pilcrow">¶</a></p>
+<p id="section-3.3-4">The classes changed in two ways.
+The first was the addition of a class for design and analysis tools.
+A few resources design contact plans or constellations, generate synthetic traffic, or study attacks on links, without reproducing a network or running a protocol stack.
+They were first recorded as implementations, but they do not match that definition, so the Design tool class was added.
+It is broader than the other classes, and comments from the research group on its name and scope are welcome.
+The second was the renaming of two classes.
+"Dataset / data" became "Dataset", because the two words overlap, and "Measurement" became "Measurement resource", because the class covers both tools and methods.<a href="#section-3.3-4" class="pilcrow">¶</a></p>
+<p id="section-3.3-5">Two properties of a record were also revised.
+The registry first had separate fields for dynamics and protocol layers.
+These suited simulators and emulators, but their meaning varied across the other classes: dynamics could refer to orbital dynamics, contact plans or link conditions, and seldom applied to datasets.
+Both are now part of the technical description defined in <a href="#technical-description" class="auto internal xref">Section 4.4</a>.
+The registry also gave each resource a maintenance state, which was a judgment based mostly on recent updates.
+A comment from the community noted that stable software may see no updates for years and still be useful.
+The state was therefore replaced by the two dates defined in <a href="#provenance-and-dates" class="auto internal xref">Section 4.6</a>, which readers can check for themselves.<a href="#section-3.3-5" class="pilcrow">¶</a></p>
+<p id="section-3.3-6">Some resources remain difficult to describe with a single class.
+The following four cases affected the design of the registry, and curators may still disagree about them.<a href="#section-3.3-6" class="pilcrow">¶</a></p>
+<p id="section-3.3-7">The first is the boundary between simulation and emulation.
+Researchers often want to know whether a resource runs real protocol stacks, but the class does not always show this.
+Some emulators run unmodified containers over shaped links, some simulators embed a real transport implementation, and some resources do either depending on how they are configured.
+For this reason, the registry records execution fidelity separately from the class.<a href="#section-3.3-7" class="pilcrow">¶</a></p>
+<p id="section-3.3-8">The second is the difference between a project and a resource.
+For instance, a testbed and the measurement traces it publishes may have different licenses, contacts and lifecycles, so they are described by separate records under different classes even when one produces the other.
+Several projects have records in the registry under multiple classes.<a href="#section-3.3-8" class="pilcrow">¶</a></p>
+<p id="section-3.3-9">The third is that the distinction between a library and an implementation depends on how a resource is used.
+The same code can run as a standalone protocol stack or be embedded in other software, and the class records the more common use.<a href="#section-3.3-9" class="pilcrow">¶</a></p>
+<p id="section-3.3-10">The fourth is that in-orbit platforms and testbeds are accessed in similar ways, usually by joining an experimenter program.
+The class records where the asset is, and the access conditions are described separately.<a href="#section-3.3-10" class="pilcrow">¶</a></p>
+<p id="section-3.3-11">None of the collected resources have so far required the Unresolved or Other labels.
+This does not show that the classes are complete, because the collection comes from a community with similar views of what counts as a research resource.
+A search in adjacent fields would probably find resources that do not fit.<a href="#section-3.3-11" class="pilcrow">¶</a></p>
+</section>
+</div>
+</section>
+</div>
+<div id="describing-a-resource">
+<section id="section-4">
+      <h2 id="name-describing-a-resource">
+<a href="#section-4" class="section-number selfRef">4. </a><a href="#name-describing-a-resource" class="section-name selfRef">Describing a resource</a>
+      </h2>
+<p id="section-4-1">The class records the main use of a resource, but it is not enough to compare two resources of the same class.
+This section defines the other properties that a record carries, so that registries maintained independently can describe resources in the same terms.
+The field names, file format and validation rules are documented with the registry <span>[<a href="#REGISTRY" class="cite xref">REGISTRY</a>]</span> and may change without an update to this document.<a href="#section-4-1" class="pilcrow">¶</a></p>
+<div id="required-and-optional-properties">
+<section id="section-4.1">
+        <h3 id="name-required-and-optional-prope">
+<a href="#section-4.1" class="section-number selfRef">4.1. </a><a href="#name-required-and-optional-prope" class="section-name selfRef">Required and optional properties</a>
+        </h3>
+<p id="section-4.1-1">The requirements in this section apply to registries that follow this typology.<a href="#section-4.1-1" class="pilcrow">¶</a></p>
+<p id="section-4.1-2">A record <span class="bcp14">MUST</span> include:<a href="#section-4.1-2" class="pilcrow">¶</a></p>
+<ul class="normal">
+<li class="normal" id="section-4.1-3.1">
+            <p id="section-4.1-3.1.1">the name of the resource;<a href="#section-4.1-3.1.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.1-3.2">
+            <p id="section-4.1-3.2.1">exactly one class from <a href="#the-typology" class="auto internal xref">Section 3</a>;<a href="#section-4.1-3.2.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.1-3.3">
+            <p id="section-4.1-3.3.1">a one-line description;<a href="#section-4.1-3.3.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.1-3.4">
+            <p id="section-4.1-3.4.1">one or more domains from <a href="#domains" class="auto internal xref">Section 4.2</a>;<a href="#section-4.1-3.4.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.1-3.5">
+            <p id="section-4.1-3.5.1">a URL for the resource or for information on how to access it.<a href="#section-4.1-3.5.1" class="pilcrow">¶</a></p>
+</li>
+        </ul>
+<p id="section-4.1-4">A record <span class="bcp14">SHOULD</span> include the execution fidelity, a technical description, the license or terms of use, a contact, and the two dates defined in <a href="#provenance-and-dates" class="auto internal xref">Section 4.6</a>.
+It <span class="bcp14">SHOULD</span> also include the scale, inputs and outputs where they apply.
+A record <span class="bcp14">MAY</span> include further information, such as a publication, the implementation language, and notes.<a href="#section-4.1-4" class="pilcrow">¶</a></p>
+<p id="section-4.1-5">A property that does not apply, or is not known, is left out or marked as such.<a href="#section-4.1-5" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="domains">
+<section id="section-4.2">
+        <h3 id="name-domains">
+<a href="#section-4.2" class="section-number selfRef">4.2. </a><a href="#name-domains" class="section-name selfRef">Domains</a>
+        </h3>
+<p id="section-4.2-1">A record lists one or more domains, which are the areas of space networking the resource applies to.
+Domains are independent of the class.<a href="#section-4.2-1" class="pilcrow">¶</a></p>
+<ul class="normal">
+<li class="normal" id="section-4.2-2.1">
+            <p id="section-4.2-2.1.1"><strong>LEO</strong>: networks of satellites in low Earth orbit, including broadband constellations.<a href="#section-4.2-2.1.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.2-2.2">
+            <p id="section-4.2-2.2.1"><strong>Deep space / DTN</strong>: networks with long delays or scheduled contacts, and delay- and disruption-tolerant networking in general.<a href="#section-4.2-2.2.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.2-2.3">
+            <p id="section-4.2-2.3.1"><strong>IoT</strong>: low-rate communication between satellites and constrained devices.<a href="#section-4.2-2.3.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.2-2.4">
+            <p id="section-4.2-2.4.1"><strong>NTN-5G</strong>: non-terrestrial networks based on 3GPP specifications.<a href="#section-4.2-2.4.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.2-2.5">
+            <p id="section-4.2-2.5.1"><strong>GEO / DVB</strong>: geostationary systems and links based on the DVB standards.<a href="#section-4.2-2.5.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.2-2.6">
+            <p id="section-4.2-2.6.1"><strong>Optical</strong>: free-space optical links between satellites or to the ground.<a href="#section-4.2-2.6.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.2-2.7">
+            <p id="section-4.2-2.7.1"><strong>Orbital compute</strong>: processing, storage and application hosting in orbit.<a href="#section-4.2-2.7.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.2-2.8">
+            <p id="section-4.2-2.8.1"><strong>Ground segment</strong>: ground stations, gateways and user terminals.<a href="#section-4.2-2.8.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.2-2.9">
+            <p id="section-4.2-2.9.1"><strong>Orbits / astro</strong>: orbital data, propagation and constellation geometry.<a href="#section-4.2-2.9.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.2-2.10">
+            <p id="section-4.2-2.10.1"><strong>Security</strong>: attacks, defenses and resilience.<a href="#section-4.2-2.10.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.2-2.11">
+            <p id="section-4.2-2.11.1"><strong>Transport</strong>: transport protocols and performance-enhancing proxies over satellite paths.<a href="#section-4.2-2.11.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.2-2.12">
+            <p id="section-4.2-2.12.1"><strong>Other</strong>: areas not covered above.<a href="#section-4.2-2.12.1" class="pilcrow">¶</a></p>
+</li>
+        </ul>
+</section>
+</div>
+<div id="execution-fidelity">
+<section id="section-4.3">
+        <h3 id="name-execution-fidelity">
+<a href="#section-4.3" class="section-number selfRef">4.3. </a><a href="#name-execution-fidelity" class="section-name selfRef">Execution fidelity</a>
+        </h3>
+<p id="section-4.3-1">Execution fidelity states whether real protocol implementations run when the resource is used.
+It is recorded separately from the class, because some emulators and simulators can use either real or modeled protocols, depending on how they are configured.<a href="#section-4.3-1" class="pilcrow">¶</a></p>
+<ul class="normal">
+<li class="normal" id="section-4.3-2.1">
+            <p id="section-4.3-2.1.1"><strong>Yes</strong>: the protocols under study run as real implementations, for example in an operating-system network stack.<a href="#section-4.3-2.1.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.3-2.2">
+            <p id="section-4.3-2.2.1"><strong>Partial</strong>: some of them run as real implementations and others are modeled, or this depends on the configuration.<a href="#section-4.3-2.2.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.3-2.3">
+            <p id="section-4.3-2.3.1"><strong>No</strong>: the protocols are modeled.<a href="#section-4.3-2.3.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.3-2.4">
+            <p id="section-4.3-2.4.1"><strong>Not applicable</strong>: the resource does not execute protocols, as with most datasets.<a href="#section-4.3-2.4.1" class="pilcrow">¶</a></p>
+</li>
+        </ul>
+</section>
+</div>
+<div id="technical-description">
+<section id="section-4.4">
+        <h3 id="name-technical-description">
+<a href="#section-4.4" class="section-number selfRef">4.4. </a><a href="#name-technical-description" class="section-name selfRef">Technical description</a>
+        </h3>
+<p id="section-4.4-1">The technical description is a short free text.
+One field is used for all classes, because no fixed set of technical properties applies to all of them: orbital dynamics matter for a simulator, for example, but not for a dataset of measurements.
+It <span class="bcp14">SHOULD</span> cover the following points where they apply, depending on the class:<a href="#section-4.4-1" class="pilcrow">¶</a></p>
+<ul class="normal">
+<li class="normal" id="section-4.4-2.1">
+            <p id="section-4.4-2.1.1"><strong>Simulator, Emulator, Library, Design tool, Visualizer</strong>: Say how orbital dynamics or contacts are defined, for example by orbital elements and a named propagator or by a contact plan, and which protocol layers or network functions are covered.<a href="#section-4.4-2.1.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.4-2.2">
+            <p id="section-4.4-2.2.1"><strong>Implementation</strong>: Give the protocols, versions and extensions supported and, where relevant, how contacts are configured.<a href="#section-4.4-2.2.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.4-2.3">
+            <p id="section-4.4-2.3.1"><strong>Dataset</strong>: Say what is measured or described, how, from where and over what period, and give the data formats.<a href="#section-4.4-2.3.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.4-2.4">
+            <p id="section-4.4-2.4.1"><strong>Measurement resource</strong>: Say what is measured, how, and from where.<a href="#section-4.4-2.4.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.4-2.5">
+            <p id="section-4.4-2.5.1"><strong>Testbed, In-orbit platform, Research platform</strong>: Describe the links and hardware, and what experimenters can run.<a href="#section-4.4-2.5.1" class="pilcrow">¶</a></p>
+</li>
+        </ul>
+<p id="section-4.4-3">For the auxiliary labels, it says what the resource provides, and which networks or protocols it covers.
+The registry gives this guidance to contributors, together with examples, and may refine it without an update to this document.<a href="#section-4.4-3" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="scale-inputs-and-outputs">
+<section id="section-4.5">
+        <h3 id="name-scale-inputs-and-outputs">
+<a href="#section-4.5" class="section-number selfRef">4.5. </a><a href="#name-scale-inputs-and-outputs" class="section-name selfRef">Scale, inputs and outputs</a>
+        </h3>
+<ul class="normal">
+<li class="normal" id="section-4.5-1.1">
+            <p id="section-4.5-1.1.1"><strong>Scale</strong>: the largest scale demonstrated, with its unit and preferably the publication that reports it. For a dataset, this is its extent, such as the number of sites and the period covered.<a href="#section-4.5-1.1.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.5-1.2">
+            <p id="section-4.5-1.2.1"><strong>Inputs</strong>: the data or configuration the resource takes. Leave out for a dataset.<a href="#section-4.5-1.2.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.5-1.3">
+            <p id="section-4.5-1.3.1"><strong>Outputs</strong>: the data or results the resource produces.<a href="#section-4.5-1.3.1" class="pilcrow">¶</a></p>
+</li>
+        </ul>
+</section>
+</div>
+<div id="provenance-and-dates">
+<section id="section-4.6">
+        <h3 id="name-provenance-and-dates">
+<a href="#section-4.6" class="section-number selfRef">4.6. </a><a href="#name-provenance-and-dates" class="section-name selfRef">Provenance and dates</a>
+        </h3>
+<p id="section-4.6-1">A record states how the resource was found: in the initial community collection, in a later search, or through a submission.
+It also carries two dates, which are to be read together.<a href="#section-4.6-1" class="pilcrow">¶</a></p>
+<ul class="normal">
+<li class="normal" id="section-4.6-2.1">
+            <p id="section-4.6-2.1.1"><strong>Last verified</strong> is when the link and the activity date of the record were last checked.<a href="#section-4.6-2.1.1" class="pilcrow">¶</a></p>
+</li>
+          <li class="normal" id="section-4.6-2.2">
+            <p id="section-4.6-2.2.1"><strong>Last activity</strong> is the date of the most recent release, repository push or data update known at that time. For a resource without a public repository, it is the most recent public evidence of operation or, if the resource has ended, the end date.<a href="#section-4.6-2.2.1" class="pilcrow">¶</a></p>
+</li>
+        </ul>
+<p id="section-4.6-3">Activity after the last verification is not reflected in the record.
+The last activity date is not a measure of quality: a resource that is no longer changing may still be in wide use.<a href="#section-4.6-3" class="pilcrow">¶</a></p>
+</section>
+</div>
+</section>
+</div>
+<div id="the-spacerg-registry">
+<section id="section-5">
+      <h2 id="name-the-spacerg-registry">
+<a href="#section-5" class="section-number selfRef">5. </a><a href="#name-the-spacerg-registry" class="section-name selfRef">The SPACERG Registry</a>
+      </h2>
+<p id="section-5-1">The typology in this document is implemented by a community registry maintained by SPACERG in the repository that also hosts this document, and published as a searchable page with JSON and CSV exports <span>[<a href="#REGISTRY" class="cite xref">REGISTRY</a>]</span>.
+Each resource is described by one machine-readable record that carries its class, the properties defined in <a href="#describing-a-resource" class="auto internal xref">Section 4</a>, a license and a named contact.<a href="#section-5-1" class="pilcrow">¶</a></p>
+<p id="section-5-2">Additions and corrections can be submitted through the registry page or its repository.
+The class of each submission is reviewed against the questions in <a href="#choosing-a-class" class="auto internal xref">Section 3.1</a> before the record is added.
+To be included, a resource should be specific to space or satellite networking, usable by others through a public artifact or a documented access program, and verifiable through a working URL and, where claims matter, a publication.<a href="#section-5-2" class="pilcrow">¶</a></p>
+<p id="section-5-3">Registry entries are point-in-time observations: tools change and URLs move.
+Each record therefore carries the two dates defined in <a href="#provenance-and-dates" class="auto internal xref">Section 4.6</a>.
+Records are re-verified periodically.<a href="#section-5-3" class="pilcrow">¶</a></p>
+<p id="section-5-4">The registry does not label resources as maintained or unmaintained.
+A tool with no recent activity may still be in wide use, so the dates are given and the judgment is left to the reader.
+Resources that are no longer developed are kept, because they remain relevant as baselines against which published results were obtained.<a href="#section-5-4" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="relationship-to-other-spacerg-work">
+<section id="section-6">
+      <h2 id="name-relationship-to-other-space">
+<a href="#section-6" class="section-number selfRef">6. </a><a href="#name-relationship-to-other-space" class="section-name selfRef">Relationship to other SPACERG work</a>
+      </h2>
+<p id="section-6-1">This typology and the registry that implements it are complementary to the registry of announced, filed and deployed satellite constellations maintained by the research group <span>[<a href="#CONSTELLATIONS" class="cite xref">CONSTELLATIONS</a>]</span>.
+This work catalogs what researchers can experiment with; that one catalogs what is being built and what has been claimed.
+The two use the same contribution model, the same validation approach and the same publication mechanics, and are intended to be usable together.<a href="#section-6-1" class="pilcrow">¶</a></p>
+<p id="section-6-2">One design choice is shared between them.
+A record describes a single resource, under this typology, or a single authorization, in the constellation registry, and a project-level or operator-level view is composed from the records by whoever needs one.
+Both registries also treat their entries as observations at a date and carry the date with the claim.<a href="#section-6-2" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="security-considerations">
+<section id="section-7">
+      <h2 id="name-security-considerations">
+<a href="#section-7" class="section-number selfRef">7. </a><a href="#name-security-considerations" class="section-name selfRef">Security Considerations</a>
+      </h2>
+<p id="section-7-1">This document defines a vocabulary for describing research infrastructures and introduces no protocol mechanisms.
+The registry that implements it records public information about publicly available resources.<a href="#section-7-1" class="pilcrow">¶</a></p>
+<p id="section-7-2">Entries link to third-party code, data and services.
+Inclusion in the registry carries no security assessment of what a link points to, and readers running registry-listed software should evaluate it as they would any other third-party dependency.<a href="#section-7-2" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="iana-considerations">
+<section id="section-8">
+      <h2 id="name-iana-considerations">
+<a href="#section-8" class="section-number selfRef">8. </a><a href="#name-iana-considerations" class="section-name selfRef">IANA Considerations</a>
+      </h2>
+<p id="section-8-1">This document has no IANA actions.<a href="#section-8-1" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="sec-combined-references">
+<section id="section-9">
+      <h2 id="name-references">
+<a href="#section-9" class="section-number selfRef">9. </a><a href="#name-references" class="section-name selfRef">References</a>
+      </h2>
+<div id="sec-normative-references">
+<section id="section-9.1">
+        <h3 id="name-normative-references">
+<a href="#section-9.1" class="section-number selfRef">9.1. </a><a href="#name-normative-references" class="section-name selfRef">Normative References</a>
+        </h3>
+<dl class="references">
+<dt id="RFC2119">[RFC2119]</dt>
+        <dd>
+<span class="refAuthor">Bradner, S.</span>, <span class="refTitle">"Key words for use in RFCs to Indicate Requirement Levels"</span>, <span class="seriesInfo">BCP 14</span>, <span class="seriesInfo">RFC 2119</span>, <span class="seriesInfo">DOI 10.17487/RFC2119</span>, <time datetime="1997-03" class="refDate">March 1997</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc2119">https://www.rfc-editor.org/rfc/rfc2119</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="RFC8174">[RFC8174]</dt>
+      <dd>
+<span class="refAuthor">Leiba, B.</span>, <span class="refTitle">"Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words"</span>, <span class="seriesInfo">BCP 14</span>, <span class="seriesInfo">RFC 8174</span>, <span class="seriesInfo">DOI 10.17487/RFC8174</span>, <time datetime="2017-05" class="refDate">May 2017</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc8174">https://www.rfc-editor.org/rfc/rfc8174</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+</dl>
+</section>
+</div>
+<div id="sec-informative-references">
+<section id="section-9.2">
+        <h3 id="name-informative-references">
+<a href="#section-9.2" class="section-number selfRef">9.2. </a><a href="#name-informative-references" class="section-name selfRef">Informative References</a>
+        </h3>
+<dl class="references">
+<dt id="CONSTELLATIONS">[CONSTELLATIONS]</dt>
+        <dd>
+<span class="refAuthor">IRTF Space Research Group</span>, <span class="refTitle">"SPACERG Satellite Constellation Registry"</span>, <span>&lt;<a href="https://irtf-spacerg.github.io/id-leo-constellations/registry/">https://irtf-spacerg.github.io/id-leo-constellations/registry/</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="DAGSTUHL">[DAGSTUHL]</dt>
+        <dd>
+<span class="refAuthor">Schloss Dagstuhl, Leibniz Center for Informatics</span>, <span class="refTitle">"Dagstuhl Seminar 26062: Connected Space: Challenges and Opportunities in Satellite Computing and Networking"</span>, <time datetime="2026-02" class="refDate">February 2026</time>, <span>&lt;<a href="https://www.dagstuhl.de/seminars/seminar-calendar/seminar-details/26062">https://www.dagstuhl.de/seminars/seminar-calendar/seminar-details/26062</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="REGISTRY">[REGISTRY]</dt>
+      <dd>
+<span class="refAuthor">IRTF Space Research Group</span>, <span class="refTitle">"SPACERG Space Networking Tools Registry"</span>, <span>&lt;<a href="https://irtf-spacerg.github.io/id-leo-tools/registry/">https://irtf-spacerg.github.io/id-leo-tools/registry/</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+</dl>
+</section>
+</div>
+</section>
+</div>
+<div id="acknowledgments">
+<section id="appendix-A">
+      <h2 id="name-acknowledgments">
+<a href="#name-acknowledgments" class="section-name selfRef">Acknowledgments</a>
+      </h2>
+<p id="appendix-A-1">The initial collection of research resources was assembled by the participants of Dagstuhl Seminar 26062, "Connected Space: Challenges and Opportunities in Satellite Computing and Networking", held from 1 to 4 February 2026.
+The seminar page lists its organizers and participants <span>[<a href="#DAGSTUHL" class="cite xref">DAGSTUHL</a>]</span>, and the authors thank all of them.
+The authors also thank everyone who has submitted or corrected entries since then.<a href="#appendix-A-1" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="authors-addresses">
+<section id="appendix-B">
+      <h2 id="name-authors-addresses">
+<a href="#name-authors-addresses" class="section-name selfRef">Authors' Addresses</a>
+      </h2>
+<address class="vcard">
+        <div dir="auto" class="left"><span class="fn nameRole">Nishanth Sastry</span></div>
+<div dir="auto" class="left"><span class="org">University of Surrey</span></div>
+<div class="email">
+<span>Email:</span>
+<a href="mailto:n.sastry@surrey.ac.uk" class="email">n.sastry@surrey.ac.uk</a>
+</div>
+</address>
+<address class="vcard">
+        <div dir="auto" class="left"><span class="fn nameRole">Juan A. Fraire</span></div>
+<div dir="auto" class="left"><span class="org">Inria</span></div>
+<div class="email">
+<span>Email:</span>
+<a href="mailto:juan.fraire@inria.fr" class="email">juan.fraire@inria.fr</a>
+</div>
+</address>
+</section>
+</div>
+<script>const toc = document.getElementById("toc");
+toc.querySelector("h2").addEventListener("click", e => {
+  toc.classList.toggle("active");
+});
+toc.querySelector("nav").addEventListener("click", e => {
+  toc.classList.remove("active");
+});
+</script>
+</body>
+</html>
