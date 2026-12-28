@@ -155,7 +155,7 @@ A testbed and the datasets it produces are described by separate records, becaus
 
 The typology was developed from the resources in the registry, which were collected in three ways.
 The participants of a Dagstuhl seminar assembled an initial collection in February 2026 {{DAGSTUHL}}.
-Automated literature and web sweeps extended it in July and December 2026, and members of the community submitted further resources.
+Systematic literature and web sweeps extended it in July and December 2026, and members of the community submitted further resources.
 
 The questions in {{choosing-a-class}} were written after reviewing the first eight resources submitted by the community.
 Four of the eight were recorded under a different class from the one submitted.

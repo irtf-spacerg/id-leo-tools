@@ -104,7 +104,7 @@ locally with `python scripts/check_registry.py`.
 ## Provenance
 
 The initial data set was collected by the participants of Dagstuhl Seminar
-26062 (February 2026) and extended by an automated web and literature sweep
-in July 2026. A smaller automated sweep in December 2026 re-checked links and
+26062 (February 2026) and extended by a systematic web and literature sweep
+in July 2026. A smaller systematic sweep in December 2026 re-checked links and
 activity dates and added a few tools. Every record carries `source`, `added`
 and `verified` fields.
